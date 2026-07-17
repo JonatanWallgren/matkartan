@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Manufakturgatan 2, 417 07 Göteborg, Göteborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:15.882Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/10811156",
+      "latitude": 57.721343,
+      "longitude": 11.9727093,
+      "displayName": "Manufakturgatan, Ringöns industriområde, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 07, Sverige",
+      "name": "Manufakturgatan",
+      "address": {
+        "road": "Manufakturgatan",
+        "houseNumber": null,
+        "postalCode": "417 07",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.05341108339055463,
+      "raw": {
+        "place_id": 163483036,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 10811156,
+        "lat": "57.7213430",
+        "lon": "11.9727093",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.05341108339055463,
+        "addresstype": "road",
+        "name": "Manufakturgatan",
+        "display_name": "Manufakturgatan, Ringöns industriområde, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 07, Sverige",
+        "address": {
+          "road": "Manufakturgatan",
+          "industrial": "Ringöns industriområde",
+          "suburb": "Kvillebäcken",
+          "city_district": "Hisingen",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "417 07",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7194056",
+          "57.7235669",
+          "11.9709443",
+          "11.9749139"
+        ]
+      }
+    }
+  ]
+}

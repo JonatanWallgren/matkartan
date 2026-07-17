@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Djäknebergsgatan 10, 724 61 Västerås, Västerås, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:46.082Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/95152461",
+      "latitude": 59.6115791,
+      "longitude": 16.5339971,
+      "displayName": "Djäknebergets restaurang, 10, Djäknebergsgatan, Västermalm, Västerås, Västerås kommun, Västmanlands län, 724 61, Sverige",
+      "name": "Djäknebergets restaurang",
+      "address": {
+        "road": "Djäknebergsgatan",
+        "houseNumber": "10",
+        "postalCode": "724 61",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 164556210,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 95152461,
+        "lat": "59.6115791",
+        "lon": "16.5339971",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "amenity",
+        "name": "Djäknebergets restaurang",
+        "display_name": "Djäknebergets restaurang, 10, Djäknebergsgatan, Västermalm, Västerås, Västerås kommun, Västmanlands län, 724 61, Sverige",
+        "address": {
+          "amenity": "Djäknebergets restaurang",
+          "house_number": "10",
+          "road": "Djäknebergsgatan",
+          "suburb": "Västermalm",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "724 61",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6114262",
+          "59.6117496",
+          "16.5337427",
+          "16.5342591"
+        ]
+      }
+    }
+  ]
+}

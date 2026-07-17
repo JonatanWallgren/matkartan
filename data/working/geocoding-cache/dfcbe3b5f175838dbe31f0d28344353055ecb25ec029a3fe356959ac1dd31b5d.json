@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Grisslehamnsvägen 321, 764 56 Grisslehamn, Grisslehamn, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:10.970Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/41216636",
+      "latitude": 60.0962177,
+      "longitude": 18.8094678,
+      "displayName": "Grisslehamnsvägen, Räfsterviken, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+      "name": "Grisslehamnsvägen",
+      "address": {
+        "road": "Grisslehamnsvägen",
+        "houseNumber": null,
+        "postalCode": "760 45",
+        "locality": "Grisslehamn",
+        "municipality": "Norrtälje kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "secondary",
+      "rawImportance": 0.053391426718547304,
+      "raw": {
+        "place_id": 166708795,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 41216636,
+        "lat": "60.0962177",
+        "lon": "18.8094678",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.053391426718547304,
+        "addresstype": "road",
+        "name": "Grisslehamnsvägen",
+        "display_name": "Grisslehamnsvägen, Räfsterviken, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+        "address": {
+          "road": "Grisslehamnsvägen",
+          "hamlet": "Räfsterviken",
+          "village": "Grisslehamn",
+          "municipality": "Norrtälje kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "760 45",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.0960956",
+          "60.0976501",
+          "18.8060540",
+          "18.8119128"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/40422684",
+      "latitude": 60.0986299,
+      "longitude": 18.8100981,
+      "displayName": "Grisslehamnsvägen, Byholma, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+      "name": "Grisslehamnsvägen",
+      "address": {
+        "road": "Grisslehamnsvägen",
+        "houseNumber": null,
+        "postalCode": "760 45",
+        "locality": "Grisslehamn",
+        "municipality": "Norrtälje kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "secondary",
+      "rawImportance": 0.053391426718547304,
+      "raw": {
+        "place_id": 166971147,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 40422684,
+        "lat": "60.0986299",
+        "lon": "18.8100981",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.053391426718547304,
+        "addresstype": "road",
+        "name": "Grisslehamnsvägen",
+        "display_name": "Grisslehamnsvägen, Byholma, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+        "address": {
+          "road": "Grisslehamnsvägen",
+          "hamlet": "Byholma",
+          "village": "Grisslehamn",
+          "municipality": "Norrtälje kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "760 45",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.0977387",
+          "60.1000332",
+          "18.8092184",
+          "18.8115215"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1430169727",
+      "latitude": 60.1002305,
+      "longitude": 18.8089572,
+      "displayName": "Grisslehamnsvägen, Byholma, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+      "name": "Grisslehamnsvägen",
+      "address": {
+        "road": "Grisslehamnsvägen",
+        "houseNumber": null,
+        "postalCode": "760 45",
+        "locality": "Grisslehamn",
+        "municipality": "Norrtälje kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.053391426718547304,
+      "raw": {
+        "place_id": 166120625,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1430169727,
+        "lat": "60.1002305",
+        "lon": "18.8089572",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.053391426718547304,
+        "addresstype": "road",
+        "name": "Grisslehamnsvägen",
+        "display_name": "Grisslehamnsvägen, Byholma, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+        "address": {
+          "road": "Grisslehamnsvägen",
+          "hamlet": "Byholma",
+          "village": "Grisslehamn",
+          "municipality": "Norrtälje kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "760 45",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.1001588",
+          "60.1003160",
+          "18.8088227",
+          "18.8091025"
+        ]
+      }
+    }
+  ]
+}

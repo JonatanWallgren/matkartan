@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Pildammsvägen 17, 214 66 Malmö, Malmö, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:28.914Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/635556649",
+      "latitude": 55.5906707,
+      "longitude": 12.997007,
+      "displayName": "Bloom in the Park, 17, Pildammsvägen, Pildammsparken, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 66, Sverige",
+      "name": "Bloom in the Park",
+      "address": {
+        "road": "Pildammsvägen",
+        "houseNumber": "17",
+        "postalCode": "214 66",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 148663264,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 635556649,
+        "lat": "55.5906707",
+        "lon": "12.9970070",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "amenity",
+        "name": "Bloom in the Park",
+        "display_name": "Bloom in the Park, 17, Pildammsvägen, Pildammsparken, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 66, Sverige",
+        "address": {
+          "amenity": "Bloom in the Park",
+          "house_number": "17",
+          "road": "Pildammsvägen",
+          "suburb": "Pildammsparken",
+          "city_district": "Innerstaden",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "214 66",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.5905405",
+          "55.5907946",
+          "12.9968899",
+          "12.9972084"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/1668865664",
+      "latitude": 55.5906535,
+      "longitude": 12.9970704,
+      "displayName": "Bloom in the park, 17, Pildammsvägen, Pildammsparken, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 66, Sverige",
+      "name": "Bloom in the park",
+      "address": {
+        "road": "Pildammsvägen",
+        "houseNumber": "17",
+        "postalCode": "214 66",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 148562056,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1668865664,
+        "lat": "55.5906535",
+        "lon": "12.9970704",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "amenity",
+        "name": "Bloom in the park",
+        "display_name": "Bloom in the park, 17, Pildammsvägen, Pildammsparken, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 66, Sverige",
+        "address": {
+          "amenity": "Bloom in the park",
+          "house_number": "17",
+          "road": "Pildammsvägen",
+          "suburb": "Pildammsparken",
+          "city_district": "Innerstaden",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "214 66",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.5906035",
+          "55.5907035",
+          "12.9970204",
+          "12.9971204"
+        ]
+      }
+    }
+  ]
+}

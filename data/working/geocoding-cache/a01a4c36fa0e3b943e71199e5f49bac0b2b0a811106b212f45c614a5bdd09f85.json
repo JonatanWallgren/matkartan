@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Mårdsele 21, 922 91 Vindeln, Vindeln, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:20.258Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/2933926168",
+      "latitude": 64.6603638,
+      "longitude": 19.2698455,
+      "displayName": "Mårdsele, Vindelns kommun, Västerbottens län, Sverige",
+      "name": "Mårdsele",
+      "address": {
+        "road": null,
+        "houseNumber": null,
+        "postalCode": null,
+        "locality": "Mårdsele",
+        "municipality": "Vindelns kommun",
+        "county": "Västerbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "hamlet",
+      "rawImportance": 0.13338963225757228,
+      "raw": {
+        "place_id": 273029845,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2933926168,
+        "lat": "64.6603638",
+        "lon": "19.2698455",
+        "category": "place",
+        "type": "hamlet",
+        "place_rank": 20,
+        "importance": 0.13338963225757228,
+        "addresstype": "hamlet",
+        "name": "Mårdsele",
+        "display_name": "Mårdsele, Vindelns kommun, Västerbottens län, Sverige",
+        "address": {
+          "hamlet": "Mårdsele",
+          "municipality": "Vindelns kommun",
+          "county": "Västerbottens län",
+          "ISO3166-2-lvl4": "SE-AC",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "64.6403638",
+          "64.6803638",
+          "19.2498455",
+          "19.2898455"
+        ]
+      }
+    }
+  ]
+}

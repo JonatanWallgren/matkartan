@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Vasagatan 17, 722 15 Västerås, Västerås, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:19.123Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/1894221330",
+      "latitude": 59.6111294,
+      "longitude": 16.5450913,
+      "displayName": "17, Vasagatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 721 01, Sverige",
+      "name": "",
+      "address": {
+        "road": "Vasagatan",
+        "houseNumber": "17",
+        "postalCode": "721 01",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 166287081,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1894221330,
+        "lat": "59.6111294",
+        "lon": "16.5450913",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "17, Vasagatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 721 01, Sverige",
+        "address": {
+          "house_number": "17",
+          "road": "Vasagatan",
+          "suburb": "Kyrkbacken",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "721 01",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6110794",
+          "59.6111794",
+          "16.5450413",
+          "16.5451413"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/12551140549",
+      "latitude": 59.6110404,
+      "longitude": 16.545091,
+      "displayName": "Bageri April, 17, Vasagatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 721 01, Sverige",
+      "name": "Bageri April",
+      "address": {
+        "road": "Vasagatan",
+        "houseNumber": "17",
+        "postalCode": "721 01",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "bakery",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 166614983,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 12551140549,
+        "lat": "59.6110404",
+        "lon": "16.5450910",
+        "category": "shop",
+        "type": "bakery",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "shop",
+        "name": "Bageri April",
+        "display_name": "Bageri April, 17, Vasagatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 721 01, Sverige",
+        "address": {
+          "shop": "Bageri April",
+          "house_number": "17",
+          "road": "Vasagatan",
+          "suburb": "Kyrkbacken",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "721 01",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6109904",
+          "59.6110904",
+          "16.5450410",
+          "16.5451410"
+        ]
+      }
+    }
+  ]
+}

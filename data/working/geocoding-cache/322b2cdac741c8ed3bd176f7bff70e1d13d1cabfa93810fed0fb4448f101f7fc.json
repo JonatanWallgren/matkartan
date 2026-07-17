@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Boskär, 817 94 Axmarbruk, Axmarbruk, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:16.637Z",
+  "normalizedCandidates": []
+}

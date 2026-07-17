@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Landbygatan 5, 211 34 Malmö, Malmö, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:41.851Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/4640834",
+      "latitude": 55.6052248,
+      "longitude": 12.9978545,
+      "displayName": "Landbygatan, Gamla Staden, Norr, Malmö, Malmö kommun, Skåne län, 211 33, Sverige",
+      "name": "Landbygatan",
+      "address": {
+        "road": "Landbygatan",
+        "houseNumber": null,
+        "postalCode": "211 33",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "pedestrian",
+      "rawImportance": 0.053406900892652744,
+      "raw": {
+        "place_id": 148533483,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 4640834,
+        "lat": "55.6052248",
+        "lon": "12.9978545",
+        "category": "highway",
+        "type": "pedestrian",
+        "place_rank": 26,
+        "importance": 0.053406900892652744,
+        "addresstype": "road",
+        "name": "Landbygatan",
+        "display_name": "Landbygatan, Gamla Staden, Norr, Malmö, Malmö kommun, Skåne län, 211 33, Sverige",
+        "address": {
+          "road": "Landbygatan",
+          "suburb": "Gamla Staden",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "211 33",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6051324",
+          "55.6053173",
+          "12.9974189",
+          "12.9982900"
+        ]
+      }
+    }
+  ]
+}

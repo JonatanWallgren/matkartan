@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Västra Vallgatan 43, 432 41 Varberg, Varberg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:40.559Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/147162878",
+      "latitude": 57.1053371,
+      "longitude": 12.248401,
+      "displayName": "Västra Vallgatan, Mariedal, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+      "name": "Västra Vallgatan",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": null,
+        "postalCode": "432 41",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "living_street",
+      "rawImportance": 0.05339167696650641,
+      "raw": {
+        "place_id": 164990987,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 147162878,
+        "lat": "57.1053371",
+        "lon": "12.2484010",
+        "category": "highway",
+        "type": "living_street",
+        "place_rank": 26,
+        "importance": 0.05339167696650641,
+        "addresstype": "road",
+        "name": "Västra Vallgatan",
+        "display_name": "Västra Vallgatan, Mariedal, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+        "address": {
+          "road": "Västra Vallgatan",
+          "quarter": "Mariedal",
+          "suburb": "Brunnsberg",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1043365",
+          "57.1063342",
+          "12.2481619",
+          "12.2486528"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/202067941",
+      "latitude": 57.1075903,
+      "longitude": 12.2489466,
+      "displayName": "Västra Vallgatan, Mariedal, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+      "name": "Västra Vallgatan",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": null,
+        "postalCode": "432 41",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339167696650641,
+      "raw": {
+        "place_id": 165405327,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 202067941,
+        "lat": "57.1075903",
+        "lon": "12.2489466",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339167696650641,
+        "addresstype": "road",
+        "name": "Västra Vallgatan",
+        "display_name": "Västra Vallgatan, Mariedal, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+        "address": {
+          "road": "Västra Vallgatan",
+          "quarter": "Mariedal",
+          "suburb": "Brunnsberg",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1069594",
+          "57.1082021",
+          "12.2488064",
+          "12.2491454"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/202067940",
+      "latitude": 57.1096999,
+      "longitude": 12.2494498,
+      "displayName": "Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+      "name": "Västra Vallgatan",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": null,
+        "postalCode": "432 41",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339167696650641,
+      "raw": {
+        "place_id": 165149571,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 202067940,
+        "lat": "57.1096999",
+        "lon": "12.2494498",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339167696650641,
+        "addresstype": "road",
+        "name": "Västra Vallgatan",
+        "display_name": "Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+        "address": {
+          "road": "Västra Vallgatan",
+          "suburb": "Brunnsberg",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1093192",
+          "57.1100806",
+          "12.2493812",
+          "12.2495185"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/34421879",
+      "latitude": 57.1036609,
+      "longitude": 12.2479916,
+      "displayName": "Västra Vallgatan, Mariedal, Sörse, Varberg, Varbergs kommun, Hallands län, 432 44, Sverige",
+      "name": "Västra Vallgatan",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": null,
+        "postalCode": "432 44",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339167696650641,
+      "raw": {
+        "place_id": 162900324,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 34421879,
+        "lat": "57.1036609",
+        "lon": "12.2479916",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339167696650641,
+        "addresstype": "road",
+        "name": "Västra Vallgatan",
+        "display_name": "Västra Vallgatan, Mariedal, Sörse, Varberg, Varbergs kommun, Hallands län, 432 44, Sverige",
+        "address": {
+          "road": "Västra Vallgatan",
+          "quarter": "Mariedal",
+          "suburb": "Sörse",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 44",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1029802",
+          "57.1043365",
+          "12.2478423",
+          "12.2481619"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/142965958",
+      "latitude": 57.1107363,
+      "longitude": 12.2496213,
+      "displayName": "Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 45, Sverige",
+      "name": "Västra Vallgatan",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": null,
+        "postalCode": "432 45",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339167696650641,
+      "raw": {
+        "place_id": 164974713,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 142965958,
+        "lat": "57.1107363",
+        "lon": "12.2496213",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339167696650641,
+        "addresstype": "road",
+        "name": "Västra Vallgatan",
+        "display_name": "Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 45, Sverige",
+        "address": {
+          "road": "Västra Vallgatan",
+          "suburb": "Brunnsberg",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 45",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1100806",
+          "57.1113866",
+          "12.2495185",
+          "12.2497513"
+        ]
+      }
+    }
+  ]
+}

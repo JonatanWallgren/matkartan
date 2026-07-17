@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Västra Kanalgatan 2, 652 24 Karlstad, Karlstad, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:39.438Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/108352784",
+      "latitude": 59.3802579,
+      "longitude": 13.5110725,
+      "displayName": "2, Västra Kanalgatan, Bryggudden, Hagaborg, Haga, Karlstad, Karlstads kommun, Värmlands län, 652 24, Sverige",
+      "name": "",
+      "address": {
+        "road": "Västra Kanalgatan",
+        "houseNumber": "2",
+        "postalCode": "652 24",
+        "locality": "Karlstad",
+        "municipality": "Karlstads kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "yes",
+      "rawImportance": 0.00006476157778281862,
+      "raw": {
+        "place_id": 169356543,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 108352784,
+        "lat": "59.3802579",
+        "lon": "13.5110725",
+        "category": "building",
+        "type": "yes",
+        "place_rank": 30,
+        "importance": 0.00006476157778281862,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "2, Västra Kanalgatan, Bryggudden, Hagaborg, Haga, Karlstad, Karlstads kommun, Värmlands län, 652 24, Sverige",
+        "address": {
+          "house_number": "2",
+          "road": "Västra Kanalgatan",
+          "neighbourhood": "Bryggudden",
+          "quarter": "Hagaborg",
+          "suburb": "Haga",
+          "city": "Karlstad",
+          "municipality": "Karlstads kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "652 24",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3801948",
+          "59.3803210",
+          "13.5109584",
+          "13.5111866"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/858085029",
+      "latitude": 59.3802608,
+      "longitude": 13.5110691,
+      "displayName": "Café Slusswakten, 2, Västra Kanalgatan, Bryggudden, Hagaborg, Haga, Karlstad, Karlstads kommun, Värmlands län, 652 24, Sverige",
+      "name": "Café Slusswakten",
+      "address": {
+        "road": "Västra Kanalgatan",
+        "houseNumber": "2",
+        "postalCode": "652 24",
+        "locality": "Karlstad",
+        "municipality": "Karlstads kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00006476157778281862,
+      "raw": {
+        "place_id": 162703985,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 858085029,
+        "lat": "59.3802608",
+        "lon": "13.5110691",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00006476157778281862,
+        "addresstype": "amenity",
+        "name": "Café Slusswakten",
+        "display_name": "Café Slusswakten, 2, Västra Kanalgatan, Bryggudden, Hagaborg, Haga, Karlstad, Karlstads kommun, Värmlands län, 652 24, Sverige",
+        "address": {
+          "amenity": "Café Slusswakten",
+          "house_number": "2",
+          "road": "Västra Kanalgatan",
+          "neighbourhood": "Bryggudden",
+          "quarter": "Hagaborg",
+          "suburb": "Haga",
+          "city": "Karlstad",
+          "municipality": "Karlstads kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "652 24",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3802108",
+          "59.3803108",
+          "13.5110191",
+          "13.5111191"
+        ]
+      }
+    }
+  ]
+}

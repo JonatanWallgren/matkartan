@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Kyrkbyvägen 17, 785 44 Dala-Floda, Gagnef, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:03.811Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/9890667221",
+      "latitude": 60.5063283,
+      "longitude": 14.7945446,
+      "displayName": "17, Kyrkbyvägen, Holsåker, Dala-Floda, Gagnefs kommun, Dalarnas län, 786 95, Sverige",
+      "name": "",
+      "address": {
+        "road": "Kyrkbyvägen",
+        "houseNumber": "17",
+        "postalCode": "786 95",
+        "locality": "Dala-Floda",
+        "municipality": "Gagnefs kommun",
+        "county": "Dalarnas län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00005451972228575597,
+      "raw": {
+        "place_id": 162503360,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 9890667221,
+        "lat": "60.5063283",
+        "lon": "14.7945446",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00005451972228575597,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "17, Kyrkbyvägen, Holsåker, Dala-Floda, Gagnefs kommun, Dalarnas län, 786 95, Sverige",
+        "address": {
+          "house_number": "17",
+          "road": "Kyrkbyvägen",
+          "hamlet": "Holsåker",
+          "village": "Dala-Floda",
+          "municipality": "Gagnefs kommun",
+          "county": "Dalarnas län",
+          "ISO3166-2-lvl4": "SE-W",
+          "postcode": "786 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.5062783",
+          "60.5063783",
+          "14.7944946",
+          "14.7945946"
+        ]
+      }
+    }
+  ]
+}

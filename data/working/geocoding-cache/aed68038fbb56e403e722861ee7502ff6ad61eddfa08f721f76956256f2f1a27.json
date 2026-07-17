@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Storgatan 38, 262 32 Ängelholm, Ängelholm, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:52.904Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/11473034512",
+      "latitude": 56.2435363,
+      "longitude": 12.8625635,
+      "displayName": "Hemtex, 38, Storgatan, Ängelholm, Ängelholms kommun, Skåne län, 262 32, Sverige",
+      "name": "Hemtex",
+      "address": {
+        "road": "Storgatan",
+        "houseNumber": "38",
+        "postalCode": "262 32",
+        "locality": "Ängelholm",
+        "municipality": "Ängelholms kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "interior_decoration",
+      "rawImportance": 0.00005744029907678366,
+      "raw": {
+        "place_id": 164815558,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11473034512,
+        "lat": "56.2435363",
+        "lon": "12.8625635",
+        "category": "shop",
+        "type": "interior_decoration",
+        "place_rank": 30,
+        "importance": 0.00005744029907678366,
+        "addresstype": "shop",
+        "name": "Hemtex",
+        "display_name": "Hemtex, 38, Storgatan, Ängelholm, Ängelholms kommun, Skåne län, 262 32, Sverige",
+        "address": {
+          "shop": "Hemtex",
+          "house_number": "38",
+          "road": "Storgatan",
+          "town": "Ängelholm",
+          "municipality": "Ängelholms kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "262 32",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.2434863",
+          "56.2435863",
+          "12.8625135",
+          "12.8626135"
+        ]
+      }
+    }
+  ]
+}

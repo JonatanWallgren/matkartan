@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Skrea Backe 101, 311 92 Falkenberg, Falkenberg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:55.477Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/342273048",
+      "latitude": 56.8890059,
+      "longitude": 12.5762624,
+      "displayName": "Skrea backe, Källstorp, Skrea, Falkenbergs kommun, Hallands län, 311 70, Sverige",
+      "name": "Skrea backe",
+      "address": {
+        "road": "Skrea backe",
+        "houseNumber": null,
+        "postalCode": "311 70",
+        "locality": "Skrea",
+        "municipality": "Falkenbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.05338965362020291,
+      "raw": {
+        "place_id": 165303389,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 342273048,
+        "lat": "56.8890059",
+        "lon": "12.5762624",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.05338965362020291,
+        "addresstype": "road",
+        "name": "Skrea backe",
+        "display_name": "Skrea backe, Källstorp, Skrea, Falkenbergs kommun, Hallands län, 311 70, Sverige",
+        "address": {
+          "road": "Skrea backe",
+          "hamlet": "Källstorp",
+          "village": "Skrea",
+          "municipality": "Falkenbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "311 70",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8843013",
+          "56.8938642",
+          "12.5736889",
+          "12.5793130"
+        ]
+      }
+    }
+  ]
+}

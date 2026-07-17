@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Primusgatan 116, 112 67 Stockholm, Stockholm, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:33.391Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/409168670",
+      "latitude": 59.323011,
+      "longitude": 18.0071446,
+      "displayName": "Lux, 116, Primusgatan, Lilla Essingen, Kungsholmens stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 112 67, Sverige",
+      "name": "Lux",
+      "address": {
+        "road": "Primusgatan",
+        "houseNumber": "116",
+        "postalCode": "112 67",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.0000840184634164495,
+      "raw": {
+        "place_id": 166298185,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 409168670,
+        "lat": "59.3230110",
+        "lon": "18.0071446",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.0000840184634164495,
+        "addresstype": "amenity",
+        "name": "Lux",
+        "display_name": "Lux, 116, Primusgatan, Lilla Essingen, Kungsholmens stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 112 67, Sverige",
+        "address": {
+          "amenity": "Lux",
+          "house_number": "116",
+          "road": "Primusgatan",
+          "suburb": "Lilla Essingen",
+          "city_district": "Kungsholmens stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "112 67",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3229610",
+          "59.3230610",
+          "18.0070946",
+          "18.0071946"
+        ]
+      }
+    }
+  ]
+}

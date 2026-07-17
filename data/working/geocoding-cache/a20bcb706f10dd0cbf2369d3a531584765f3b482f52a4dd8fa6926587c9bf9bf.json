@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Gullmarsplan 4, 121 40 Johanneshov, Stockholm, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:05.871Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/2984209842",
+      "latitude": 59.298476,
+      "longitude": 18.0790796,
+      "displayName": "4, Gullmarsplan, Johanneshov, Enskede-Årsta-Vantörs stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 121 40, Sverige",
+      "name": "",
+      "address": {
+        "road": "Gullmarsplan",
+        "houseNumber": "4",
+        "postalCode": "121 40",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.0000840184634164495,
+      "raw": {
+        "place_id": 166306690,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2984209842,
+        "lat": "59.2984760",
+        "lon": "18.0790796",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.0000840184634164495,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "4, Gullmarsplan, Johanneshov, Enskede-Årsta-Vantörs stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 121 40, Sverige",
+        "address": {
+          "house_number": "4",
+          "road": "Gullmarsplan",
+          "suburb": "Johanneshov",
+          "city_district": "Enskede-Årsta-Vantörs stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "121 40",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.2984260",
+          "59.2985260",
+          "18.0790296",
+          "18.0791296"
+        ]
+      }
+    }
+  ]
+}

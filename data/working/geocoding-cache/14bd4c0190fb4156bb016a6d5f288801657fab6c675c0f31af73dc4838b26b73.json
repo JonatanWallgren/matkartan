@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Trollharen 114, 826 74 Ljusne, Söderhamn, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:11.733Z",
+  "normalizedCandidates": []
+}

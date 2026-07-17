@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Kungsgatan 43, 961 35 Boden, Boden, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:44.138Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/13506456001",
+      "latitude": 65.8251747,
+      "longitude": 21.690298,
+      "displayName": "Bryggmästarn, 43, Kungsgatan, Boden, Bodens kommun, Norrbottens län, 961 61, Sverige",
+      "name": "Bryggmästarn",
+      "address": {
+        "road": "Kungsgatan",
+        "houseNumber": "43",
+        "postalCode": "961 61",
+        "locality": "Boden",
+        "municipality": "Bodens kommun",
+        "county": "Norrbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "bar",
+      "rawImportance": 0.00005753643091473285,
+      "raw": {
+        "place_id": 273358854,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13506456001,
+        "lat": "65.8251747",
+        "lon": "21.6902980",
+        "category": "amenity",
+        "type": "bar",
+        "place_rank": 30,
+        "importance": 0.00005753643091473285,
+        "addresstype": "amenity",
+        "name": "Bryggmästarn",
+        "display_name": "Bryggmästarn, 43, Kungsgatan, Boden, Bodens kommun, Norrbottens län, 961 61, Sverige",
+        "address": {
+          "amenity": "Bryggmästarn",
+          "house_number": "43",
+          "road": "Kungsgatan",
+          "town": "Boden",
+          "municipality": "Bodens kommun",
+          "county": "Norrbottens län",
+          "ISO3166-2-lvl4": "SE-BD",
+          "postcode": "961 61",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "65.8251247",
+          "65.8252247",
+          "21.6902480",
+          "21.6903480"
+        ]
+      }
+    }
+  ]
+}

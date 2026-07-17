@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Landbrogatan 9, 371 34 Karlskrona, Karlskrona, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:57.781Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/1510306908",
+      "latitude": 56.1631905,
+      "longitude": 15.5846139,
+      "displayName": "9, Landbrogatan, Möllebacken, Pottholmen, Karlskrona, Karlskrona kommun, Blekinge län, 371 36, Sverige",
+      "name": "",
+      "address": {
+        "road": "Landbrogatan",
+        "houseNumber": "9",
+        "postalCode": "371 36",
+        "locality": "Karlskrona",
+        "municipality": "Karlskrona kommun",
+        "county": "Blekinge län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00006364309147779076,
+      "raw": {
+        "place_id": 164500818,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1510306908,
+        "lat": "56.1631905",
+        "lon": "15.5846139",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00006364309147779076,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "9, Landbrogatan, Möllebacken, Pottholmen, Karlskrona, Karlskrona kommun, Blekinge län, 371 36, Sverige",
+        "address": {
+          "house_number": "9",
+          "road": "Landbrogatan",
+          "neighbourhood": "Möllebacken",
+          "suburb": "Pottholmen",
+          "city": "Karlskrona",
+          "municipality": "Karlskrona kommun",
+          "county": "Blekinge län",
+          "ISO3166-2-lvl4": "SE-K",
+          "postcode": "371 36",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.1631405",
+          "56.1632405",
+          "15.5845639",
+          "15.5846639"
+        ]
+      }
+    }
+  ]
+}

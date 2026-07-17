@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Klostergatan 14B, 222 22 Lund, Lund, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:39.023Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/43320820",
+      "latitude": 55.7040753,
+      "longitude": 13.1901781,
+      "displayName": "Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+      "name": "Klostergatan",
+      "address": {
+        "road": "Klostergatan",
+        "houseNumber": null,
+        "postalCode": "222 22",
+        "locality": "Lund",
+        "municipality": "Lunds kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05340193255512318,
+      "raw": {
+        "place_id": 146406792,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 43320820,
+        "lat": "55.7040753",
+        "lon": "13.1901781",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05340193255512318,
+        "addresstype": "road",
+        "name": "Klostergatan",
+        "display_name": "Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+        "address": {
+          "road": "Klostergatan",
+          "neighbourhood": "Stadskärnan",
+          "city_district": "Centrum",
+          "city": "Lund",
+          "municipality": "Lunds kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "222 22",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.7040128",
+          "55.7041322",
+          "13.1891114",
+          "13.1912444"
+        ]
+      }
+    }
+  ]
+}

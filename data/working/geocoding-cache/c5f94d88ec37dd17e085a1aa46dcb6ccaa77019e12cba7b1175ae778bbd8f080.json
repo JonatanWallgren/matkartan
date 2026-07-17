@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Refshalevej 167A, 1432 Copenhagen K, Copenhagen, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:51.606Z",
+  "normalizedCandidates": []
+}

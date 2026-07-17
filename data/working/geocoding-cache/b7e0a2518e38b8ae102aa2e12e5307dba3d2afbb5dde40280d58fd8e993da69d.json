@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Skärså 448, 826 91 Söderhamn, Söderhamn, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:14.007Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/441906506",
+      "latitude": 61.3765091,
+      "longitude": 17.1015062,
+      "displayName": "Skärså, Söderhamns kommun, Gävleborgs län, 826 91, Sverige",
+      "name": "Skärså",
+      "address": {
+        "road": null,
+        "houseNumber": null,
+        "postalCode": "826 91",
+        "locality": "Skärså",
+        "municipality": "Söderhamns kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "village",
+      "rawImportance": 0.14672176165407794,
+      "raw": {
+        "place_id": 167572333,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 441906506,
+        "lat": "61.3765091",
+        "lon": "17.1015062",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.14672176165407794,
+        "addresstype": "village",
+        "name": "Skärså",
+        "display_name": "Skärså, Söderhamns kommun, Gävleborgs län, 826 91, Sverige",
+        "address": {
+          "village": "Skärså",
+          "municipality": "Söderhamns kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "826 91",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "61.3565091",
+          "61.3965091",
+          "17.0815062",
+          "17.1215062"
+        ]
+      }
+    }
+  ]
+}

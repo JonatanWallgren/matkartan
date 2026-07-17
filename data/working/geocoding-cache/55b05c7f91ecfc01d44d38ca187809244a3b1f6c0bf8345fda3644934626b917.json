@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Solgårdsstigen 6, 764 56 Grisslehamn, Grisslehamn, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:21.680Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/38811266",
+      "latitude": 60.1021838,
+      "longitude": 18.8091129,
+      "displayName": "Solgårdsstigen, Byholma, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+      "name": "Solgårdsstigen",
+      "address": {
+        "road": "Solgårdsstigen",
+        "houseNumber": null,
+        "postalCode": "760 45",
+        "locality": "Grisslehamn",
+        "municipality": "Norrtälje kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.053391426718547304,
+      "raw": {
+        "place_id": 166118399,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 38811266,
+        "lat": "60.1021838",
+        "lon": "18.8091129",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.053391426718547304,
+        "addresstype": "road",
+        "name": "Solgårdsstigen",
+        "display_name": "Solgårdsstigen, Byholma, Grisslehamn, Norrtälje kommun, Stockholms län, 760 45, Sverige",
+        "address": {
+          "road": "Solgårdsstigen",
+          "hamlet": "Byholma",
+          "village": "Grisslehamn",
+          "municipality": "Norrtälje kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "760 45",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.1004639",
+          "60.1039224",
+          "18.8081598",
+          "18.8094605"
+        ]
+      }
+    }
+  ]
+}

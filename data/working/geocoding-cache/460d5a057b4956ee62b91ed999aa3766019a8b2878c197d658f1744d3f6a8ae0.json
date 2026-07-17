@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Bernshammar 21, 731 12 Kolsva, Kolsva, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:15.306Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/1456520658",
+      "latitude": 59.6685588,
+      "longitude": 15.7623003,
+      "displayName": "21, Kolsva-Valbricka VSF, Bernshammar, Kolsva, Skinnskattebergs kommun, Västmanlands län, 731 15, Sverige",
+      "name": "",
+      "address": {
+        "road": "Kolsva-Valbricka VSF",
+        "houseNumber": "21",
+        "postalCode": "731 15",
+        "locality": "Kolsva",
+        "municipality": "Skinnskattebergs kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "yes",
+      "rawImportance": 0.00005391546501864679,
+      "raw": {
+        "place_id": 161197572,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1456520658,
+        "lat": "59.6685588",
+        "lon": "15.7623003",
+        "category": "building",
+        "type": "yes",
+        "place_rank": 30,
+        "importance": 0.00005391546501864679,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "21, Kolsva-Valbricka VSF, Bernshammar, Kolsva, Skinnskattebergs kommun, Västmanlands län, 731 15, Sverige",
+        "address": {
+          "house_number": "21",
+          "road": "Kolsva-Valbricka VSF",
+          "hamlet": "Bernshammar",
+          "village": "Kolsva",
+          "municipality": "Skinnskattebergs kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "731 15",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6684983",
+          "59.6686192",
+          "15.7620826",
+          "15.7625180"
+        ]
+      }
+    }
+  ]
+}

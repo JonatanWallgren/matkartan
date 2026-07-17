@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Slakthuset, Lilla Waterloogatan 15, 415 02 Göteborg, Göteborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:37.475Z",
+  "normalizedCandidates": []
+}

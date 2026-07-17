@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "William Gibsons väg 1, 433 76 Jonsered, Jonsered, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:33.999Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/12954916238",
+      "latitude": 57.748881,
+      "longitude": 12.1761376,
+      "displayName": "Gibsons Hotell, 1A, William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+      "name": "Gibsons Hotell",
+      "address": {
+        "road": "William Gibsons väg",
+        "houseNumber": "1A",
+        "postalCode": "433 76",
+        "locality": "Jonsered",
+        "municipality": "Partille kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "hotel",
+      "rawImportance": 0.00005680704966807076,
+      "raw": {
+        "place_id": 165044761,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 12954916238,
+        "lat": "57.7488810",
+        "lon": "12.1761376",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 0.00005680704966807076,
+        "addresstype": "tourism",
+        "name": "Gibsons Hotell",
+        "display_name": "Gibsons Hotell, 1A, William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+        "address": {
+          "tourism": "Gibsons Hotell",
+          "house_number": "1A",
+          "road": "William Gibsons väg",
+          "village": "Jonsered",
+          "municipality": "Partille kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "433 76",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7488310",
+          "57.7489310",
+          "12.1760876",
+          "12.1761876"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1417856567",
+      "latitude": 57.7527372,
+      "longitude": 12.1794725,
+      "displayName": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+      "name": "William Gibsons väg",
+      "address": {
+        "road": "William Gibsons väg",
+        "houseNumber": null,
+        "postalCode": "433 76",
+        "locality": "Jonsered",
+        "municipality": "Partille kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "living_street",
+      "rawImportance": 0.05339014038300142,
+      "raw": {
+        "place_id": 163029658,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1417856567,
+        "lat": "57.7527372",
+        "lon": "12.1794725",
+        "category": "highway",
+        "type": "living_street",
+        "place_rank": 26,
+        "importance": 0.05339014038300142,
+        "addresstype": "road",
+        "name": "William Gibsons väg",
+        "display_name": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+        "address": {
+          "road": "William Gibsons väg",
+          "village": "Jonsered",
+          "municipality": "Partille kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "433 76",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7520288",
+          "57.7531725",
+          "12.1772345",
+          "12.1817863"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1279131749",
+      "latitude": 57.7516062,
+      "longitude": 12.1758236,
+      "displayName": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+      "name": "William Gibsons väg",
+      "address": {
+        "road": "William Gibsons väg",
+        "houseNumber": null,
+        "postalCode": "433 76",
+        "locality": "Jonsered",
+        "municipality": "Partille kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.05339014038300142,
+      "raw": {
+        "place_id": 165220262,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1279131749,
+        "lat": "57.7516062",
+        "lon": "12.1758236",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.05339014038300142,
+        "addresstype": "road",
+        "name": "William Gibsons väg",
+        "display_name": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+        "address": {
+          "road": "William Gibsons väg",
+          "village": "Jonsered",
+          "municipality": "Partille kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "433 76",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7505108",
+          "57.7520288",
+          "12.1751138",
+          "12.1772345"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/387942597",
+      "latitude": 57.751783,
+      "longitude": 12.1780031,
+      "displayName": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+      "name": "William Gibsons väg",
+      "address": {
+        "road": "William Gibsons väg",
+        "houseNumber": null,
+        "postalCode": "433 76",
+        "locality": "Jonsered",
+        "municipality": "Partille kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "service",
+      "rawImportance": 0.04005680704966811,
+      "raw": {
+        "place_id": 165124653,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 387942597,
+        "lat": "57.7517830",
+        "lon": "12.1780031",
+        "category": "highway",
+        "type": "service",
+        "place_rank": 27,
+        "importance": 0.04005680704966811,
+        "addresstype": "road",
+        "name": "William Gibsons väg",
+        "display_name": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+        "address": {
+          "road": "William Gibsons väg",
+          "village": "Jonsered",
+          "municipality": "Partille kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "433 76",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7514817",
+          "57.7520288",
+          "12.1772345",
+          "12.1787507"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1085858414",
+      "latitude": 57.7497348,
+      "longitude": 12.1733934,
+      "displayName": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+      "name": "William Gibsons väg",
+      "address": {
+        "road": "William Gibsons väg",
+        "houseNumber": null,
+        "postalCode": "433 76",
+        "locality": "Jonsered",
+        "municipality": "Partille kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "path",
+      "rawImportance": 0.04005680704966811,
+      "raw": {
+        "place_id": 165043234,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1085858414,
+        "lat": "57.7497348",
+        "lon": "12.1733934",
+        "category": "highway",
+        "type": "path",
+        "place_rank": 27,
+        "importance": 0.04005680704966811,
+        "addresstype": "road",
+        "name": "William Gibsons väg",
+        "display_name": "William Gibsons väg, Jonsered, Partille kommun, Västra Götalands län, 433 76, Sverige",
+        "address": {
+          "road": "William Gibsons väg",
+          "village": "Jonsered",
+          "municipality": "Partille kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "433 76",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7496003",
+          "57.7498549",
+          "12.1724438",
+          "12.1743455"
+        ]
+      }
+    }
+  ]
+}

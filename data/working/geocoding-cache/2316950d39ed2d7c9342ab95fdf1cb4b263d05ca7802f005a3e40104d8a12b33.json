@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Stålverksgatan 6, 417 07 Göteborg, Göteborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:36.158Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/114451895",
+      "latitude": 57.7213656,
+      "longitude": 11.9773245,
+      "displayName": "6, Stålverksgatan, Ringöns industriområde, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 07, Sverige",
+      "name": "",
+      "address": {
+        "road": "Stålverksgatan",
+        "houseNumber": "6",
+        "postalCode": "417 07",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "yes",
+      "rawImportance": 0.00007775005722128661,
+      "raw": {
+        "place_id": 163566233,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 114451895,
+        "lat": "57.7213656",
+        "lon": "11.9773245",
+        "category": "building",
+        "type": "yes",
+        "place_rank": 30,
+        "importance": 0.00007775005722128661,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "6, Stålverksgatan, Ringöns industriområde, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 07, Sverige",
+        "address": {
+          "house_number": "6",
+          "road": "Stålverksgatan",
+          "industrial": "Ringöns industriområde",
+          "suburb": "Kvillebäcken",
+          "city_district": "Hisingen",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "417 07",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7212203",
+          "57.7215215",
+          "11.9770257",
+          "11.9776110"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/11933227169",
+      "latitude": 57.7217152,
+      "longitude": 11.9768154,
+      "displayName": "Monument 031, 6, Stålverksgatan, Ringöns industriområde, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 07, Sverige",
+      "name": "Monument 031",
+      "address": {
+        "road": "Stålverksgatan",
+        "houseNumber": "6",
+        "postalCode": "417 07",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "events_venue",
+      "rawImportance": 0.00007775005722128661,
+      "raw": {
+        "place_id": 163665347,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11933227169,
+        "lat": "57.7217152",
+        "lon": "11.9768154",
+        "category": "amenity",
+        "type": "events_venue",
+        "place_rank": 30,
+        "importance": 0.00007775005722128661,
+        "addresstype": "amenity",
+        "name": "Monument 031",
+        "display_name": "Monument 031, 6, Stålverksgatan, Ringöns industriområde, Kvillebäcken, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 417 07, Sverige",
+        "address": {
+          "amenity": "Monument 031",
+          "house_number": "6",
+          "road": "Stålverksgatan",
+          "industrial": "Ringöns industriområde",
+          "suburb": "Kvillebäcken",
+          "city_district": "Hisingen",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "417 07",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7216652",
+          "57.7217652",
+          "11.9767654",
+          "11.9768654"
+        ]
+      }
+    }
+  ]
+}

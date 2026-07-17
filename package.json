@@ -1,0 +1,17 @@
+{
+  "name": "matkartan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node scripts/build-public-data.mjs",
+    "geocode": "node scripts/geocode-records.mjs",
+    "geocode:review": "node scripts/generate-geocoding-review.mjs",
+    "geocode:apply": "node scripts/apply-geocoding-decisions.mjs",
+    "review": "npm run geocode:review && npm run dev",
+    "check": "npm run validate:data && npm run build:data && npm test",
+    "validate:data": "node scripts/validate-data.mjs",
+    "test": "node --test",
+    "dev": "node scripts/dev-server.mjs"
+  }
+}

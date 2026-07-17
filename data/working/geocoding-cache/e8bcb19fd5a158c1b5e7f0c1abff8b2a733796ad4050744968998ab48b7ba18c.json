@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Broviksvägen 3, 664 92 Värmskog, Grums, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:17.200Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/4264241091",
+      "latitude": 59.4524424,
+      "longitude": 12.9128679,
+      "displayName": "Värmskogs café, 3, Broviksvägen, Värmskog, Grums kommun, Värmlands län, 664 92, Sverige",
+      "name": "Värmskogs café",
+      "address": {
+        "road": "Broviksvägen",
+        "houseNumber": "3",
+        "postalCode": "664 92",
+        "locality": "Värmskog",
+        "municipality": "Grums kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "cafe",
+      "rawImportance": 0.00005323491264205413,
+      "raw": {
+        "place_id": 162178746,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4264241091,
+        "lat": "59.4524424",
+        "lon": "12.9128679",
+        "category": "amenity",
+        "type": "cafe",
+        "place_rank": 30,
+        "importance": 0.00005323491264205413,
+        "addresstype": "amenity",
+        "name": "Värmskogs café",
+        "display_name": "Värmskogs café, 3, Broviksvägen, Värmskog, Grums kommun, Värmlands län, 664 92, Sverige",
+        "address": {
+          "amenity": "Värmskogs café",
+          "house_number": "3",
+          "road": "Broviksvägen",
+          "hamlet": "Värmskog",
+          "municipality": "Grums kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "664 92",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.4523924",
+          "59.4524924",
+          "12.9128179",
+          "12.9129179"
+        ]
+      }
+    }
+  ]
+}

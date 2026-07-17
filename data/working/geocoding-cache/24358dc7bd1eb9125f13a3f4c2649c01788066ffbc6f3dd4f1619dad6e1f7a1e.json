@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Ystadsgatan 32, 214 24 Malmö, Malmö, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:47.371Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/4254748225",
+      "latitude": 55.5897283,
+      "longitude": 13.0164016,
+      "displayName": "32, Ystadsgatan, Norra Sofielund, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 43, Sverige",
+      "name": "",
+      "address": {
+        "road": "Ystadsgatan",
+        "houseNumber": "32",
+        "postalCode": "214 43",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 147215313,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4254748225,
+        "lat": "55.5897283",
+        "lon": "13.0164016",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "32, Ystadsgatan, Norra Sofielund, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 43, Sverige",
+        "address": {
+          "house_number": "32",
+          "road": "Ystadsgatan",
+          "suburb": "Norra Sofielund",
+          "city_district": "Innerstaden",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "214 43",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.5896783",
+          "55.5897783",
+          "13.0163516",
+          "13.0164516"
+        ]
+      }
+    }
+  ]
+}

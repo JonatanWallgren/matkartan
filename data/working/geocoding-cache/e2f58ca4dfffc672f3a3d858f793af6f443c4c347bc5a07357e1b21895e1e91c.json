@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Järnvägsgatan 8, 652 25 Karlstad, Karlstad, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:04.486Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/113214336",
+      "latitude": 59.3795152,
+      "longitude": 13.4996214,
+      "displayName": "8, Järnvägsgatan, Kasernhöjden, Tingvalla, Karlstad, Karlstads kommun, Värmlands län, 652 25, Sverige",
+      "name": "",
+      "address": {
+        "road": "Järnvägsgatan",
+        "houseNumber": "8",
+        "postalCode": "652 25",
+        "locality": "Karlstad",
+        "municipality": "Karlstads kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "apartments",
+      "rawImportance": 0.00006476157778281862,
+      "raw": {
+        "place_id": 162319858,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 113214336,
+        "lat": "59.3795152",
+        "lon": "13.4996214",
+        "category": "building",
+        "type": "apartments",
+        "place_rank": 30,
+        "importance": 0.00006476157778281862,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "8, Järnvägsgatan, Kasernhöjden, Tingvalla, Karlstad, Karlstads kommun, Värmlands län, 652 25, Sverige",
+        "address": {
+          "house_number": "8",
+          "road": "Järnvägsgatan",
+          "quarter": "Kasernhöjden",
+          "hamlet": "Tingvalla",
+          "city": "Karlstad",
+          "municipality": "Karlstads kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "652 25",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3793494",
+          "59.3796200",
+          "13.4994794",
+          "13.5000960"
+        ]
+      }
+    }
+  ]
+}

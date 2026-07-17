@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Brahegatan 39, 563 32 Gränna, Jönköping, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:15.369Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/13905344519",
+      "latitude": 58.0224665,
+      "longitude": 14.4669035,
+      "displayName": "Polkabageriet, 39B, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 32, Sverige",
+      "name": "Polkabageriet",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": "39B",
+        "postalCode": "563 32",
+        "locality": "Gränna",
+        "municipality": "Jönköpings kommun",
+        "county": "Jönköpings län",
+        "countryCode": "se"
+      },
+      "matchType": "convenience",
+      "rawImportance": 0.00005699931334396914,
+      "raw": {
+        "place_id": 419910642,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13905344519,
+        "lat": "58.0224665",
+        "lon": "14.4669035",
+        "category": "shop",
+        "type": "convenience",
+        "place_rank": 30,
+        "importance": 0.00005699931334396914,
+        "addresstype": "shop",
+        "name": "Polkabageriet",
+        "display_name": "Polkabageriet, 39B, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 32, Sverige",
+        "address": {
+          "shop": "Polkabageriet",
+          "house_number": "39B",
+          "road": "Brahegatan",
+          "hamlet": "Norra Boarp",
+          "town": "Gränna",
+          "municipality": "Jönköpings kommun",
+          "county": "Jönköpings län",
+          "ISO3166-2-lvl4": "SE-F",
+          "postcode": "563 32",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.0224165",
+          "58.0225165",
+          "14.4668535",
+          "14.4669535"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/13905344520",
+      "latitude": 58.0223606,
+      "longitude": 14.4667413,
+      "displayName": "Polkagriskokeri, 39A, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 32, Sverige",
+      "name": "Polkagriskokeri",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": "39A",
+        "postalCode": "563 32",
+        "locality": "Gränna",
+        "municipality": "Jönköpings kommun",
+        "county": "Jönköpings län",
+        "countryCode": "se"
+      },
+      "matchType": "yes",
+      "rawImportance": 0.00005699931334396914,
+      "raw": {
+        "place_id": 419910643,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13905344520,
+        "lat": "58.0223606",
+        "lon": "14.4667413",
+        "category": "shop",
+        "type": "yes",
+        "place_rank": 30,
+        "importance": 0.00005699931334396914,
+        "addresstype": "shop",
+        "name": "Polkagriskokeri",
+        "display_name": "Polkagriskokeri, 39A, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 32, Sverige",
+        "address": {
+          "shop": "Polkagriskokeri",
+          "house_number": "39A",
+          "road": "Brahegatan",
+          "hamlet": "Norra Boarp",
+          "town": "Gränna",
+          "municipality": "Jönköpings kommun",
+          "county": "Jönköpings län",
+          "ISO3166-2-lvl4": "SE-F",
+          "postcode": "563 32",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.0223106",
+          "58.0224106",
+          "14.4666913",
+          "14.4667913"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/13300243806",
+      "latitude": 58.022466,
+      "longitude": 14.4668744,
+      "displayName": "39B, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 31, Sverige",
+      "name": "",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": "39B",
+        "postalCode": "563 31",
+        "locality": "Gränna",
+        "municipality": "Jönköpings kommun",
+        "county": "Jönköpings län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00005699931334396914,
+      "raw": {
+        "place_id": 159950007,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13300243806,
+        "lat": "58.0224660",
+        "lon": "14.4668744",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00005699931334396914,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "39B, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 31, Sverige",
+        "address": {
+          "house_number": "39B",
+          "road": "Brahegatan",
+          "hamlet": "Norra Boarp",
+          "town": "Gränna",
+          "municipality": "Jönköpings kommun",
+          "county": "Jönköpings län",
+          "ISO3166-2-lvl4": "SE-F",
+          "postcode": "563 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.0224160",
+          "58.0225160",
+          "14.4668244",
+          "14.4669244"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/13300243805",
+      "latitude": 58.0222779,
+      "longitude": 14.4666526,
+      "displayName": "39A, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 31, Sverige",
+      "name": "",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": "39A",
+        "postalCode": "563 31",
+        "locality": "Gränna",
+        "municipality": "Jönköpings kommun",
+        "county": "Jönköpings län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00005699931334396914,
+      "raw": {
+        "place_id": 159994616,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13300243805,
+        "lat": "58.0222779",
+        "lon": "14.4666526",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00005699931334396914,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "39A, Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 31, Sverige",
+        "address": {
+          "house_number": "39A",
+          "road": "Brahegatan",
+          "hamlet": "Norra Boarp",
+          "town": "Gränna",
+          "municipality": "Jönköpings kommun",
+          "county": "Jönköpings län",
+          "ISO3166-2-lvl4": "SE-F",
+          "postcode": "563 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.0222279",
+          "58.0223279",
+          "14.4666026",
+          "14.4667026"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/547495539",
+      "latitude": 58.0204332,
+      "longitude": 14.4646219,
+      "displayName": "Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 32, Sverige",
+      "name": "Brahegatan",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": null,
+        "postalCode": "563 32",
+        "locality": "Gränna",
+        "municipality": "Jönköpings kommun",
+        "county": "Jönköpings län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.053390332646677315,
+      "raw": {
+        "place_id": 159964001,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 547495539,
+        "lat": "58.0204332",
+        "lon": "14.4646219",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.053390332646677315,
+        "addresstype": "road",
+        "name": "Brahegatan",
+        "display_name": "Brahegatan, Norra Boarp, Gränna, Jönköpings kommun, Jönköpings län, 563 32, Sverige",
+        "address": {
+          "road": "Brahegatan",
+          "hamlet": "Norra Boarp",
+          "town": "Gränna",
+          "municipality": "Jönköpings kommun",
+          "county": "Jönköpings län",
+          "ISO3166-2-lvl4": "SE-F",
+          "postcode": "563 32",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.0186792",
+          "58.0221167",
+          "14.4626571",
+          "14.4666476"
+        ]
+      }
+    }
+  ]
+}

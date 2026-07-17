@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Skeppsbron 44, 111 30 Stockholm, Stockholm, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:21.723Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/169754202",
+      "latitude": 59.3223877,
+      "longitude": 18.0739964,
+      "displayName": "Skeppsbron 44, Södra Bankogränd, Gamla stan, Södermalms stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 111 31, Sverige",
+      "name": "Skeppsbron 44",
+      "address": {
+        "road": "Södra Bankogränd",
+        "houseNumber": null,
+        "postalCode": "111 31",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "apartments",
+      "rawImportance": 0.0000840184634164495,
+      "raw": {
+        "place_id": 166583480,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 169754202,
+        "lat": "59.3223877",
+        "lon": "18.0739964",
+        "category": "building",
+        "type": "apartments",
+        "place_rank": 30,
+        "importance": 0.0000840184634164495,
+        "addresstype": "building",
+        "name": "Skeppsbron 44",
+        "display_name": "Skeppsbron 44, Södra Bankogränd, Gamla stan, Södermalms stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 111 31, Sverige",
+        "address": {
+          "building": "Skeppsbron 44",
+          "road": "Södra Bankogränd",
+          "suburb": "Gamla stan",
+          "city_district": "Södermalms stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "111 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3222948",
+          "59.3224832",
+          "18.0737783",
+          "18.0742204"
+        ]
+      }
+    }
+  ]
+}

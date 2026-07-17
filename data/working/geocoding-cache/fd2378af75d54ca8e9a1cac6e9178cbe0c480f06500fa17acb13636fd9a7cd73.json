@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Industrivägen 12, 901 30 Umeå, Umeå, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:07.241Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/10761359462",
+      "latitude": 63.8387625,
+      "longitude": 20.236133,
+      "displayName": "Umeå Dansimperium, 12, Industrivägen, Västerslätt, Västerslätts bostadsområde, Västerslätt/Rödäng, Umeå, Umeå kommun, Västerbottens län, 901 30, Sverige",
+      "name": "Umeå Dansimperium",
+      "address": {
+        "road": "Industrivägen",
+        "houseNumber": "12",
+        "postalCode": "901 30",
+        "locality": "Umeå",
+        "municipality": "Umeå kommun",
+        "county": "Västerbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "dance",
+      "rawImportance": 0.00006640802624547215,
+      "raw": {
+        "place_id": 167179413,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 10761359462,
+        "lat": "63.8387625",
+        "lon": "20.2361330",
+        "category": "leisure",
+        "type": "dance",
+        "place_rank": 30,
+        "importance": 0.00006640802624547215,
+        "addresstype": "leisure",
+        "name": "Umeå Dansimperium",
+        "display_name": "Umeå Dansimperium, 12, Industrivägen, Västerslätt, Västerslätts bostadsområde, Västerslätt/Rödäng, Umeå, Umeå kommun, Västerbottens län, 901 30, Sverige",
+        "address": {
+          "leisure": "Umeå Dansimperium",
+          "house_number": "12",
+          "road": "Industrivägen",
+          "neighbourhood": "Västerslätt",
+          "suburb": "Västerslätts bostadsområde",
+          "city_district": "Västerslätt/Rödäng",
+          "city": "Umeå",
+          "municipality": "Umeå kommun",
+          "county": "Västerbottens län",
+          "ISO3166-2-lvl4": "SE-AC",
+          "postcode": "901 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "63.8387125",
+          "63.8388125",
+          "20.2360830",
+          "20.2361830"
+        ]
+      }
+    }
+  ]
+}

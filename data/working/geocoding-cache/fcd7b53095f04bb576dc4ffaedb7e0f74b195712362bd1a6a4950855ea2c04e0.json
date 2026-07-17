@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Skrea 203, 311 92 Falkenberg, Falkenberg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:57.046Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/2291171275",
+      "latitude": 56.888584,
+      "longitude": 12.5704948,
+      "displayName": "Skrea, Falkenbergs kommun, Hallands län, 311 70, Sverige",
+      "name": "Skrea",
+      "address": {
+        "road": null,
+        "houseNumber": null,
+        "postalCode": "311 70",
+        "locality": "Skrea",
+        "municipality": "Falkenbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "village",
+      "rawImportance": 0.14672298695353622,
+      "raw": {
+        "place_id": 165185636,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2291171275,
+        "lat": "56.8885840",
+        "lon": "12.5704948",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.14672298695353622,
+        "addresstype": "village",
+        "name": "Skrea",
+        "display_name": "Skrea, Falkenbergs kommun, Hallands län, 311 70, Sverige",
+        "address": {
+          "village": "Skrea",
+          "municipality": "Falkenbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "311 70",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8685840",
+          "56.9085840",
+          "12.5504948",
+          "12.5904948"
+        ]
+      }
+    }
+  ]
+}

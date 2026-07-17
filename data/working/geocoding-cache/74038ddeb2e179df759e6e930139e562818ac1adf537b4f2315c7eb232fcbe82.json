@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Härjedalsvägen 102, 827 60 Färila, Färila, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:26.127Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/75120157",
+      "latitude": 61.7979991,
+      "longitude": 15.836726,
+      "displayName": "Härjedalsvägen, Lillbyn, Färila, Ljusdals kommun, Gävleborgs län, 827 62, Sverige",
+      "name": "Härjedalsvägen",
+      "address": {
+        "road": "Härjedalsvägen",
+        "houseNumber": null,
+        "postalCode": "827 62",
+        "locality": "Färila",
+        "municipality": "Ljusdals kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "primary",
+      "rawImportance": 0.05339156252384219,
+      "raw": {
+        "place_id": 161636545,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 75120157,
+        "lat": "61.7979991",
+        "lon": "15.8367260",
+        "category": "highway",
+        "type": "primary",
+        "place_rank": 26,
+        "importance": 0.05339156252384219,
+        "addresstype": "road",
+        "name": "Härjedalsvägen",
+        "display_name": "Härjedalsvägen, Lillbyn, Färila, Ljusdals kommun, Gävleborgs län, 827 62, Sverige",
+        "address": {
+          "road": "Härjedalsvägen",
+          "hamlet": "Lillbyn",
+          "village": "Färila",
+          "municipality": "Ljusdals kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "827 62",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "61.7979964",
+          "61.8007734",
+          "15.8302756",
+          "15.8423514"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/44107212",
+      "latitude": 61.8014412,
+      "longitude": 15.8474225,
+      "displayName": "Härjedalsvägen, Valla, Färila, Ljusdals kommun, Gävleborgs län, 820 41, Sverige",
+      "name": "Härjedalsvägen",
+      "address": {
+        "road": "Härjedalsvägen",
+        "houseNumber": null,
+        "postalCode": "820 41",
+        "locality": "Färila",
+        "municipality": "Ljusdals kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "primary",
+      "rawImportance": 0.05339156252384219,
+      "raw": {
+        "place_id": 161862329,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 44107212,
+        "lat": "61.8014412",
+        "lon": "15.8474225",
+        "category": "highway",
+        "type": "primary",
+        "place_rank": 26,
+        "importance": 0.05339156252384219,
+        "addresstype": "road",
+        "name": "Härjedalsvägen",
+        "display_name": "Härjedalsvägen, Valla, Färila, Ljusdals kommun, Gävleborgs län, 820 41, Sverige",
+        "address": {
+          "road": "Härjedalsvägen",
+          "hamlet": "Valla",
+          "village": "Färila",
+          "municipality": "Ljusdals kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "820 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "61.8007734",
+          "61.8015420",
+          "15.8423514",
+          "15.8525685"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/612564059",
+      "latitude": 61.798721,
+      "longitude": 15.82745,
+      "displayName": "Härjedalsvägen, Lillbyn, Färila, Ljusdals kommun, Gävleborgs län, 827 62, Sverige",
+      "name": "Härjedalsvägen",
+      "address": {
+        "road": "Härjedalsvägen",
+        "houseNumber": null,
+        "postalCode": "827 62",
+        "locality": "Färila",
+        "municipality": "Ljusdals kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339156252384219,
+      "raw": {
+        "place_id": 162193129,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 612564059,
+        "lat": "61.7987210",
+        "lon": "15.8274500",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339156252384219,
+        "addresstype": "road",
+        "name": "Härjedalsvägen",
+        "display_name": "Härjedalsvägen, Lillbyn, Färila, Ljusdals kommun, Gävleborgs län, 827 62, Sverige",
+        "address": {
+          "road": "Härjedalsvägen",
+          "hamlet": "Lillbyn",
+          "village": "Färila",
+          "municipality": "Ljusdals kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "827 62",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "61.7982710",
+          "61.7997542",
+          "15.8262712",
+          "15.8278924"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1001685758",
+      "latitude": 61.798639,
+      "longitude": 15.8339163,
+      "displayName": "Härjedalsvägen, Lillbyn, Färila, Ljusdals kommun, Gävleborgs län, 827 62, Sverige",
+      "name": "Härjedalsvägen",
+      "address": {
+        "road": "Härjedalsvägen",
+        "houseNumber": null,
+        "postalCode": "827 62",
+        "locality": "Färila",
+        "municipality": "Ljusdals kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "service",
+      "rawImportance": 0.04005822919050888,
+      "raw": {
+        "place_id": 161901451,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1001685758,
+        "lat": "61.7986390",
+        "lon": "15.8339163",
+        "category": "highway",
+        "type": "service",
+        "place_rank": 27,
+        "importance": 0.04005822919050888,
+        "addresstype": "road",
+        "name": "Härjedalsvägen",
+        "display_name": "Härjedalsvägen, Lillbyn, Färila, Ljusdals kommun, Gävleborgs län, 827 62, Sverige",
+        "address": {
+          "road": "Härjedalsvägen",
+          "hamlet": "Lillbyn",
+          "village": "Färila",
+          "municipality": "Ljusdals kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "827 62",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "61.7983411",
+          "61.7990025",
+          "15.8338611",
+          "15.8341141"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/612789850",
+      "latitude": 61.7998625,
+      "longitude": 15.8615643,
+      "displayName": "Härjedalsvägen, Valla, Färila, Ljusdals kommun, Gävleborgs län, 820 41, Sverige",
+      "name": "Härjedalsvägen",
+      "address": {
+        "road": "Härjedalsvägen",
+        "houseNumber": null,
+        "postalCode": "820 41",
+        "locality": "Färila",
+        "municipality": "Ljusdals kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "service",
+      "rawImportance": 0.04005822919050888,
+      "raw": {
+        "place_id": 162477212,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 612789850,
+        "lat": "61.7998625",
+        "lon": "15.8615643",
+        "category": "highway",
+        "type": "service",
+        "place_rank": 27,
+        "importance": 0.04005822919050888,
+        "addresstype": "road",
+        "name": "Härjedalsvägen",
+        "display_name": "Härjedalsvägen, Valla, Färila, Ljusdals kommun, Gävleborgs län, 820 41, Sverige",
+        "address": {
+          "road": "Härjedalsvägen",
+          "hamlet": "Valla",
+          "village": "Färila",
+          "municipality": "Ljusdals kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "820 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "61.7991623",
+          "61.8006224",
+          "15.8615595",
+          "15.8617017"
+        ]
+      }
+    }
+  ]
+}

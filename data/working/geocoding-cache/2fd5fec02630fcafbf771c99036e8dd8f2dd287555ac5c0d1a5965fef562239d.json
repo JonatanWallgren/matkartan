@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Engelbrektsgatan 34B, 411 37 Göteborg, Göteborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:27.223Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/2468969584",
+      "latitude": 57.6994506,
+      "longitude": 11.9787458,
+      "displayName": "34B, Engelbrektsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 37, Sverige",
+      "name": "",
+      "address": {
+        "road": "Engelbrektsgatan",
+        "houseNumber": "34B",
+        "postalCode": "411 37",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00007775005722128661,
+      "raw": {
+        "place_id": 163542904,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2468969584,
+        "lat": "57.6994506",
+        "lon": "11.9787458",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00007775005722128661,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "34B, Engelbrektsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 37, Sverige",
+        "address": {
+          "house_number": "34B",
+          "road": "Engelbrektsgatan",
+          "suburb": "Vasastaden",
+          "city_district": "Centrum",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "411 37",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.6994006",
+          "57.6995006",
+          "11.9786958",
+          "11.9787958"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/2468969606",
+      "latitude": 57.699406,
+      "longitude": 11.9785953,
+      "displayName": "Lagaiphone.se Göteborg, 34B, Engelbrektsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 37, Sverige",
+      "name": "Lagaiphone.se Göteborg",
+      "address": {
+        "road": "Engelbrektsgatan",
+        "houseNumber": "34B",
+        "postalCode": "411 37",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "electronics_repair",
+      "rawImportance": 0.00007775005722128661,
+      "raw": {
+        "place_id": 164322506,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2468969606,
+        "lat": "57.6994060",
+        "lon": "11.9785953",
+        "category": "craft",
+        "type": "electronics_repair",
+        "place_rank": 30,
+        "importance": 0.00007775005722128661,
+        "addresstype": "craft",
+        "name": "Lagaiphone.se Göteborg",
+        "display_name": "Lagaiphone.se Göteborg, 34B, Engelbrektsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 37, Sverige",
+        "address": {
+          "craft": "Lagaiphone.se Göteborg",
+          "house_number": "34B",
+          "road": "Engelbrektsgatan",
+          "suburb": "Vasastaden",
+          "city_district": "Centrum",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "411 37",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.6993560",
+          "57.6994560",
+          "11.9785453",
+          "11.9786453"
+        ]
+      }
+    }
+  ]
+}

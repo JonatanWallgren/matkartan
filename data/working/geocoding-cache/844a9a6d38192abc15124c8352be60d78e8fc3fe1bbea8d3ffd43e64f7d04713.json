@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Rosenborgsgatan 20, 652 30 Karlstad, Karlstad, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:08.575Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/95960960",
+      "latitude": 59.3730564,
+      "longitude": 13.4804952,
+      "displayName": "Rosenborgsgatan, Marieberg, Karlstad, Karlstads kommun, Värmlands län, 652 30, Sverige",
+      "name": "Rosenborgsgatan",
+      "address": {
+        "road": "Rosenborgsgatan",
+        "houseNumber": null,
+        "postalCode": "652 30",
+        "locality": "Karlstad",
+        "municipality": "Karlstads kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339809491111616,
+      "raw": {
+        "place_id": 162153493,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 95960960,
+        "lat": "59.3730564",
+        "lon": "13.4804952",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339809491111616,
+        "addresstype": "road",
+        "name": "Rosenborgsgatan",
+        "display_name": "Rosenborgsgatan, Marieberg, Karlstad, Karlstads kommun, Värmlands län, 652 30, Sverige",
+        "address": {
+          "road": "Rosenborgsgatan",
+          "suburb": "Marieberg",
+          "city": "Karlstad",
+          "municipality": "Karlstads kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "652 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3727126",
+          "59.3734545",
+          "13.4801027",
+          "13.4808321"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/881263905",
+      "latitude": 59.3740456,
+      "longitude": 13.4812968,
+      "displayName": "Rosenborgsgatan, Kvarnberget, Karlstad, Karlstads kommun, Värmlands län, 652 30, Sverige",
+      "name": "Rosenborgsgatan",
+      "address": {
+        "road": "Rosenborgsgatan",
+        "houseNumber": null,
+        "postalCode": "652 30",
+        "locality": "Karlstad",
+        "municipality": "Karlstads kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339809491111616,
+      "raw": {
+        "place_id": 163023542,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 881263905,
+        "lat": "59.3740456",
+        "lon": "13.4812968",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339809491111616,
+        "addresstype": "road",
+        "name": "Rosenborgsgatan",
+        "display_name": "Rosenborgsgatan, Kvarnberget, Karlstad, Karlstads kommun, Värmlands län, 652 30, Sverige",
+        "address": {
+          "road": "Rosenborgsgatan",
+          "suburb": "Kvarnberget",
+          "city": "Karlstad",
+          "municipality": "Karlstads kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "652 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3739132",
+          "59.3741726",
+          "13.4811182",
+          "13.4814785"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/33885825",
+      "latitude": 59.3708818,
+      "longitude": 13.478459,
+      "displayName": "Rosenborgsgatan, Marieberg, Karlstad, Karlstads kommun, Värmlands län, 652 30, Sverige",
+      "name": "Rosenborgsgatan",
+      "address": {
+        "road": "Rosenborgsgatan",
+        "houseNumber": null,
+        "postalCode": "652 30",
+        "locality": "Karlstad",
+        "municipality": "Karlstads kommun",
+        "county": "Värmlands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339809491111616,
+      "raw": {
+        "place_id": 162810942,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 33885825,
+        "lat": "59.3708818",
+        "lon": "13.4784590",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339809491111616,
+        "addresstype": "road",
+        "name": "Rosenborgsgatan",
+        "display_name": "Rosenborgsgatan, Marieberg, Karlstad, Karlstads kommun, Värmlands län, 652 30, Sverige",
+        "address": {
+          "road": "Rosenborgsgatan",
+          "suburb": "Marieberg",
+          "city": "Karlstad",
+          "municipality": "Karlstads kommun",
+          "county": "Värmlands län",
+          "ISO3166-2-lvl4": "SE-S",
+          "postcode": "652 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3708400",
+          "59.3709253",
+          "13.4780193",
+          "13.4788988"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Affärsgatan 12, 943 31 Öjebyn, Piteå, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:47.316Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/866329467",
+      "latitude": 65.3458209,
+      "longitude": 21.3958344,
+      "displayName": "Affärsgatan, Öjebyn, Piteå kommun, Norrbottens län, 943 31, Sverige",
+      "name": "Affärsgatan",
+      "address": {
+        "road": "Affärsgatan",
+        "houseNumber": null,
+        "postalCode": "943 31",
+        "locality": "Öjebyn",
+        "municipality": "Piteå kommun",
+        "county": "Norrbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339071107042035,
+      "raw": {
+        "place_id": 272447788,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 866329467,
+        "lat": "65.3458209",
+        "lon": "21.3958344",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339071107042035,
+        "addresstype": "road",
+        "name": "Affärsgatan",
+        "display_name": "Affärsgatan, Öjebyn, Piteå kommun, Norrbottens län, 943 31, Sverige",
+        "address": {
+          "road": "Affärsgatan",
+          "village": "Öjebyn",
+          "municipality": "Piteå kommun",
+          "county": "Norrbottens län",
+          "ISO3166-2-lvl4": "SE-BD",
+          "postcode": "943 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "65.3435064",
+          "65.3483052",
+          "21.3953889",
+          "21.3967437"
+        ]
+      }
+    }
+  ]
+}

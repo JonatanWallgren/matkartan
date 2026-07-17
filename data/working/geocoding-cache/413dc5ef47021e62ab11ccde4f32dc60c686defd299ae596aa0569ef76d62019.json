@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Gubbängstorget 119, 122 45 Enskede, Stockholm, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:12.501Z",
+  "normalizedCandidates": []
+}

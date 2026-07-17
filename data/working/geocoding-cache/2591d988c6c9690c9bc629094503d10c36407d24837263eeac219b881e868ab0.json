@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Umedalsallén 15, 903 64 Umeå, Umeå, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:28.449Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/121225974",
+      "latitude": 63.8359852,
+      "longitude": 20.1644921,
+      "displayName": "Le Garage, 15, Umedalsallén, Umedalen, Backenområdet, Umeå, Umeå kommun, Västerbottens län, 903 64, Sverige",
+      "name": "Le Garage",
+      "address": {
+        "road": "Umedalsallén",
+        "houseNumber": "15",
+        "postalCode": "903 64",
+        "locality": "Umeå",
+        "municipality": "Umeå kommun",
+        "county": "Västerbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00006640802624547215,
+      "raw": {
+        "place_id": 166299633,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 121225974,
+        "lat": "63.8359852",
+        "lon": "20.1644921",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00006640802624547215,
+        "addresstype": "amenity",
+        "name": "Le Garage",
+        "display_name": "Le Garage, 15, Umedalsallén, Umedalen, Backenområdet, Umeå, Umeå kommun, Västerbottens län, 903 64, Sverige",
+        "address": {
+          "amenity": "Le Garage",
+          "house_number": "15",
+          "road": "Umedalsallén",
+          "suburb": "Umedalen",
+          "city_district": "Backenområdet",
+          "city": "Umeå",
+          "municipality": "Umeå kommun",
+          "county": "Västerbottens län",
+          "ISO3166-2-lvl4": "SE-AC",
+          "postcode": "903 64",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "63.8358333",
+          "63.8361370",
+          "20.1641962",
+          "20.1647879"
+        ]
+      }
+    }
+  ]
+}

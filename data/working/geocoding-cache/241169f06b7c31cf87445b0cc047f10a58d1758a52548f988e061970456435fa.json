@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Flygfältsgatan 24, 423 37 Torslanda, Göteborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:44.765Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/290392656",
+      "latitude": 57.7083207,
+      "longitude": 11.7782474,
+      "displayName": "Flygfältsgatan, Snäckeberget, Nolered, Hisingen, Torslanda, Göteborgs Stad, Västra Götalands län, 423 37, Sverige",
+      "name": "Flygfältsgatan",
+      "address": {
+        "road": "Flygfältsgatan",
+        "houseNumber": null,
+        "postalCode": "423 37",
+        "locality": "Torslanda",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.05339311284046689,
+      "raw": {
+        "place_id": 161910209,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 290392656,
+        "lat": "57.7083207",
+        "lon": "11.7782474",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.05339311284046689,
+        "addresstype": "road",
+        "name": "Flygfältsgatan",
+        "display_name": "Flygfältsgatan, Snäckeberget, Nolered, Hisingen, Torslanda, Göteborgs Stad, Västra Götalands län, 423 37, Sverige",
+        "address": {
+          "road": "Flygfältsgatan",
+          "quarter": "Snäckeberget",
+          "suburb": "Nolered",
+          "city_district": "Hisingen",
+          "town": "Torslanda",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "423 37",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7082843",
+          "57.7086146",
+          "11.7761986",
+          "11.7802888"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1240097867",
+      "latitude": 57.7086834,
+      "longitude": 11.7805857,
+      "displayName": "Flygfältsgatan, Snäckeberget, Nolered, Hisingen, Torslanda, Göteborgs Stad, Västra Götalands län, 423 36, Sverige",
+      "name": "Flygfältsgatan",
+      "address": {
+        "road": "Flygfältsgatan",
+        "houseNumber": null,
+        "postalCode": "423 36",
+        "locality": "Torslanda",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.05339311284046689,
+      "raw": {
+        "place_id": 162657663,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1240097867,
+        "lat": "57.7086834",
+        "lon": "11.7805857",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.05339311284046689,
+        "addresstype": "road",
+        "name": "Flygfältsgatan",
+        "display_name": "Flygfältsgatan, Snäckeberget, Nolered, Hisingen, Torslanda, Göteborgs Stad, Västra Götalands län, 423 36, Sverige",
+        "address": {
+          "road": "Flygfältsgatan",
+          "quarter": "Snäckeberget",
+          "suburb": "Nolered",
+          "city_district": "Hisingen",
+          "town": "Torslanda",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "423 36",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7086146",
+          "57.7087797",
+          "11.7802888",
+          "11.7808746"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/87377695",
+      "latitude": 57.7088928,
+      "longitude": 11.7744933,
+      "displayName": "Flygfältsgatan, Snäckeberget, Nolered, Hisingen, Torslanda, Göteborgs Stad, Västra Götalands län, 423 37, Sverige",
+      "name": "Flygfältsgatan",
+      "address": {
+        "road": "Flygfältsgatan",
+        "houseNumber": null,
+        "postalCode": "423 37",
+        "locality": "Torslanda",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "service",
+      "rawImportance": 0.04005977950713358,
+      "raw": {
+        "place_id": 162606708,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 87377695,
+        "lat": "57.7088928",
+        "lon": "11.7744933",
+        "category": "highway",
+        "type": "service",
+        "place_rank": 27,
+        "importance": 0.04005977950713358,
+        "addresstype": "road",
+        "name": "Flygfältsgatan",
+        "display_name": "Flygfältsgatan, Snäckeberget, Nolered, Hisingen, Torslanda, Göteborgs Stad, Västra Götalands län, 423 37, Sverige",
+        "address": {
+          "road": "Flygfältsgatan",
+          "quarter": "Snäckeberget",
+          "suburb": "Nolered",
+          "city_district": "Hisingen",
+          "town": "Torslanda",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "423 37",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7086460",
+          "57.7090661",
+          "11.7736642",
+          "11.7753340"
+        ]
+      }
+    }
+  ]
+}

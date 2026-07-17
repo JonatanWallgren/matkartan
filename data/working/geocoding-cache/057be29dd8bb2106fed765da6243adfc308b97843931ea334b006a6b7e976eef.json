@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Augustendalsvägen 49, 131 52 Nacka Strand, Nacka, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:50.426Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/686115659",
+      "latitude": 59.3181618,
+      "longitude": 18.161866,
+      "displayName": "Augustendalsvägen, Vikdalen, Nacka Strand, Nacka, Nacka kommun, Stockholms län, 131 52, Sverige",
+      "name": "Augustendalsvägen",
+      "address": {
+        "road": "Augustendalsvägen",
+        "houseNumber": null,
+        "postalCode": "131 52",
+        "locality": "Nacka",
+        "municipality": "Nacka kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339076447699699,
+      "raw": {
+        "place_id": 166513366,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 686115659,
+        "lat": "59.3181618",
+        "lon": "18.1618660",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339076447699699,
+        "addresstype": "road",
+        "name": "Augustendalsvägen",
+        "display_name": "Augustendalsvägen, Vikdalen, Nacka Strand, Nacka, Nacka kommun, Stockholms län, 131 52, Sverige",
+        "address": {
+          "road": "Augustendalsvägen",
+          "neighbourhood": "Vikdalen",
+          "suburb": "Nacka Strand",
+          "town": "Nacka",
+          "municipality": "Nacka kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "131 52",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3169755",
+          "59.3185373",
+          "18.1569131",
+          "18.1635451"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/237964816",
+      "latitude": 59.315501,
+      "longitude": 18.1612173,
+      "displayName": "Augustendalsvägen, Vikdalen, Nacka Strand, Nacka, Nacka kommun, Stockholms län, 131 52, Sverige",
+      "name": "Augustendalsvägen",
+      "address": {
+        "road": "Augustendalsvägen",
+        "houseNumber": null,
+        "postalCode": "131 52",
+        "locality": "Nacka",
+        "municipality": "Nacka kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.05339076447699699,
+      "raw": {
+        "place_id": 421409104,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 237964816,
+        "lat": "59.3155010",
+        "lon": "18.1612173",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.05339076447699699,
+        "addresstype": "road",
+        "name": "Augustendalsvägen",
+        "display_name": "Augustendalsvägen, Vikdalen, Nacka Strand, Nacka, Nacka kommun, Stockholms län, 131 52, Sverige",
+        "address": {
+          "road": "Augustendalsvägen",
+          "neighbourhood": "Vikdalen",
+          "suburb": "Nacka Strand",
+          "town": "Nacka",
+          "municipality": "Nacka kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "131 52",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3150444",
+          "59.3165485",
+          "18.1601831",
+          "18.1627933"
+        ]
+      }
+    }
+  ]
+}

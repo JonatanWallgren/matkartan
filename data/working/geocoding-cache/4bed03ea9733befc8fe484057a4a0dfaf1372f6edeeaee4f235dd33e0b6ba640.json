@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Ågatan 2, 311 68 Slöinge, Falkenberg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:01.186Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/40454344",
+      "latitude": 56.8508328,
+      "longitude": 12.6873767,
+      "displayName": "Ågatan, Slöinge, Falkenbergs kommun, Hallands län, 311 68, Sverige",
+      "name": "Ågatan",
+      "address": {
+        "road": "Ågatan",
+        "houseNumber": null,
+        "postalCode": "311 68",
+        "locality": "Slöinge",
+        "municipality": "Falkenbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338965362020291,
+      "raw": {
+        "place_id": 166699401,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 40454344,
+        "lat": "56.8508328",
+        "lon": "12.6873767",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338965362020291,
+        "addresstype": "road",
+        "name": "Ågatan",
+        "display_name": "Ågatan, Slöinge, Falkenbergs kommun, Hallands län, 311 68, Sverige",
+        "address": {
+          "road": "Ågatan",
+          "village": "Slöinge",
+          "municipality": "Falkenbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "311 68",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8497787",
+          "56.8517142",
+          "12.6839760",
+          "12.6909343"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/177042898",
+      "latitude": 56.8483871,
+      "longitude": 12.68606,
+      "displayName": "Ågatan, Stenstorp, Slöinge, Falkenbergs kommun, Hallands län, 311 68, Sverige",
+      "name": "Ågatan",
+      "address": {
+        "road": "Ågatan",
+        "houseNumber": null,
+        "postalCode": "311 68",
+        "locality": "Slöinge",
+        "municipality": "Falkenbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "path",
+      "rawImportance": 0.040056320286869604,
+      "raw": {
+        "place_id": 165438307,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 177042898,
+        "lat": "56.8483871",
+        "lon": "12.6860600",
+        "category": "highway",
+        "type": "path",
+        "place_rank": 27,
+        "importance": 0.040056320286869604,
+        "addresstype": "road",
+        "name": "Ågatan",
+        "display_name": "Ågatan, Stenstorp, Slöinge, Falkenbergs kommun, Hallands län, 311 68, Sverige",
+        "address": {
+          "road": "Ågatan",
+          "hamlet": "Stenstorp",
+          "village": "Slöinge",
+          "municipality": "Falkenbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "311 68",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8479130",
+          "56.8494883",
+          "12.6843193",
+          "12.6862516"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/177042897",
+      "latitude": 56.8495763,
+      "longitude": 12.6843916,
+      "displayName": "Ågatan, Slöinge, Falkenbergs kommun, Hallands län, 311 68, Sverige",
+      "name": "Ågatan",
+      "address": {
+        "road": "Ågatan",
+        "houseNumber": null,
+        "postalCode": "311 68",
+        "locality": "Slöinge",
+        "municipality": "Falkenbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "path",
+      "rawImportance": 0.040056320286869604,
+      "raw": {
+        "place_id": 164072134,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 177042897,
+        "lat": "56.8495763",
+        "lon": "12.6843916",
+        "category": "highway",
+        "type": "path",
+        "place_rank": 27,
+        "importance": 0.040056320286869604,
+        "addresstype": "road",
+        "name": "Ågatan",
+        "display_name": "Ågatan, Slöinge, Falkenbergs kommun, Hallands län, 311 68, Sverige",
+        "address": {
+          "road": "Ågatan",
+          "village": "Slöinge",
+          "municipality": "Falkenbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "311 68",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8494883",
+          "56.8497787",
+          "12.6839760",
+          "12.6848853"
+        ]
+      }
+    }
+  ]
+}

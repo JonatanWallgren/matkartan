@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Västra Vallgatan 19, 432 41 Varberg, Varberg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:40.739Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/200731483",
+      "latitude": 57.1088327,
+      "longitude": 12.2496615,
+      "displayName": "19, Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+      "name": "",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": "19",
+        "postalCode": "432 41",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "apartments",
+      "rawImportance": 0.000058343633173068095,
+      "raw": {
+        "place_id": 165952788,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 200731483,
+        "lat": "57.1088327",
+        "lon": "12.2496615",
+        "category": "building",
+        "type": "apartments",
+        "place_rank": 30,
+        "importance": 0.000058343633173068095,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "19, Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+        "address": {
+          "house_number": "19",
+          "road": "Västra Vallgatan",
+          "suburb": "Brunnsberg",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1085326",
+          "57.1089988",
+          "12.2494475",
+          "12.2497894"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/932354090",
+      "latitude": 57.1088347,
+      "longitude": 12.2495903,
+      "displayName": "Via Veneto, 19, Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+      "name": "Via Veneto",
+      "address": {
+        "road": "Västra Vallgatan",
+        "houseNumber": "19",
+        "postalCode": "432 41",
+        "locality": "Varberg",
+        "municipality": "Varbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "fast_food",
+      "rawImportance": 0.000058343633173068095,
+      "raw": {
+        "place_id": 165101766,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 932354090,
+        "lat": "57.1088347",
+        "lon": "12.2495903",
+        "category": "amenity",
+        "type": "fast_food",
+        "place_rank": 30,
+        "importance": 0.000058343633173068095,
+        "addresstype": "amenity",
+        "name": "Via Veneto",
+        "display_name": "Via Veneto, 19, Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige",
+        "address": {
+          "amenity": "Via Veneto",
+          "house_number": "19",
+          "road": "Västra Vallgatan",
+          "suburb": "Brunnsberg",
+          "town": "Varberg",
+          "municipality": "Varbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "432 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.1087847",
+          "57.1088847",
+          "12.2495403",
+          "12.2496403"
+        ]
+      }
+    }
+  ]
+}

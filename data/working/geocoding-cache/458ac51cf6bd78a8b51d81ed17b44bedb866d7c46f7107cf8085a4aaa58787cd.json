@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Fröskogsvägen 18, 662 95 Fengersfors, Fengersfors, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:35.327Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/293946445",
+      "latitude": 58.9913382,
+      "longitude": 12.4702505,
+      "displayName": "Fröskogsvägen, Ämnebyn, Fengersfors, Åmåls kommun, Västra Götalands län, 662 95, Sverige",
+      "name": "Fröskogsvägen",
+      "address": {
+        "road": "Fröskogsvägen",
+        "houseNumber": null,
+        "postalCode": "662 95",
+        "locality": "Fengersfors",
+        "municipality": "Åmåls kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "track",
+      "rawImportance": 0.05338954833295182,
+      "raw": {
+        "place_id": 162103698,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 293946445,
+        "lat": "58.9913382",
+        "lon": "12.4702505",
+        "category": "highway",
+        "type": "track",
+        "place_rank": 26,
+        "importance": 0.05338954833295182,
+        "addresstype": "road",
+        "name": "Fröskogsvägen",
+        "display_name": "Fröskogsvägen, Ämnebyn, Fengersfors, Åmåls kommun, Västra Götalands län, 662 95, Sverige",
+        "address": {
+          "road": "Fröskogsvägen",
+          "hamlet": "Ämnebyn",
+          "village": "Fengersfors",
+          "municipality": "Åmåls kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "662 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.9911661",
+          "58.9918260",
+          "12.4697378",
+          "12.4709212"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/49423846",
+      "latitude": 58.9940329,
+      "longitude": 12.4691432,
+      "displayName": "Fröskogsvägen, Ämnebyn, Fengersfors, Åmåls kommun, Västra Götalands län, 662 95, Sverige",
+      "name": "Fröskogsvägen",
+      "address": {
+        "road": "Fröskogsvägen",
+        "houseNumber": null,
+        "postalCode": "662 95",
+        "locality": "Fengersfors",
+        "municipality": "Åmåls kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338954833295182,
+      "raw": {
+        "place_id": 162285570,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 49423846,
+        "lat": "58.9940329",
+        "lon": "12.4691432",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338954833295182,
+        "addresstype": "road",
+        "name": "Fröskogsvägen",
+        "display_name": "Fröskogsvägen, Ämnebyn, Fengersfors, Åmåls kommun, Västra Götalands län, 662 95, Sverige",
+        "address": {
+          "road": "Fröskogsvägen",
+          "hamlet": "Ämnebyn",
+          "village": "Fengersfors",
+          "municipality": "Åmåls kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "662 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.9933676",
+          "58.9946756",
+          "12.4689165",
+          "12.4692066"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/293906520",
+      "latitude": 58.9921726,
+      "longitude": 12.4694499,
+      "displayName": "Fröskogsvägen, Ämnebyn, Fengersfors, Åmåls kommun, Västra Götalands län, 662 95, Sverige",
+      "name": "Fröskogsvägen",
+      "address": {
+        "road": "Fröskogsvägen",
+        "houseNumber": null,
+        "postalCode": "662 95",
+        "locality": "Fengersfors",
+        "municipality": "Åmåls kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "path",
+      "rawImportance": 0.04005621499961851,
+      "raw": {
+        "place_id": 162890061,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 293906520,
+        "lat": "58.9921726",
+        "lon": "12.4694499",
+        "category": "highway",
+        "type": "path",
+        "place_rank": 27,
+        "importance": 0.04005621499961851,
+        "addresstype": "road",
+        "name": "Fröskogsvägen",
+        "display_name": "Fröskogsvägen, Ämnebyn, Fengersfors, Åmåls kommun, Västra Götalands län, 662 95, Sverige",
+        "address": {
+          "road": "Fröskogsvägen",
+          "hamlet": "Ämnebyn",
+          "village": "Fengersfors",
+          "municipality": "Åmåls kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "662 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.9918260",
+          "58.9925708",
+          "12.4692438",
+          "12.4697378"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Grödinge kyrkby 8, 147 92 Grödinge, Botkyrka, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:19.537Z",
+  "normalizedCandidates": []
+}

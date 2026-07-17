@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Småbåtsgatan 8H, 972 35 Luleå, Luleå, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:12.478Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/48167810",
+      "latitude": 65.5809586,
+      "longitude": 22.1625864,
+      "displayName": "Småbåtsgatan, Tutti-frutti, Södra hamn, Luleå, Luleå kommun, Norrbottens län, 972 35, Sverige",
+      "name": "Småbåtsgatan",
+      "address": {
+        "road": "Småbåtsgatan",
+        "houseNumber": null,
+        "postalCode": "972 35",
+        "locality": "Luleå",
+        "municipality": "Luleå kommun",
+        "county": "Norrbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339635233081556,
+      "raw": {
+        "place_id": 273678400,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 48167810,
+        "lat": "65.5809586",
+        "lon": "22.1625864",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339635233081556,
+        "addresstype": "road",
+        "name": "Småbåtsgatan",
+        "display_name": "Småbåtsgatan, Tutti-frutti, Södra hamn, Luleå, Luleå kommun, Norrbottens län, 972 35, Sverige",
+        "address": {
+          "road": "Småbåtsgatan",
+          "neighbourhood": "Tutti-frutti",
+          "suburb": "Södra hamn",
+          "city": "Luleå",
+          "municipality": "Luleå kommun",
+          "county": "Norrbottens län",
+          "ISO3166-2-lvl4": "SE-BD",
+          "postcode": "972 35",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "65.5805422",
+          "65.5809783",
+          "22.1594234",
+          "22.1657277"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1073438480",
+      "latitude": 65.5798623,
+      "longitude": 22.1669895,
+      "displayName": "Småbåtsgatan, Tutti-frutti, Malmudden, Luleå, Luleå kommun, Norrbottens län, 972 35, Sverige",
+      "name": "Småbåtsgatan",
+      "address": {
+        "road": "Småbåtsgatan",
+        "houseNumber": null,
+        "postalCode": "972 35",
+        "locality": "Luleå",
+        "municipality": "Luleå kommun",
+        "county": "Norrbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339635233081556,
+      "raw": {
+        "place_id": 272501502,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1073438480,
+        "lat": "65.5798623",
+        "lon": "22.1669895",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339635233081556,
+        "addresstype": "road",
+        "name": "Småbåtsgatan",
+        "display_name": "Småbåtsgatan, Tutti-frutti, Malmudden, Luleå, Luleå kommun, Norrbottens län, 972 35, Sverige",
+        "address": {
+          "road": "Småbåtsgatan",
+          "neighbourhood": "Tutti-frutti",
+          "suburb": "Malmudden",
+          "city": "Luleå",
+          "municipality": "Luleå kommun",
+          "county": "Norrbottens län",
+          "ISO3166-2-lvl4": "SE-BD",
+          "postcode": "972 35",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "65.5795017",
+          "65.5802144",
+          "22.1658824",
+          "22.1680939"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Lundavägen 1, 212 18 Malmö, Malmö, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:21:18.498Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/4037719307",
+      "latitude": 55.6057002,
+      "longitude": 13.0247859,
+      "displayName": "Värnhems falafel, 1, Lundavägen, Östervärn, Norr, Malmö, Malmö kommun, Skåne län, 212 18, Sverige",
+      "name": "Värnhems falafel",
+      "address": {
+        "road": "Lundavägen",
+        "houseNumber": "1",
+        "postalCode": "212 18",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "fast_food",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 147213897,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4037719307,
+        "lat": "55.6057002",
+        "lon": "13.0247859",
+        "category": "amenity",
+        "type": "fast_food",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "amenity",
+        "name": "Värnhems falafel",
+        "display_name": "Värnhems falafel, 1, Lundavägen, Östervärn, Norr, Malmö, Malmö kommun, Skåne län, 212 18, Sverige",
+        "address": {
+          "amenity": "Värnhems falafel",
+          "house_number": "1",
+          "road": "Lundavägen",
+          "suburb": "Östervärn",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "212 18",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6056502",
+          "55.6057502",
+          "13.0247359",
+          "13.0248359"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/2726151682",
+      "latitude": 55.6057648,
+      "longitude": 13.024838,
+      "displayName": "1, Lundavägen, Östervärn, Norr, Malmö, Malmö kommun, Skåne län, 200 22, Sverige",
+      "name": "",
+      "address": {
+        "road": "Lundavägen",
+        "houseNumber": "1",
+        "postalCode": "200 22",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 149947928,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2726151682,
+        "lat": "55.6057648",
+        "lon": "13.0248380",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "1, Lundavägen, Östervärn, Norr, Malmö, Malmö kommun, Skåne län, 200 22, Sverige",
+        "address": {
+          "house_number": "1",
+          "road": "Lundavägen",
+          "suburb": "Östervärn",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "200 22",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6057148",
+          "55.6058148",
+          "13.0247880",
+          "13.0248880"
+        ]
+      }
+    }
+  ]
+}

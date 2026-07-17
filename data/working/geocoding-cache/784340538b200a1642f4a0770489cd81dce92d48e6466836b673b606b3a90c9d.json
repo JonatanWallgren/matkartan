@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Norra Strandgatan 1, 972 39 Luleå, Luleå, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:01.015Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/13158233301",
+      "latitude": 65.5846888,
+      "longitude": 22.1437239,
+      "displayName": "RÖKT., 1, Norra Strandgatan, Kv. Koltrasten, Varvet, Luleå, Luleå kommun, Norrbottens län, 972 39, Sverige",
+      "name": "RÖKT.",
+      "address": {
+        "road": "Norra Strandgatan",
+        "houseNumber": "1",
+        "postalCode": "972 39",
+        "locality": "Luleå",
+        "municipality": "Luleå kommun",
+        "county": "Norrbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00006301899748221588,
+      "raw": {
+        "place_id": 272172310,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13158233301,
+        "lat": "65.5846888",
+        "lon": "22.1437239",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00006301899748221588,
+        "addresstype": "amenity",
+        "name": "RÖKT.",
+        "display_name": "RÖKT., 1, Norra Strandgatan, Kv. Koltrasten, Varvet, Luleå, Luleå kommun, Norrbottens län, 972 39, Sverige",
+        "address": {
+          "amenity": "RÖKT.",
+          "house_number": "1",
+          "road": "Norra Strandgatan",
+          "residential": "Kv. Koltrasten",
+          "suburb": "Varvet",
+          "city": "Luleå",
+          "municipality": "Luleå kommun",
+          "county": "Norrbottens län",
+          "ISO3166-2-lvl4": "SE-BD",
+          "postcode": "972 39",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "65.5846388",
+          "65.5847388",
+          "22.1436739",
+          "22.1437739"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/3173125174",
+      "latitude": 65.5846504,
+      "longitude": 22.1435626,
+      "displayName": "Hemmagastronomi, 1, Norra Strandgatan, Kv. Koltrasten, Varvet, Luleå, Luleå kommun, Norrbottens län, 972 39, Sverige",
+      "name": "Hemmagastronomi",
+      "address": {
+        "road": "Norra Strandgatan",
+        "houseNumber": "1",
+        "postalCode": "972 39",
+        "locality": "Luleå",
+        "municipality": "Luleå kommun",
+        "county": "Norrbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00006301899748221588,
+      "raw": {
+        "place_id": 272255224,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 3173125174,
+        "lat": "65.5846504",
+        "lon": "22.1435626",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00006301899748221588,
+        "addresstype": "amenity",
+        "name": "Hemmagastronomi",
+        "display_name": "Hemmagastronomi, 1, Norra Strandgatan, Kv. Koltrasten, Varvet, Luleå, Luleå kommun, Norrbottens län, 972 39, Sverige",
+        "address": {
+          "amenity": "Hemmagastronomi",
+          "house_number": "1",
+          "road": "Norra Strandgatan",
+          "residential": "Kv. Koltrasten",
+          "suburb": "Varvet",
+          "city": "Luleå",
+          "municipality": "Luleå kommun",
+          "county": "Norrbottens län",
+          "ISO3166-2-lvl4": "SE-BD",
+          "postcode": "972 39",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "65.5846004",
+          "65.5847004",
+          "22.1435126",
+          "22.1436126"
+        ]
+      }
+    }
+  ]
+}

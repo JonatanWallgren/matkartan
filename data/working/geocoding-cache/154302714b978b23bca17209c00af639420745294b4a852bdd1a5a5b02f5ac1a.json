@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Storgatan 24, 386 31 Färjestaden, Färjestaden, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:49.131Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/508081269",
+      "latitude": 56.6494863,
+      "longitude": 16.4727872,
+      "displayName": "Coop Färjestaden, 24, Storgatan, Björnhovda, Färjestaden, Mörbylånga kommun, Kalmar län, 386 30, Sverige",
+      "name": "Coop Färjestaden",
+      "address": {
+        "road": "Storgatan",
+        "houseNumber": "24",
+        "postalCode": "386 30",
+        "locality": "Färjestaden",
+        "municipality": "Mörbylånga kommun",
+        "county": "Kalmar län",
+        "countryCode": "se"
+      },
+      "matchType": "supermarket",
+      "rawImportance": 0.00006367971313034283,
+      "raw": {
+        "place_id": 165465471,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 508081269,
+        "lat": "56.6494863",
+        "lon": "16.4727872",
+        "category": "shop",
+        "type": "supermarket",
+        "place_rank": 30,
+        "importance": 0.00006367971313034283,
+        "addresstype": "shop",
+        "name": "Coop Färjestaden",
+        "display_name": "Coop Färjestaden, 24, Storgatan, Björnhovda, Färjestaden, Mörbylånga kommun, Kalmar län, 386 30, Sverige",
+        "address": {
+          "shop": "Coop Färjestaden",
+          "house_number": "24",
+          "road": "Storgatan",
+          "hamlet": "Björnhovda",
+          "village": "Färjestaden",
+          "municipality": "Mörbylånga kommun",
+          "county": "Kalmar län",
+          "ISO3166-2-lvl4": "SE-H",
+          "postcode": "386 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.6494363",
+          "56.6495363",
+          "16.4727372",
+          "16.4728372"
+        ]
+      }
+    }
+  ]
+}

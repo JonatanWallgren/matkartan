@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Stora Gatan 42, 722 12 Västerås, Västerås, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:43.429Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/3090229713",
+      "latitude": 59.6092357,
+      "longitude": 16.5432995,
+      "displayName": "42, Stora gatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 11, Sverige",
+      "name": "",
+      "address": {
+        "road": "Stora gatan",
+        "houseNumber": "42",
+        "postalCode": "722 11",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 167167896,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 3090229713,
+        "lat": "59.6092357",
+        "lon": "16.5432995",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "42, Stora gatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 11, Sverige",
+        "address": {
+          "house_number": "42",
+          "road": "Stora gatan",
+          "suburb": "Kyrkbacken",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "722 11",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6091857",
+          "59.6092857",
+          "16.5432495",
+          "16.5433495"
+        ]
+      }
+    }
+  ]
+}

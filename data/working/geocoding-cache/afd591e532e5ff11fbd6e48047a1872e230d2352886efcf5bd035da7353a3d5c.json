@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Brahegatan 3, 415 01 Göteborg, Göteborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:02.469Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/131651479",
+      "latitude": 57.7296952,
+      "longitude": 12.0131389,
+      "displayName": "Brahegatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 01, Sverige",
+      "name": "Brahegatan",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": null,
+        "postalCode": "415 01",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "living_street",
+      "rawImportance": 0.05341108339055463,
+      "raw": {
+        "place_id": 165151700,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 131651479,
+        "lat": "57.7296952",
+        "lon": "12.0131389",
+        "category": "highway",
+        "type": "living_street",
+        "place_rank": 26,
+        "importance": 0.05341108339055463,
+        "addresstype": "road",
+        "name": "Brahegatan",
+        "display_name": "Brahegatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 01, Sverige",
+        "address": {
+          "road": "Brahegatan",
+          "suburb": "Kviberg",
+          "city_district": "Nordost",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "415 01",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7294631",
+          "57.7299273",
+          "12.0129745",
+          "12.0133032"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/331402684",
+      "latitude": 57.730937,
+      "longitude": 12.0120917,
+      "displayName": "Brahegatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 03, Sverige",
+      "name": "Brahegatan",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": null,
+        "postalCode": "415 03",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05341108339055463,
+      "raw": {
+        "place_id": 165231317,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 331402684,
+        "lat": "57.7309370",
+        "lon": "12.0120917",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05341108339055463,
+        "addresstype": "road",
+        "name": "Brahegatan",
+        "display_name": "Brahegatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 03, Sverige",
+        "address": {
+          "road": "Brahegatan",
+          "suburb": "Kviberg",
+          "city_district": "Nordost",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "415 03",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7299273",
+          "57.7318692",
+          "12.0111260",
+          "12.0129745"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/23259777",
+      "latitude": 57.7293958,
+      "longitude": 12.0133436,
+      "displayName": "Brahegatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 01, Sverige",
+      "name": "Brahegatan",
+      "address": {
+        "road": "Brahegatan",
+        "houseNumber": null,
+        "postalCode": "415 01",
+        "locality": "Göteborg",
+        "municipality": "Göteborgs Stad",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "footway",
+      "rawImportance": 0.04007775005722132,
+      "raw": {
+        "place_id": 165106630,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 23259777,
+        "lat": "57.7293958",
+        "lon": "12.0133436",
+        "category": "highway",
+        "type": "footway",
+        "place_rank": 27,
+        "importance": 0.04007775005722132,
+        "addresstype": "road",
+        "name": "Brahegatan",
+        "display_name": "Brahegatan, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 01, Sverige",
+        "address": {
+          "road": "Brahegatan",
+          "suburb": "Kviberg",
+          "city_district": "Nordost",
+          "city": "Göteborg",
+          "municipality": "Göteborgs Stad",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "415 01",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.7293274",
+          "57.7294631",
+          "12.0133032",
+          "12.0133822"
+        ]
+      }
+    }
+  ]
+}

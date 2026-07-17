@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Kopparbergsvägen 10, 722 13 Västerås, Västerås, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:20.870Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/78473305",
+      "latitude": 59.6108649,
+      "longitude": 16.5497687,
+      "displayName": "Best Western Plus Hotel Plaza, 10, Kopparbergsvägen, Östermalm, Västerås, Västerås kommun, Västmanlands län, 721 09, Sverige",
+      "name": "Best Western Plus Hotel Plaza",
+      "address": {
+        "road": "Kopparbergsvägen",
+        "houseNumber": "10",
+        "postalCode": "721 09",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "hotel",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 166711948,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 78473305,
+        "lat": "59.6108649",
+        "lon": "16.5497687",
+        "category": "tourism",
+        "type": "hotel",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "tourism",
+        "name": "Best Western Plus Hotel Plaza",
+        "display_name": "Best Western Plus Hotel Plaza, 10, Kopparbergsvägen, Östermalm, Västerås, Västerås kommun, Västmanlands län, 721 09, Sverige",
+        "address": {
+          "tourism": "Best Western Plus Hotel Plaza",
+          "house_number": "10",
+          "road": "Kopparbergsvägen",
+          "suburb": "Östermalm",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "721 09",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6108149",
+          "59.6109149",
+          "16.5497187",
+          "16.5498187"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/1894709718",
+      "latitude": 59.61076,
+      "longitude": 16.5498194,
+      "displayName": "10, Kopparbergsvägen, Östermalm, Västerås, Västerås kommun, Västmanlands län, 721 09, Sverige",
+      "name": "",
+      "address": {
+        "road": "Kopparbergsvägen",
+        "houseNumber": "10",
+        "postalCode": "721 09",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 167141875,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1894709718,
+        "lat": "59.6107600",
+        "lon": "16.5498194",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "10, Kopparbergsvägen, Östermalm, Västerås, Västerås kommun, Västmanlands län, 721 09, Sverige",
+        "address": {
+          "house_number": "10",
+          "road": "Kopparbergsvägen",
+          "suburb": "Östermalm",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "721 09",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6107100",
+          "59.6108100",
+          "16.5497694",
+          "16.5498694"
+        ]
+      }
+    }
+  ]
+}

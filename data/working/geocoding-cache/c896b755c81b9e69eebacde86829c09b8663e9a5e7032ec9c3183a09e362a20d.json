@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Jacob Häggs väg 2, 623 68 Katthammarsvik, Gotland, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:16.662Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/37285658",
+      "latitude": 57.4301149,
+      "longitude": 18.8427387,
+      "displayName": "Jacob Häggs väg, Katthammarsvik, Gotlands kommun, Gotlands län, 623 69, Sverige",
+      "name": "Jacob Häggs väg",
+      "address": {
+        "road": "Jacob Häggs väg",
+        "houseNumber": null,
+        "postalCode": "623 69",
+        "locality": "Katthammarsvik",
+        "municipality": "Gotlands kommun",
+        "county": "Gotlands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.053388060578316895,
+      "raw": {
+        "place_id": 164824775,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 37285658,
+        "lat": "57.4301149",
+        "lon": "18.8427387",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.053388060578316895,
+        "addresstype": "road",
+        "name": "Jacob Häggs väg",
+        "display_name": "Jacob Häggs väg, Katthammarsvik, Gotlands kommun, Gotlands län, 623 69, Sverige",
+        "address": {
+          "road": "Jacob Häggs väg",
+          "hamlet": "Katthammarsvik",
+          "municipality": "Gotlands kommun",
+          "county": "Gotlands län",
+          "ISO3166-2-lvl4": "SE-I",
+          "postcode": "623 69",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.4253387",
+          "57.4334398",
+          "18.8406447",
+          "18.8468490"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/199124200",
+      "latitude": 57.4347713,
+      "longitude": 18.8521435,
+      "displayName": "Jacob Häggs väg, Katthammarsvik, Gotlands kommun, Gotlands län, 623 69, Sverige",
+      "name": "Jacob Häggs väg",
+      "address": {
+        "road": "Jacob Häggs väg",
+        "houseNumber": null,
+        "postalCode": "623 69",
+        "locality": "Katthammarsvik",
+        "municipality": "Gotlands kommun",
+        "county": "Gotlands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.053388060578316895,
+      "raw": {
+        "place_id": 165396289,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 199124200,
+        "lat": "57.4347713",
+        "lon": "18.8521435",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.053388060578316895,
+        "addresstype": "road",
+        "name": "Jacob Häggs väg",
+        "display_name": "Jacob Häggs väg, Katthammarsvik, Gotlands kommun, Gotlands län, 623 69, Sverige",
+        "address": {
+          "road": "Jacob Häggs väg",
+          "hamlet": "Katthammarsvik",
+          "municipality": "Gotlands kommun",
+          "county": "Gotlands län",
+          "ISO3166-2-lvl4": "SE-I",
+          "postcode": "623 69",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.4337435",
+          "57.4359986",
+          "18.8510838",
+          "18.8529508"
+        ]
+      }
+    }
+  ]
+}

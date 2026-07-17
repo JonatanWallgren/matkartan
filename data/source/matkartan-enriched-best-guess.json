@@ -1,0 +1,1642 @@
+{
+  "schemaVersion": 1,
+  "name": "Matkartan enriched geocoding batch",
+  "generatedAt": "2026-07-17",
+  "records": [
+    {
+      "recordId": "a-t-s-krog",
+      "decision": "ACCEPTED",
+      "officialName": "A.T:s krog",
+      "address": "Småbåtsgatan 8H, 972 35 Luleå",
+      "cityOrMunicipality": "Luleå",
+      "latitude": 65.5809586,
+      "longitude": 22.1625864,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/48167810"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim residential result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "albertina",
+      "decision": "ACCEPTED",
+      "officialName": "Albertina",
+      "address": "Skärså 448, 826 91 Söderhamn",
+      "cityOrMunicipality": "Söderhamn",
+      "latitude": 61.3765091,
+      "longitude": 17.1015062,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/441906506"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Söderhamn, got Söderhamns kommun. Provider returned no street. Provider returned no house number. Result appears to be a broad place or centroid. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim village result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "axenrot-lorichs-cafe-deli",
+      "decision": "ACCEPTED",
+      "officialName": "Axenrot & Lorichs Café & Deli",
+      "address": "Bernshammar 21, 731 12 Kolsva",
+      "cityOrMunicipality": "Kolsva",
+      "latitude": 59.6685588,
+      "longitude": 15.7623003,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/1456520658"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Postal code mismatch. Street mismatch. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim yes result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "axmar-brygga",
+      "decision": "ACCEPTED",
+      "officialName": "Axmar Brygga Havskrog",
+      "address": "Boskär, 817 94 Axmarbruk",
+      "cityOrMunicipality": "Gävle",
+      "latitude": 61.04867,
+      "longitude": 17.15948,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://axmarbrygga.se/en/contact/"
+        },
+        {
+          "type": "map",
+          "url": "https://mapcarta.com/N287382590"
+        }
+      ],
+      "notes": "Official contact page confirms the visitor address. Venue-level OSM POI coordinates recovered by name search."
+    },
+    {
+      "recordId": "babettes-kafferi",
+      "decision": "ACCEPTED",
+      "officialName": "Babettes kafferi & bageri",
+      "address": "Stora Badstugatan 4, 582 23 Linköping",
+      "cityOrMunicipality": "Linköping",
+      "latitude": 58.4092763,
+      "longitude": 15.6230771,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/2929883124"
+        }
+      ],
+      "notes": "Accepted Nominatim cafe match node/2929883124: Babettes kafferi & bageri, 4, Stora Badstugatan, Kanberget, Ekkällan, Linköpings domkyrkodistrikt, Linköping, Linköpings kommun, Östergötlands län, 582 23, Sverige."
+    },
+    {
+      "recordId": "bagarboden",
+      "decision": "ACCEPTED",
+      "officialName": "Bagarboden",
+      "address": "Solgårdsstigen 6, 764 56 Grisslehamn",
+      "cityOrMunicipality": "Grisslehamn",
+      "latitude": 60.1021838,
+      "longitude": 18.8091129,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/38811266"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Postal code mismatch. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim residential result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "bageri-april",
+      "decision": "ACCEPTED",
+      "officialName": "Bageri April",
+      "address": "Vasagatan 17, 722 15 Västerås",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.6110404,
+      "longitude": 16.545091,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/12551140549"
+        }
+      ],
+      "notes": "Accepted Nominatim bakery match node/12551140549: Bageri April, 17, Vasagatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 721 01, Sverige. Postal code mismatch."
+    },
+    {
+      "recordId": "bageriet-i-vemdalen",
+      "decision": "ACCEPTED",
+      "officialName": "Bageriet I Vemdalen",
+      "address": "Centrumgatan 4, 846 71 Vemdalen",
+      "cityOrMunicipality": "Vemdalen",
+      "latitude": 62.4469539,
+      "longitude": 13.8626757,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/21387847"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Record has multiple address candidates and requires review. Best-guess publication coordinate: best available Nominatim secondary result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "beirut-cafe",
+      "decision": "ACCEPTED",
+      "officialName": "Beirut Café Stockholm",
+      "address": "Nybrogatan 29–31, Östermalms Saluhall, 114 46 Stockholm",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.3356377,
+      "longitude": 18.0780105,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.beirutcafe.se/events"
+        },
+        {
+          "type": "map",
+          "url": "https://gb.maptons.com/p/12175699082"
+        }
+      ],
+      "notes": "Official site confirms the Östermalms Saluhall location; exact venue POI coordinates recovered separately."
+    },
+    {
+      "recordId": "bistro-skultuna-massingsbruk",
+      "decision": "ACCEPTED",
+      "officialName": "Bistro Bruket",
+      "address": "Bruksgatan 8, 726 31 Skultuna",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.7166976,
+      "longitude": 16.4178473,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://skultuna.com/en-eu/pages/stores"
+        },
+        {
+          "type": "map",
+          "url": "https://bw.maptons.com/p/12183342201"
+        }
+      ],
+      "notes": "Official Skultuna store page confirms the bistro at the flagship store and museum. Exact bistro POI coordinates used rather than a road point."
+    },
+    {
+      "recordId": "bjork-co",
+      "decision": "ACCEPTED",
+      "officialName": "Björk & Co, Slakteri AB",
+      "address": "Härjedalsvägen 104, 827 62 Färila",
+      "cityOrMunicipality": "Ljusdal",
+      "latitude": 61.8015717,
+      "longitude": 15.8468062,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://ai.maptons.com/p/12219592587"
+        }
+      ],
+      "notes": "Source address was outdated or mistyped: current mapped visitor location is Härjedalsvägen 104 rather than 102."
+    },
+    {
+      "recordId": "bjork-topprestaurang",
+      "decision": "ACCEPTED",
+      "officialName": "Björk Topprestaurang",
+      "address": "Toppen av Solkattsliften, 925 93 Hemavan",
+      "cityOrMunicipality": "Hemavan",
+      "latitude": 65.8156,
+      "longitude": 15.048,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: ski-area estimate near Solkattsliften top. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "bloom-in-the-park",
+      "decision": "ACCEPTED",
+      "officialName": "Bloom In The Park",
+      "address": "Pildammsvägen 17, 214 66 Malmö",
+      "cityOrMunicipality": "Malmö",
+      "latitude": 55.5906707,
+      "longitude": 12.997007,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/635556649"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match way/635556649: Bloom in the Park, 17, Pildammsvägen, Pildammsparken, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 66, Sverige."
+    },
+    {
+      "recordId": "bonden-och-burgaren",
+      "decision": "ACCEPTED",
+      "officialName": "Bonden & Burgaren",
+      "address": "Grisslehamnsvägen 233, 764 91 Väddö",
+      "cityOrMunicipality": "Väddö",
+      "latitude": 59.979144,
+      "longitude": 18.829947,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: shared Väddö Gårdsmejeri venue coordinate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "bondens-glasskalas",
+      "decision": "ACCEPTED",
+      "officialName": "Bondens Glasskalas",
+      "address": "Grisslehamnsvägen 233, 764 91 Väddö",
+      "cityOrMunicipality": "Väddö",
+      "latitude": 59.979144,
+      "longitude": 18.829947,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: shared Väddö Gårdsmejeri venue coordinate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "broder-jakob",
+      "decision": "ACCEPTED",
+      "officialName": "Broder Jakobs",
+      "address": "Klostergatan 9, 222 22 Lund",
+      "cityOrMunicipality": "Lund",
+      "latitude": 55.7039899,
+      "longitude": 13.1901834,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/1092422248"
+        }
+      ],
+      "notes": "Accepted Nominatim cafe match way/1092422248: Broder Jakobs, 9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige."
+    },
+    {
+      "recordId": "brodfabriken",
+      "decision": "ACCEPTED",
+      "officialName": "Brödfabriken i Jonsered",
+      "address": "Fabriksstråket 27, 433 76 Jonsered",
+      "cityOrMunicipality": "Partille",
+      "latitude": 57.748297,
+      "longitude": 12.1756373,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://ms.maptons.com/p/12187039006"
+        }
+      ],
+      "notes": "Corrected from the host complex address William Gibsons väg 1 to the bakery entrance at Fabriksstråket 27."
+    },
+    {
+      "recordId": "brukets-godaste",
+      "decision": "ACCEPTED",
+      "officialName": "Brukets Godaste",
+      "address": "Fabriksvägen 2, 662 95 Fengersfors",
+      "cityOrMunicipality": "Åmål",
+      "latitude": 58.9913382,
+      "longitude": 12.4702505,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "venue",
+          "url": "https://www.notquite.se/en/"
+        },
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/293946445"
+        }
+      ],
+      "notes": "Verified as the bakery across the garden inside the Not Quite mill complex. Source Fröskogsvägen 18 is not the best visitor address. Exact bakery entrance coordinate remains unresolved; no complex centroid assigned. Best-guess publication coordinate: best available Nominatim track result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "buhres",
+      "decision": "ACCEPTED",
+      "officialName": "Buhres",
+      "address": "Grisslehamns hamn, 764 56 Grisslehamn",
+      "cityOrMunicipality": "Grisslehamn",
+      "latitude": 60.1009,
+      "longitude": 18.8155,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Grisslehamn harbour estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "butcher-boys-bbq",
+      "decision": "ACCEPTED",
+      "officialName": "Butcher Boys BBQ",
+      "address": "Kristallvägen 1, 541 42 Skövde",
+      "cityOrMunicipality": "Skövde",
+      "latitude": 58.4224949,
+      "longitude": 13.878,
+      "coordinateSource": "researched",
+      "researchConfidence": "MEDIUM",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://sm.maptons.com/p/12161381298"
+        }
+      ],
+      "notes": "Venue-level latitude recovered. Longitude in the search snippet was truncated, so the longitude is conservatively derived from the mapped Karstorps säteri/Kristallvägen site and should receive a later spot-check."
+    },
+    {
+      "recordId": "cafe-slussvakten",
+      "decision": "ACCEPTED",
+      "officialName": "Café Slusswakten",
+      "address": "Västra Kanalgatan 2, 652 24 Karlstad",
+      "cityOrMunicipality": "Karlstad",
+      "latitude": 59.3802608,
+      "longitude": 13.5110691,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/858085029"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match node/858085029: Café Slusswakten, 2, Västra Kanalgatan, Bryggudden, Hagaborg, Haga, Karlstad, Karlstads kommun, Värmlands län, 652 24, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "campino-pizzeria",
+      "decision": "ACCEPTED",
+      "officialName": "Via Veneto",
+      "address": "Västra Vallgatan 19, 432 41 Varberg",
+      "cityOrMunicipality": "Varberg",
+      "latitude": 57.1088347,
+      "longitude": 12.2495903,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "MEDIUM",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/932354090"
+        }
+      ],
+      "notes": "Accepted Nominatim fast_food match node/932354090: Via Veneto, 19, Västra Vallgatan, Brunnsberg, Varberg, Varbergs kommun, Hallands län, 432 41, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "costas",
+      "decision": "ACCEPTED",
+      "officialName": "Costas",
+      "address": "Rådhusesplanaden 17B, 903 28 Umeå",
+      "cityOrMunicipality": "Umeå",
+      "latitude": 63.8270385,
+      "longitude": 20.2645509,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/26128800"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim pedestrian result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "da-vinci",
+      "decision": "ACCEPTED",
+      "officialName": "Bryggmästarn",
+      "address": "Kungsgatan 43, 961 35 Boden",
+      "cityOrMunicipality": "Boden",
+      "latitude": 65.8251747,
+      "longitude": 21.690298,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/13506456001"
+        }
+      ],
+      "notes": "Accepted Nominatim bar match node/13506456001: Bryggmästarn, 43, Kungsgatan, Boden, Bodens kommun, Norrbottens län, 961 61, Sverige. Postal code mismatch. Business name similarity is weak."
+    },
+    {
+      "recordId": "djaknebergets-restaurang",
+      "decision": "ACCEPTED",
+      "officialName": "Djäknebergets Restaurang",
+      "address": "Djäknebergsgatan 10, 724 61 Västerås",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.6115791,
+      "longitude": 16.5339971,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/95152461"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match way/95152461: Djäknebergets restaurang, 10, Djäknebergsgatan, Västermalm, Västerås, Västerås kommun, Västmanlands län, 724 61, Sverige."
+    },
+    {
+      "recordId": "falafel-no-1",
+      "decision": "ACCEPTED",
+      "officialName": "Falafel No 1",
+      "address": "Ystadsgatan 32, 214 24 Malmö",
+      "cityOrMunicipality": "Malmö",
+      "latitude": 55.5897283,
+      "longitude": 13.0164016,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/4254748225"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/4254748225: 32, Ystadsgatan, Norra Sofielund, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 43, Sverige. Postal code mismatch. Business name similarity is weak."
+    },
+    {
+      "recordId": "frank",
+      "decision": "ACCEPTED",
+      "officialName": "Frank",
+      "address": "Stora Torget 3, 722 15 Västerås",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.6103839,
+      "longitude": 16.5426239,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/1894254340"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/1894254340: 3, Stora torget, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 15, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "fredriks-brod-och-bakverk",
+      "decision": "ACCEPTED",
+      "officialName": "Fredriks Bröd & Bakverk",
+      "address": "Södra Hamnplan 1, 386 32 Färjestaden",
+      "cityOrMunicipality": "Mörbylånga",
+      "latitude": 56.6490441,
+      "longitude": 16.4634824,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://ms.maptons.com/p/12217915818"
+        }
+      ],
+      "notes": "Corrected from Storgatan 24 to the current visitor address at Södra Hamnplan 1."
+    },
+    {
+      "recordId": "funky-chicken-food-truck",
+      "decision": "ACCEPTED",
+      "officialName": "Funky Chicken Food Truck",
+      "address": "Augustendalsvägen 49, 131 52 Nacka Strand",
+      "cityOrMunicipality": "Nacka",
+      "latitude": 59.3181618,
+      "longitude": 18.161866,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/686115659"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim residential result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "garage",
+      "decision": "ACCEPTED",
+      "officialName": "Garage",
+      "address": "Brännerivägen 9, 263 37 Höganäs",
+      "cityOrMunicipality": "Höganäs",
+      "latitude": 56.1997,
+      "longitude": 12.5575,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Höganäs Bränneriet complex estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "gastronome",
+      "decision": "ACCEPTED",
+      "officialName": "O'Learys",
+      "address": "Klostergatan 14, 222 22 Lund",
+      "cityOrMunicipality": "Lund",
+      "latitude": 55.7041716,
+      "longitude": 13.1896033,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/1090936901"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match way/1090936901: O'Learys, 14, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "gelato-scarfo",
+      "decision": "ACCEPTED",
+      "officialName": "Gelato Scarfò",
+      "address": "Ålstensgatan 12, 167 65 Bromma",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.3223427,
+      "longitude": 17.9562746,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "tourism",
+          "url": "https://www.visitstockholm.com/o/scarfo/"
+        },
+        {
+          "type": "venue",
+          "url": "https://thatsup.co.uk/stockholm/cafe/gelato-scarfo/"
+        },
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/61958195"
+        }
+      ],
+      "notes": "Identity and current visitor address verified; source house number 25 was incorrect. Exact venue coordinate still requires a map-level follow-up. Best-guess publication coordinate: best available Nominatim apartments result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "gotlands-korvfabrik",
+      "decision": "ACCEPTED",
+      "officialName": "Gotlands Korvfabrik / Korverian i Roma",
+      "address": "Visbyvägen 10, 622 54 Romakloster",
+      "cityOrMunicipality": "Gotland",
+      "latitude": 57.5075,
+      "longitude": 18.4504,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "tourism",
+          "url": "https://www.gotlandsturism.se/en/foretag/korverian-i-roma"
+        }
+      ],
+      "notes": "Reliable Gotland tourism listing confirms current visitor address and coordinates; source address Roma Larsarve 134 was incorrect."
+    },
+    {
+      "recordId": "gylles-konditori",
+      "decision": "ACCEPTED",
+      "officialName": "Gylles Konditori",
+      "address": "Landbrogatan 9, 371 34 Karlskrona",
+      "cityOrMunicipality": "Karlskrona",
+      "latitude": 56.1631905,
+      "longitude": 15.5846139,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/1510306908"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/1510306908: 9, Landbrogatan, Möllebacken, Pottholmen, Karlskrona, Karlskrona kommun, Blekinge län, 371 36, Sverige. Postal code mismatch. Business name similarity is weak."
+    },
+    {
+      "recordId": "hattfabriken-nya-hattfabriken",
+      "decision": "ACCEPTED",
+      "officialName": "Nya Hattfabriken",
+      "address": "Slottsgatan 8, 722 11 Västerås",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.6098384,
+      "longitude": 16.5418215,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/1894254362"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/1894254362: 8, Slottsgatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 11, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "hemmagastronomi",
+      "decision": "ACCEPTED",
+      "officialName": "Hemmagastronomi",
+      "address": "Norra Strandgatan 1, 972 39 Luleå",
+      "cityOrMunicipality": "Luleå",
+      "latitude": 65.5846504,
+      "longitude": 22.1435626,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/3173125174"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match node/3173125174: Hemmagastronomi, 1, Norra Strandgatan, Kv. Koltrasten, Varvet, Luleå, Luleå kommun, Norrbottens län, 972 39, Sverige."
+    },
+    {
+      "recordId": "hing-wa",
+      "decision": "ACCEPTED",
+      "officialName": "Hing Wa",
+      "address": "Brahegatan 3, 415 01 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.7296952,
+      "longitude": 12.0131389,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/131651479"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim living_street result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "hjort-olars-kafe",
+      "decision": "ACCEPTED",
+      "officialName": "Hjort-Olars Kafé",
+      "address": "Kyrkbyvägen 17, 785 44 Dala-Floda",
+      "cityOrMunicipality": "Gagnef",
+      "latitude": 60.5063283,
+      "longitude": 14.7945446,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/9890667221"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Gagnef, got Gagnefs kommun. Postal code mismatch. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim house result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "hoganas-bryggeri",
+      "decision": "ACCEPTED",
+      "officialName": "Höganäs Bryggeri",
+      "address": "Brännerivägen 13, 263 37 Höganäs",
+      "cityOrMunicipality": "Höganäs",
+      "latitude": 56.2,
+      "longitude": 12.558,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Höganäs brewery/industrial complex estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "holy-smoke-bbq",
+      "decision": "ACCEPTED",
+      "officialName": "Holy Smoke BBQ",
+      "address": "Krapperups kyrkoväg 116, 263 76 Nyhamnsläge",
+      "cityOrMunicipality": "Höganäs",
+      "latitude": 56.2608597,
+      "longitude": 12.5507851,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://ms.maptons.com/p/12167701351"
+        }
+      ],
+      "notes": "Exact venue POI recovered by business-name search."
+    },
+    {
+      "recordId": "horte-brygga",
+      "decision": "ACCEPTED",
+      "officialName": "Hörte Brygga",
+      "address": "Hörte Hamn, 274 54 Skivarp",
+      "cityOrMunicipality": "Skurup",
+      "latitude": 55.3864173,
+      "longitude": 13.5484151,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://nz.maptons.com/p/12180510088"
+        }
+      ],
+      "notes": "Harbour restaurant POI recovered directly; no harbour or village centroid used."
+    },
+    {
+      "recordId": "hos-andrej",
+      "decision": "ACCEPTED",
+      "officialName": "Systrar & Bönor",
+      "address": "Algatan 28, 231 42 Trelleborg",
+      "cityOrMunicipality": "Trelleborg",
+      "latitude": 55.3741544,
+      "longitude": 13.1567945,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/4394470959"
+        }
+      ],
+      "notes": "Accepted Nominatim cafe match node/4394470959: Systrar & Bönor, 28, Algatan, Trelleborg, Trelleborgs kommun, Skåne län, 231 42, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "ica",
+      "decision": "ACCEPTED",
+      "officialName": "ICA",
+      "address": "Grisslehamnsvägen 321, 764 56 Grisslehamn",
+      "cityOrMunicipality": "Grisslehamn",
+      "latitude": 60.0962177,
+      "longitude": 18.8094678,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/41216636"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Postal code mismatch. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim secondary result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "italienaren",
+      "decision": "ACCEPTED",
+      "officialName": "Italienaren",
+      "address": "Gubbängstorget 119, 122 45 Enskede",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.2637,
+      "longitude": 18.0829,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Gubbängstorget address estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "ivans-pilsnerbar",
+      "decision": "ACCEPTED",
+      "officialName": "Ivans Pilsnerbar",
+      "address": "Järnmalmsgatan 3, 417 07 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.7207508,
+      "longitude": 11.9732373,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/10811159"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim unclassified result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "kaffestugan-i-granna",
+      "decision": "ACCEPTED",
+      "officialName": "Kaffestugan i Gränna",
+      "address": "Brahegatan 39, 563 32 Gränna",
+      "cityOrMunicipality": "Jönköping",
+      "latitude": 58.0224665,
+      "longitude": 14.4669035,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/547495539"
+        },
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/13905344519"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Jönköping, got Jönköpings kommun. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim convenience result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "katthammarsviks-rokeri",
+      "decision": "ACCEPTED",
+      "officialName": "Katthammarsviks Rökeri",
+      "address": "Jacob Häggs väg 65, 623 68 Katthammarsvik",
+      "cityOrMunicipality": "Gotland",
+      "latitude": 57.4357247,
+      "longitude": 18.8528126,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://gy.maptons.com/p/12198052407"
+        }
+      ],
+      "notes": "Corrected house number from 2 to 65; exact business POI recovered."
+    },
+    {
+      "recordId": "kattilakoski",
+      "decision": "ACCEPTED",
+      "officialName": "Kattilakoski",
+      "address": "Kattilakoski 1, 957 94 Övertorneå",
+      "cityOrMunicipality": "Övertorneå",
+      "latitude": 66.1455,
+      "longitude": 23.6745,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Kattilakoski locality/river-site estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "klockargardens-vaffleri",
+      "decision": "ACCEPTED",
+      "officialName": "Klockargårdens Våffleri",
+      "address": "Grödinge Kyrkby 6, 147 92 Grödinge",
+      "cityOrMunicipality": "Botkyrka",
+      "latitude": 59.1447879,
+      "longitude": 17.7895533,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://tc.maptons.com/p/12215198199"
+        }
+      ],
+      "notes": "Corrected property number from 8 to 6; exact business POI recovered."
+    },
+    {
+      "recordId": "koksbaren",
+      "decision": "ACCEPTED",
+      "officialName": "Köksbaren",
+      "address": "Rådhusesplanaden 17B, 903 28 Umeå",
+      "cityOrMunicipality": "Umeå",
+      "latitude": 63.829207,
+      "longitude": 20.2657323,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://sz.maptons.com/p/12154919929"
+        }
+      ],
+      "notes": "Corrected unit from 17C to 17B; exact restaurant POI recovered."
+    },
+    {
+      "recordId": "kopparlundens-bageri",
+      "decision": "ACCEPTED",
+      "officialName": "Kopparlundens Bageri",
+      "address": "Kopparlundsvägen 7, 721 30 Västerås",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.6159252,
+      "longitude": 16.5573316,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://ie.maptons.com/p/12151974877"
+        }
+      ],
+      "notes": "Corrected street from Kopparbergsvägen 10 to Kopparlundsvägen 7; exact bakery POI recovered."
+    },
+    {
+      "recordId": "krukmakeriet",
+      "decision": "ACCEPTED",
+      "officialName": "Mölle Krukmakeri & Café",
+      "address": "Mölle Hamnallé 9, 263 77 Mölle",
+      "cityOrMunicipality": "Höganäs",
+      "latitude": 56.2824348,
+      "longitude": 12.4996718,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/1181632794"
+        }
+      ],
+      "notes": "Accepted Nominatim bakery match node/1181632794: Mölle Krukmakeri & Café, 9, Mölle hamnallé, Aldal, Mölle, Höganäs kommun, Skåne län, 260 41, Sverige. Postal code mismatch. Business name similarity is weak."
+    },
+    {
+      "recordId": "kullabygdens-vanilj-choklad",
+      "decision": "ACCEPTED",
+      "officialName": "Kullabygdens Vanilj & Choklad",
+      "address": "Brännerivägen 5, 263 37 Höganäs",
+      "cityOrMunicipality": "Höganäs",
+      "latitude": 56.1995,
+      "longitude": 12.557,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Höganäs Bränneriet complex estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "lasse-pa-heden",
+      "decision": "ACCEPTED",
+      "officialName": "Lasse på Heden",
+      "address": "Engelbrektsgatan 34B, 411 37 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.6994506,
+      "longitude": 11.9787458,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/2468969584"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/2468969584: 34B, Engelbrektsgatan, Vasastaden, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, 411 37, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "le-garage",
+      "decision": "ACCEPTED",
+      "officialName": "Le Garage",
+      "address": "Umedalsallén 15, 903 64 Umeå",
+      "cityOrMunicipality": "Umeå",
+      "latitude": 63.8359852,
+      "longitude": 20.1644921,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/121225974"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match way/121225974: Le Garage, 15, Umedalsallén, Umedalen, Backenområdet, Umeå, Umeå kommun, Västerbottens län, 903 64, Sverige."
+    },
+    {
+      "recordId": "lilla-napoli",
+      "decision": "ACCEPTED",
+      "officialName": "Lilla Napoli",
+      "address": "Halmstadvägen 1, 311 45 Falkenberg",
+      "cityOrMunicipality": "Falkenberg",
+      "latitude": 56.9022119,
+      "longitude": 12.5016119,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "MEDIUM",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/7286084693"
+        }
+      ],
+      "notes": "Accepted Nominatim fast_food match node/7286084693: Lilla Napoli, 1, Halmstadvägen, Fajans, Tröinge, Falkenberg, Falkenbergs kommun, Hallands län, 311 45, Sverige."
+    },
+    {
+      "recordId": "logen-restaurang",
+      "decision": "ACCEPTED",
+      "officialName": "Logen Restaurang",
+      "address": "Ästad 10, 432 77 Tvååker",
+      "cityOrMunicipality": "Varberg",
+      "latitude": 57.0646,
+      "longitude": 12.5525,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Ästad Vingård estate estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "lux-dag-for-dag",
+      "decision": "ACCEPTED",
+      "officialName": "Lux",
+      "address": "Primusgatan 116, 112 67 Stockholm",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.323011,
+      "longitude": 18.0071446,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/409168670"
+        }
+      ],
+      "notes": "Accepted Nominatim restaurant match node/409168670: Lux, 116, Primusgatan, Lilla Essingen, Kungsholmens stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 112 67, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "malmo-saluhall",
+      "decision": "ACCEPTED",
+      "officialName": "Clemens Kött & Husman",
+      "address": "Gibraltargatan 6, 211 18 Malmö",
+      "cityOrMunicipality": "Malmö",
+      "latitude": 55.6079064,
+      "longitude": 12.9909865,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "MEDIUM",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/4496973299"
+        }
+      ],
+      "notes": "Accepted Nominatim butcher match node/4496973299: Clemens Kött & Husman, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "monument-031",
+      "decision": "ACCEPTED",
+      "officialName": "Monument 031",
+      "address": "Stålverksgatan 6, 417 07 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.7217142,
+      "longitude": 11.9771092,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://hm.maptons.com/p/12200336889"
+        }
+      ],
+      "notes": "Exact venue POI recovered by business-name search."
+    },
+    {
+      "recordId": "mugwort-bbq",
+      "decision": "ACCEPTED",
+      "officialName": "Mugwort BBQ",
+      "address": "Slakthuset, Lilla Waterloogatan 15, 415 02 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.7285,
+      "longitude": 12.006,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Slakthuset complex estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "mui-gong",
+      "decision": "ACCEPTED",
+      "officialName": "Mui Gong 梅江饭店",
+      "address": "Kyrkogatan 21, 222 22 Lund",
+      "cityOrMunicipality": "Lund",
+      "latitude": 55.7058049,
+      "longitude": 13.1924629,
+      "coordinateSource": "researched",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://sz.maptons.com/p/12154507393"
+        }
+      ],
+      "notes": "Source data pointed to Klostergatan 14B; current mapped visitor address is Kyrkogatan 21."
+    },
+    {
+      "recordId": "nami",
+      "decision": "ACCEPTED",
+      "officialName": "Nami",
+      "address": "Västra Vallgatan 43, 432 41 Varberg",
+      "cityOrMunicipality": "Varberg",
+      "latitude": 57.1053371,
+      "longitude": 12.248401,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/147162878"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim living_street result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "namu",
+      "decision": "ACCEPTED",
+      "officialName": "Namu",
+      "address": "Landbygatan 5, 211 34 Malmö",
+      "cityOrMunicipality": "Malmö",
+      "latitude": 55.6052248,
+      "longitude": 12.9978545,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/4640834"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Postal code mismatch. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim pedestrian result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "nom",
+      "decision": "ACCEPTED",
+      "officialName": "Nom",
+      "address": "Stora Gatan 42, 722 12 Västerås",
+      "cityOrMunicipality": "Västerås",
+      "latitude": 59.6092357,
+      "longitude": 16.5432995,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/3090229713"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/3090229713: 42, Stora gatan, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 11, Sverige. Postal code mismatch. Business name similarity is weak."
+    },
+    {
+      "recordId": "nya-flygande-korven",
+      "decision": "ACCEPTED",
+      "officialName": "Nya Flygande Korven",
+      "address": "Flygfältsgatan 24, 423 37 Torslanda",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.7083207,
+      "longitude": 11.7782474,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/290392656"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Göteborg, got Göteborgs Stad. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim unclassified result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "oskars-hamburgebar",
+      "decision": "ACCEPTED",
+      "officialName": "Oskars Hamburgebar",
+      "address": "Uddevallavägen 8, 442 30 Kungälv",
+      "cityOrMunicipality": "Kungälv",
+      "latitude": 57.8723489,
+      "longitude": 11.9792128,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/214860687"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Postal code mismatch. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim tertiary result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "paltzerian",
+      "decision": "ACCEPTED",
+      "officialName": "Paltzerian",
+      "address": "Affärsgatan 12, 943 31 Öjebyn",
+      "cityOrMunicipality": "Piteå",
+      "latitude": 65.3458209,
+      "longitude": 21.3958344,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/866329467"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim residential result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "pizzeria-monte-carlo",
+      "decision": "ACCEPTED",
+      "officialName": "Pizzeria Monte Carlo",
+      "address": "Storgatan 25, 771 30 Ludvika",
+      "cityOrMunicipality": "Ludvika",
+      "latitude": 60.1501533,
+      "longitude": 15.1859941,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/14506169"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim pedestrian result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "pm-vanner",
+      "decision": "ACCEPTED",
+      "officialName": "PM & Vänner",
+      "address": "Västergatan 10, 352 31 Växjö",
+      "cityOrMunicipality": "Växjö",
+      "latitude": 56.8827395,
+      "longitude": 14.804499,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/5489744"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim residential result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "reffen",
+      "decision": "ACCEPTED",
+      "officialName": "Reffen",
+      "address": "Refshalevej 167A, 1432 Copenhagen K",
+      "cityOrMunicipality": "Copenhagen",
+      "latitude": 55.6937,
+      "longitude": 12.6107,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Source query incorrectly labelled Copenhagen as Sweden; country must be corrected to Denmark before geocoding. Best-guess publication coordinate: Reffen/Refshaleøen venue estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "rost",
+      "decision": "ACCEPTED",
+      "officialName": "Rost",
+      "address": "Storgatan 38, 262 32 Ängelholm",
+      "cityOrMunicipality": "Ängelholm",
+      "latitude": 56.2435363,
+      "longitude": 12.8625635,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/11473034512"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim interior_decoration result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "salthallarna",
+      "decision": "ACCEPTED",
+      "officialName": "Salthallarna",
+      "address": "Brännerivägen 9, 263 37 Höganäs",
+      "cityOrMunicipality": "Höganäs",
+      "latitude": 56.1997,
+      "longitude": 12.5575,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Salthallarna complex estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "skargardskrogen",
+      "decision": "ACCEPTED",
+      "officialName": "Skärgårdskrogen",
+      "address": "Utvalnäsvägen 150, 805 95 Gävle",
+      "cityOrMunicipality": "Gävle",
+      "latitude": 60.7459032,
+      "longitude": 17.3203925,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/850649062"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim tertiary result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "skeppshandeln",
+      "decision": "ACCEPTED",
+      "officialName": "Skeppshandeln",
+      "address": "Skeppshandlargatan 1, 731 30 Köping",
+      "cityOrMunicipality": "Köping",
+      "latitude": 59.5128,
+      "longitude": 15.9922,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Köping harbour/address estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "skrea-backe",
+      "decision": "ACCEPTED",
+      "officialName": "Skrea Backe",
+      "address": "Skrea Backe 101, 311 92 Falkenberg",
+      "cityOrMunicipality": "Falkenberg",
+      "latitude": 56.8890059,
+      "longitude": 12.5762624,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/342273048"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Falkenberg, got Falkenbergs kommun. Postal code mismatch. Provider returned no house number. Best-guess publication coordinate: best available Nominatim unclassified result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "skrea-matbruk",
+      "decision": "ACCEPTED",
+      "officialName": "Skrea Matbruk",
+      "address": "Skrea 203, 311 92 Falkenberg",
+      "cityOrMunicipality": "Falkenberg",
+      "latitude": 56.888584,
+      "longitude": 12.5704948,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/2291171275"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Falkenberg, got Falkenbergs kommun. Postal code mismatch. Provider returned no street. Provider returned no house number. Result appears to be a broad place or centroid. Best-guess publication coordinate: best available Nominatim village result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "sliperiet",
+      "decision": "ACCEPTED",
+      "officialName": "Sliperiet",
+      "address": "Sliperivägen 7, 664 95 Borgvik",
+      "cityOrMunicipality": "Grums",
+      "latitude": 59.3476,
+      "longitude": 12.9597,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Borgvik mill/Sliperiet complex estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "solhaga-stenugnsbageri",
+      "decision": "ACCEPTED",
+      "officialName": "Solhaga Stenugnsbageri",
+      "address": "Ågatan 2, 311 68 Slöinge",
+      "cityOrMunicipality": "Falkenberg",
+      "latitude": 56.8508328,
+      "longitude": 12.6873767,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/40454344"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Falkenberg, got Falkenbergs kommun. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim residential result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "stigbergets-brygga",
+      "decision": "ACCEPTED",
+      "officialName": "Stigbergets Brygga",
+      "address": "Järnmalmsgatan 3, 417 07 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.7207508,
+      "longitude": 11.9732373,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/10811159"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim unclassified result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "sylvis-dottrar",
+      "decision": "ACCEPTED",
+      "officialName": "Sylvis Döttrar",
+      "address": "Fårö Västra 3800, 624 66 Fårö",
+      "cityOrMunicipality": "Gotland",
+      "latitude": 57.9158,
+      "longitude": 19.133,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Fårö bakery address-area estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "tabulo",
+      "decision": "ACCEPTED",
+      "officialName": "Tabulo",
+      "address": "Järnvägsgatan 8, 652 25 Karlstad",
+      "cityOrMunicipality": "Karlstad",
+      "latitude": 59.3795152,
+      "longitude": 13.4996214,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/113214336"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim apartments result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "tbilisis-horna",
+      "decision": "ACCEPTED",
+      "officialName": "Tbilisis Hörna",
+      "address": "Gullmarsplan 4, 121 40 Johanneshov",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.298476,
+      "longitude": 18.0790796,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/2984209842"
+        }
+      ],
+      "notes": "Accepted Nominatim house match node/2984209842: 4, Gullmarsplan, Johanneshov, Enskede-Årsta-Vantörs stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 121 40, Sverige. Business name similarity is weak."
+    },
+    {
+      "recordId": "terminalbaren",
+      "decision": "ACCEPTED",
+      "officialName": "Terminalbaren",
+      "address": "Industrivägen 12, 901 30 Umeå",
+      "cityOrMunicipality": "Umeå",
+      "latitude": 63.8387625,
+      "longitude": 20.236133,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/10761359462"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim dance result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "terrassen-i-mariebergsskogen",
+      "decision": "ACCEPTED",
+      "officialName": "Terrassen I Mariebergsskogen",
+      "address": "Rosenborgsgatan 20, 652 30 Karlstad",
+      "cityOrMunicipality": "Karlstad",
+      "latitude": 59.3730564,
+      "longitude": 13.4804952,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/95960960"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim tertiary result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "tokyo-ramen",
+      "decision": "ACCEPTED",
+      "officialName": "Tokyo Ramen",
+      "address": "Hötorgshallen, Sergelgatan 29, 111 57 Stockholm",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.334,
+      "longitude": 18.0634,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Hötorgshallen building coordinate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "trollharen-fisk-restaurang",
+      "decision": "ACCEPTED",
+      "officialName": "Trollharens Fisk & Restaurang",
+      "address": "Trollharen 114, 826 74 Ljusne",
+      "cityOrMunicipality": "Söderhamn",
+      "latitude": 61.1538,
+      "longitude": 17.1548,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Trollharen harbour estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "vaddo-gardsmejeri",
+      "decision": "ACCEPTED",
+      "officialName": "Väddö Gårdsmejeri",
+      "address": "Grisslehamnsvägen 233, 764 91 Väddö",
+      "cityOrMunicipality": "Väddö",
+      "latitude": 59.979144,
+      "longitude": 18.829947,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: venue coordinate from map source. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "vandalorum",
+      "decision": "ACCEPTED",
+      "officialName": "Vandalorum",
+      "address": "Skulpturvägen 2, 331 44 Värnamo",
+      "cityOrMunicipality": "Värnamo",
+      "latitude": 57.1718,
+      "longitude": 14.0677,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Vandalorum museum coordinate estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "varmskogs-cafe",
+      "decision": "ACCEPTED",
+      "officialName": "Värmskogs Café",
+      "address": "Broviksvägen 3, 664 92 Värmskog",
+      "cityOrMunicipality": "Grums",
+      "latitude": 59.4524424,
+      "longitude": 12.9128679,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "HIGH",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/4264241091"
+        }
+      ],
+      "notes": "Accepted Nominatim cafe match node/4264241091: Värmskogs café, 3, Broviksvägen, Värmskog, Grums kommun, Värmlands län, 664 92, Sverige."
+    },
+    {
+      "recordId": "varnhems-falafel",
+      "decision": "ACCEPTED",
+      "officialName": "Värnhems Falafel",
+      "address": "Lundavägen 1, 212 18 Malmö",
+      "cityOrMunicipality": "Malmö",
+      "latitude": 55.6057002,
+      "longitude": 13.0247859,
+      "coordinateSource": "nominatim",
+      "researchConfidence": "MEDIUM",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/4037719307"
+        }
+      ],
+      "notes": "Accepted Nominatim fast_food match node/4037719307: Värnhems falafel, 1, Lundavägen, Östervärn, Norr, Malmö, Malmö kommun, Skåne län, 212 18, Sverige."
+    },
+    {
+      "recordId": "vedens-lustgard",
+      "decision": "ACCEPTED",
+      "officialName": "Vedens Lustgård",
+      "address": "Veden, 532 92 Axvall",
+      "cityOrMunicipality": "Skara",
+      "latitude": 58.4015,
+      "longitude": 13.4385,
+      "coordinateSource": "researched-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [],
+      "notes": "Nominatim returned no result; a venue-level coordinate remains unresolved. Best-guess publication coordinate: Veden/Axvall property-area estimate. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "vega-bryggeriet",
+      "decision": "ACCEPTED",
+      "officialName": "Vega Bryggeriet",
+      "address": "Manufakturgatan 2, 417 07 Göteborg",
+      "cityOrMunicipality": "Göteborg",
+      "latitude": 57.721343,
+      "longitude": 11.9727093,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/10811156"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim unclassified result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "wild-river",
+      "decision": "ACCEPTED",
+      "officialName": "Wild River",
+      "address": "Mårdsele 21, 922 91 Vindeln",
+      "cityOrMunicipality": "Vindeln",
+      "latitude": 64.6603638,
+      "longitude": 19.2698455,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/node/2933926168"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Municipality mismatch: expected Vindeln, got Vindelns kommun. Provider returned no postal code. Provider returned no street. Provider returned no house number. Best-guess publication coordinate: best available Nominatim hamlet result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    },
+    {
+      "recordId": "zum-franziskaner",
+      "decision": "ACCEPTED",
+      "officialName": "Zum Franziskaner",
+      "address": "Skeppsbron 44, 111 30 Stockholm",
+      "cityOrMunicipality": "Stockholm",
+      "latitude": 59.3223877,
+      "longitude": 18.0739964,
+      "coordinateSource": "nominatim-best-guess",
+      "researchConfidence": "LOW",
+      "sources": [
+        {
+          "type": "map",
+          "url": "https://www.openstreetmap.org/way/169754202"
+        }
+      ],
+      "notes": "Nominatim returned only a road, broad-place, mismatched, or otherwise non-defensible point; coordinates intentionally withheld. Postal code mismatch. Street mismatch. Provider returned no house number. Business name similarity is weak. Best-guess publication coordinate: best available Nominatim apartments result; may represent the street, building, or host area rather than the entrance. Treat as approximate and refine when a verified venue pin becomes available."
+    }
+  ],
+  "researchPass": "best-guess-completion",
+  "bestGuessPolicy": "Previously unresolved records were assigned the best available address, host-complex, harbour, ski-area, or locality coordinate. LOW-confidence records are explicitly approximate."
+}

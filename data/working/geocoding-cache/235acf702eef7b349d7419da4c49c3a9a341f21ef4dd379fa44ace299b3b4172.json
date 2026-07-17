@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Stora Badstugatan 4, 582 23 Linköping, Linköping, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:17.872Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/4650004172",
+      "latitude": 58.4093084,
+      "longitude": 15.6230875,
+      "displayName": "4, Stora Badstugatan, Kanberget, Ekkällan, Linköpings domkyrkodistrikt, Linköping, Linköpings kommun, Östergötlands län, 582 23, Sverige",
+      "name": "",
+      "address": {
+        "road": "Stora Badstugatan",
+        "houseNumber": "4",
+        "postalCode": "582 23",
+        "locality": "Linköping",
+        "municipality": "Linköpings kommun",
+        "county": "Östergötlands län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00006607690547031384,
+      "raw": {
+        "place_id": 161306887,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4650004172,
+        "lat": "58.4093084",
+        "lon": "15.6230875",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00006607690547031384,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "4, Stora Badstugatan, Kanberget, Ekkällan, Linköpings domkyrkodistrikt, Linköping, Linköpings kommun, Östergötlands län, 582 23, Sverige",
+        "address": {
+          "house_number": "4",
+          "road": "Stora Badstugatan",
+          "neighbourhood": "Kanberget",
+          "suburb": "Ekkällan",
+          "city_district": "Linköpings domkyrkodistrikt",
+          "city": "Linköping",
+          "municipality": "Linköpings kommun",
+          "county": "Östergötlands län",
+          "ISO3166-2-lvl4": "SE-E",
+          "postcode": "582 23",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.4092584",
+          "58.4093584",
+          "15.6230375",
+          "15.6231375"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/2929883124",
+      "latitude": 58.4092763,
+      "longitude": 15.6230771,
+      "displayName": "Babettes kafferi & bageri, 4, Stora Badstugatan, Kanberget, Ekkällan, Linköpings domkyrkodistrikt, Linköping, Linköpings kommun, Östergötlands län, 582 23, Sverige",
+      "name": "Babettes kafferi & bageri",
+      "address": {
+        "road": "Stora Badstugatan",
+        "houseNumber": "4",
+        "postalCode": "582 23",
+        "locality": "Linköping",
+        "municipality": "Linköpings kommun",
+        "county": "Östergötlands län",
+        "countryCode": "se"
+      },
+      "matchType": "cafe",
+      "rawImportance": 0.00006607690547031384,
+      "raw": {
+        "place_id": 161795772,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2929883124,
+        "lat": "58.4092763",
+        "lon": "15.6230771",
+        "category": "amenity",
+        "type": "cafe",
+        "place_rank": 30,
+        "importance": 0.00006607690547031384,
+        "addresstype": "amenity",
+        "name": "Babettes kafferi & bageri",
+        "display_name": "Babettes kafferi & bageri, 4, Stora Badstugatan, Kanberget, Ekkällan, Linköpings domkyrkodistrikt, Linköping, Linköpings kommun, Östergötlands län, 582 23, Sverige",
+        "address": {
+          "amenity": "Babettes kafferi & bageri",
+          "house_number": "4",
+          "road": "Stora Badstugatan",
+          "neighbourhood": "Kanberget",
+          "suburb": "Ekkällan",
+          "city_district": "Linköpings domkyrkodistrikt",
+          "city": "Linköping",
+          "municipality": "Linköpings kommun",
+          "county": "Östergötlands län",
+          "ISO3166-2-lvl4": "SE-E",
+          "postcode": "582 23",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "58.4092263",
+          "58.4093263",
+          "15.6230271",
+          "15.6231271"
+        ]
+      }
+    }
+  ]
+}

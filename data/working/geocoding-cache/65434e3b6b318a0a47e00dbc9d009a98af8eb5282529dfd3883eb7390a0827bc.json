@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Gibraltargatan 6, 211 18 Malmö, Malmö, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:34.734Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/187072516",
+      "latitude": 55.6078597,
+      "longitude": 12.990966,
+      "displayName": "Malmö Saluhall, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+      "name": "Malmö Saluhall",
+      "address": {
+        "road": "Gibraltargatan",
+        "houseNumber": "6",
+        "postalCode": "211 18",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "marketplace",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 147834570,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 187072516,
+        "lat": "55.6078597",
+        "lon": "12.9909660",
+        "category": "amenity",
+        "type": "marketplace",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "amenity",
+        "name": "Malmö Saluhall",
+        "display_name": "Malmö Saluhall, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+        "address": {
+          "amenity": "Malmö Saluhall",
+          "house_number": "6",
+          "road": "Gibraltargatan",
+          "suburb": "Västra Hamnen",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "211 18",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6076592",
+          "55.6080249",
+          "12.9903124",
+          "12.9913914"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/4496973303",
+      "latitude": 55.6078892,
+      "longitude": 12.9907279,
+      "displayName": "Söderholmens fisk, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+      "name": "Söderholmens fisk",
+      "address": {
+        "road": "Gibraltargatan",
+        "houseNumber": "6",
+        "postalCode": "211 18",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "seafood",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 147925422,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4496973303,
+        "lat": "55.6078892",
+        "lon": "12.9907279",
+        "category": "shop",
+        "type": "seafood",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "shop",
+        "name": "Söderholmens fisk",
+        "display_name": "Söderholmens fisk, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+        "address": {
+          "shop": "Söderholmens fisk",
+          "house_number": "6",
+          "road": "Gibraltargatan",
+          "suburb": "Västra Hamnen",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "211 18",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6078392",
+          "55.6079392",
+          "12.9906779",
+          "12.9907779"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/4496973299",
+      "latitude": 55.6079064,
+      "longitude": 12.9909865,
+      "displayName": "Clemens Kött & Husman, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+      "name": "Clemens Kött & Husman",
+      "address": {
+        "road": "Gibraltargatan",
+        "houseNumber": "6",
+        "postalCode": "211 18",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "butcher",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 148505421,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4496973299,
+        "lat": "55.6079064",
+        "lon": "12.9909865",
+        "category": "shop",
+        "type": "butcher",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "shop",
+        "name": "Clemens Kött & Husman",
+        "display_name": "Clemens Kött & Husman, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+        "address": {
+          "shop": "Clemens Kött & Husman",
+          "house_number": "6",
+          "road": "Gibraltargatan",
+          "suburb": "Västra Hamnen",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "211 18",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6078564",
+          "55.6079564",
+          "12.9909365",
+          "12.9910365"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/4496973301",
+      "latitude": 55.6079226,
+      "longitude": 12.9906046,
+      "displayName": "FG Hallen, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+      "name": "FG Hallen",
+      "address": {
+        "road": "Gibraltargatan",
+        "houseNumber": "6",
+        "postalCode": "211 18",
+        "locality": "Malmö",
+        "municipality": "Malmö kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "greengrocer",
+      "rawImportance": 0.00007356755931940211,
+      "raw": {
+        "place_id": 148835219,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4496973301,
+        "lat": "55.6079226",
+        "lon": "12.9906046",
+        "category": "shop",
+        "type": "greengrocer",
+        "place_rank": 30,
+        "importance": 0.00007356755931940211,
+        "addresstype": "shop",
+        "name": "FG Hallen",
+        "display_name": "FG Hallen, 6, Gibraltargatan, Västra Hamnen, Norr, Malmö, Malmö kommun, Skåne län, 211 18, Sverige",
+        "address": {
+          "shop": "FG Hallen",
+          "house_number": "6",
+          "road": "Gibraltargatan",
+          "suburb": "Västra Hamnen",
+          "city_district": "Norr",
+          "city": "Malmö",
+          "municipality": "Malmö kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "211 18",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.6078726",
+          "55.6079726",
+          "12.9905546",
+          "12.9906546"
+        ]
+      }
+    }
+  ]
+}

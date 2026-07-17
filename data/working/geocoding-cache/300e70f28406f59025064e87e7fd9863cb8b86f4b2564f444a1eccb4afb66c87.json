@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Toppen av Solkattsliften, 925 93 Hemavan, Hemavan, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:27.651Z",
+  "normalizedCandidates": []
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Bruksgatan 8, 726 31 Skultuna, Skultuna, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:24.748Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/425474915",
+      "latitude": 59.7207741,
+      "longitude": 16.4224627,
+      "displayName": "Bruksgatan, Ekeby, Skultuna, Västerås kommun, Västmanlands län, Sverige",
+      "name": "Bruksgatan",
+      "address": {
+        "road": "Bruksgatan",
+        "houseNumber": null,
+        "postalCode": null,
+        "locality": "Skultuna",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338886167696647,
+      "raw": {
+        "place_id": 166655784,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 425474915,
+        "lat": "59.7207741",
+        "lon": "16.4224627",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338886167696647,
+        "addresstype": "road",
+        "name": "Bruksgatan",
+        "display_name": "Bruksgatan, Ekeby, Skultuna, Västerås kommun, Västmanlands län, Sverige",
+        "address": {
+          "road": "Bruksgatan",
+          "hamlet": "Ekeby",
+          "village": "Skultuna",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.7183015",
+          "59.7225271",
+          "16.4212003",
+          "16.4245742"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/425474913",
+      "latitude": 59.712503,
+      "longitude": 16.4223784,
+      "displayName": "Bruksgatan, Hägervallen, Skultuna, Västerås kommun, Västmanlands län, Sverige",
+      "name": "Bruksgatan",
+      "address": {
+        "road": "Bruksgatan",
+        "houseNumber": null,
+        "postalCode": null,
+        "locality": "Skultuna",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338886167696647,
+      "raw": {
+        "place_id": 166061414,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 425474913,
+        "lat": "59.7125030",
+        "lon": "16.4223784",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338886167696647,
+        "addresstype": "road",
+        "name": "Bruksgatan",
+        "display_name": "Bruksgatan, Hägervallen, Skultuna, Västerås kommun, Västmanlands län, Sverige",
+        "address": {
+          "road": "Bruksgatan",
+          "hamlet": "Hägervallen",
+          "village": "Skultuna",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.7104216",
+          "59.7144433",
+          "16.4209115",
+          "16.4235455"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1005923769",
+      "latitude": 59.7087505,
+      "longitude": 16.4239116,
+      "displayName": "Bruksgatan, Hägervallen, Skultuna, Västerås kommun, Västmanlands län, Sverige",
+      "name": "Bruksgatan",
+      "address": {
+        "road": "Bruksgatan",
+        "houseNumber": null,
+        "postalCode": null,
+        "locality": "Skultuna",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "service",
+      "rawImportance": 0.04006517357137406,
+      "raw": {
+        "place_id": 165592702,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1005923769,
+        "lat": "59.7087505",
+        "lon": "16.4239116",
+        "category": "highway",
+        "type": "service",
+        "place_rank": 27,
+        "importance": 0.04006517357137406,
+        "addresstype": "road",
+        "name": "Bruksgatan",
+        "display_name": "Bruksgatan, Hägervallen, Skultuna, Västerås kommun, Västmanlands län, Sverige",
+        "address": {
+          "road": "Bruksgatan",
+          "hamlet": "Hägervallen",
+          "village": "Skultuna",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.7071570",
+          "59.7104216",
+          "16.4235455",
+          "16.4251889"
+        ]
+      }
+    }
+  ]
+}

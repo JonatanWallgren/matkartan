@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Stora Torget 3, 722 15 Västerås, Västerås, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:03:12.303Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/1894254340",
+      "latitude": 59.6103839,
+      "longitude": 16.5426239,
+      "displayName": "3, Stora torget, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 15, Sverige",
+      "name": "",
+      "address": {
+        "road": "Stora torget",
+        "houseNumber": "3",
+        "postalCode": "722 15",
+        "locality": "Västerås",
+        "municipality": "Västerås kommun",
+        "county": "Västmanlands län",
+        "countryCode": "se"
+      },
+      "matchType": "house",
+      "rawImportance": 0.00006517357137402941,
+      "raw": {
+        "place_id": 166685363,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1894254340,
+        "lat": "59.6103839",
+        "lon": "16.5426239",
+        "category": "place",
+        "type": "house",
+        "place_rank": 30,
+        "importance": 0.00006517357137402941,
+        "addresstype": "place",
+        "name": "",
+        "display_name": "3, Stora torget, Kyrkbacken, Västerås, Västerås kommun, Västmanlands län, 722 15, Sverige",
+        "address": {
+          "house_number": "3",
+          "road": "Stora torget",
+          "suburb": "Kyrkbacken",
+          "city": "Västerås",
+          "municipality": "Västerås kommun",
+          "county": "Västmanlands län",
+          "ISO3166-2-lvl4": "SE-U",
+          "postcode": "722 15",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.6103339",
+          "59.6104339",
+          "16.5425739",
+          "16.5426739"
+        ]
+      }
+    }
+  ]
+}

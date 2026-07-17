@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Klostergatan 9, 222 22 Lund, Lund, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:32.135Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "relation/2004377",
+      "latitude": 55.7038813,
+      "longitude": 13.1899124,
+      "displayName": "9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+      "name": "",
+      "address": {
+        "road": "Klostergatan",
+        "houseNumber": "9",
+        "postalCode": "222 22",
+        "locality": "Lund",
+        "municipality": "Lunds kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "retail",
+      "rawImportance": 0.00006859922178983776,
+      "raw": {
+        "place_id": 148143740,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 2004377,
+        "lat": "55.7038813",
+        "lon": "13.1899124",
+        "category": "building",
+        "type": "retail",
+        "place_rank": 30,
+        "importance": 0.00006859922178983776,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+        "address": {
+          "house_number": "9",
+          "road": "Klostergatan",
+          "neighbourhood": "Stadskärnan",
+          "city_district": "Centrum",
+          "city": "Lund",
+          "municipality": "Lunds kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "222 22",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.7037538",
+          "55.7040319",
+          "13.1898348",
+          "13.1902469"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1092422248",
+      "latitude": 55.7039899,
+      "longitude": 13.1901834,
+      "displayName": "Broder Jakobs, 9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+      "name": "Broder Jakobs",
+      "address": {
+        "road": "Klostergatan",
+        "houseNumber": "9",
+        "postalCode": "222 22",
+        "locality": "Lund",
+        "municipality": "Lunds kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "cafe",
+      "rawImportance": 0.00006859922178983776,
+      "raw": {
+        "place_id": 148075044,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1092422248,
+        "lat": "55.7039899",
+        "lon": "13.1901834",
+        "category": "amenity",
+        "type": "cafe",
+        "place_rank": 30,
+        "importance": 0.00006859922178983776,
+        "addresstype": "amenity",
+        "name": "Broder Jakobs",
+        "display_name": "Broder Jakobs, 9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+        "address": {
+          "amenity": "Broder Jakobs",
+          "house_number": "9",
+          "road": "Klostergatan",
+          "neighbourhood": "Stadskärnan",
+          "city_district": "Centrum",
+          "city": "Lund",
+          "municipality": "Lunds kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "222 22",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.7039555",
+          "55.7040229",
+          "13.1901197",
+          "13.1902469"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/4089005192",
+      "latitude": 55.7038242,
+      "longitude": 13.1899992,
+      "displayName": "Tugg Burgers, 9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+      "name": "Tugg Burgers",
+      "address": {
+        "road": "Klostergatan",
+        "houseNumber": "9",
+        "postalCode": "222 22",
+        "locality": "Lund",
+        "municipality": "Lunds kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00006859922178983776,
+      "raw": {
+        "place_id": 147441312,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4089005192,
+        "lat": "55.7038242",
+        "lon": "13.1899992",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00006859922178983776,
+        "addresstype": "amenity",
+        "name": "Tugg Burgers",
+        "display_name": "Tugg Burgers, 9, Klostergatan, Stadskärnan, Centrum, Lund, Lunds kommun, Skåne län, 222 22, Sverige",
+        "address": {
+          "amenity": "Tugg Burgers",
+          "house_number": "9",
+          "road": "Klostergatan",
+          "neighbourhood": "Stadskärnan",
+          "city_district": "Centrum",
+          "city": "Lund",
+          "municipality": "Lunds kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "222 22",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.7037742",
+          "55.7038742",
+          "13.1899492",
+          "13.1900492"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Rådhusesplanaden 17B, 903 28 Umeå, Umeå, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:42.194Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/26128800",
+      "latitude": 63.8270385,
+      "longitude": 20.2645509,
+      "displayName": "Rådhusesplanaden, Centrum, Centrala stan, Umeå, Umeå kommun, Västerbottens län, 903 28, Sverige",
+      "name": "Rådhusesplanaden",
+      "address": {
+        "road": "Rådhusesplanaden",
+        "houseNumber": null,
+        "postalCode": "903 28",
+        "locality": "Umeå",
+        "municipality": "Umeå kommun",
+        "county": "Västerbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "pedestrian",
+      "rawImportance": 0.18554865524912875,
+      "raw": {
+        "place_id": 167486857,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 26128800,
+        "lat": "63.8270385",
+        "lon": "20.2645509",
+        "category": "highway",
+        "type": "pedestrian",
+        "place_rank": 26,
+        "importance": 0.18554865524912875,
+        "addresstype": "road",
+        "name": "Rådhusesplanaden",
+        "display_name": "Rådhusesplanaden, Centrum, Centrala stan, Umeå, Umeå kommun, Västerbottens län, 903 28, Sverige",
+        "address": {
+          "road": "Rådhusesplanaden",
+          "suburb": "Centrum",
+          "city_district": "Centrala stan",
+          "city": "Umeå",
+          "municipality": "Umeå kommun",
+          "county": "Västerbottens län",
+          "ISO3166-2-lvl4": "SE-AC",
+          "postcode": "903 28",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "63.8266231",
+          "63.8274412",
+          "20.2642132",
+          "20.2649037"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/26170499",
+      "latitude": 63.828313,
+      "longitude": 20.2656709,
+      "displayName": "Rådhusesplanaden, Centrum, Centrala stan, Umeå, Umeå kommun, Västerbottens län, 903 28, Sverige",
+      "name": "Rådhusesplanaden",
+      "address": {
+        "road": "Rådhusesplanaden",
+        "houseNumber": null,
+        "postalCode": "903 28",
+        "locality": "Umeå",
+        "municipality": "Umeå kommun",
+        "county": "Västerbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339974135957882,
+      "raw": {
+        "place_id": 166936773,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 26170499,
+        "lat": "63.8283130",
+        "lon": "20.2656709",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339974135957882,
+        "addresstype": "road",
+        "name": "Rådhusesplanaden",
+        "display_name": "Rådhusesplanaden, Centrum, Centrala stan, Umeå, Umeå kommun, Västerbottens län, 903 28, Sverige",
+        "address": {
+          "road": "Rådhusesplanaden",
+          "suburb": "Centrum",
+          "city_district": "Centrala stan",
+          "city": "Umeå",
+          "municipality": "Umeå kommun",
+          "county": "Västerbottens län",
+          "ISO3166-2-lvl4": "SE-AC",
+          "postcode": "903 28",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "63.8274412",
+          "63.8292067",
+          "20.2649037",
+          "20.2664091"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/684775771",
+      "latitude": 63.8261953,
+      "longitude": 20.2638569,
+      "displayName": "Rådhusesplanaden, Centrum, Centrala stan, Umeå, Umeå kommun, Västerbottens län, 903 26, Sverige",
+      "name": "Rådhusesplanaden",
+      "address": {
+        "road": "Rådhusesplanaden",
+        "houseNumber": null,
+        "postalCode": "903 26",
+        "locality": "Umeå",
+        "municipality": "Umeå kommun",
+        "county": "Västerbottens län",
+        "countryCode": "se"
+      },
+      "matchType": "pedestrian",
+      "rawImportance": 0.05339974135957882,
+      "raw": {
+        "place_id": 166999201,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 684775771,
+        "lat": "63.8261953",
+        "lon": "20.2638569",
+        "category": "highway",
+        "type": "pedestrian",
+        "place_rank": 26,
+        "importance": 0.05339974135957882,
+        "addresstype": "road",
+        "name": "Rådhusesplanaden",
+        "display_name": "Rådhusesplanaden, Centrum, Centrala stan, Umeå, Umeå kommun, Västerbottens län, 903 26, Sverige",
+        "address": {
+          "road": "Rådhusesplanaden",
+          "suburb": "Centrum",
+          "city_district": "Centrala stan",
+          "city": "Umeå",
+          "municipality": "Umeå kommun",
+          "county": "Västerbottens län",
+          "ISO3166-2-lvl4": "SE-AC",
+          "postcode": "903 26",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "63.8257680",
+          "63.8266231",
+          "20.2634999",
+          "20.2642132"
+        ]
+      }
+    }
+  ]
+}

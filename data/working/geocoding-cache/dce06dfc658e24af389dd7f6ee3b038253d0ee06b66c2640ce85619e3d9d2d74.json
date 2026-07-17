@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Storgatan 25, 771 30 Ludvika, Ludvika, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:48.956Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/14506169",
+      "latitude": 60.1501533,
+      "longitude": 15.1859941,
+      "displayName": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 30, Sverige",
+      "name": "Storgatan",
+      "address": {
+        "road": "Storgatan",
+        "houseNumber": null,
+        "postalCode": "771 30",
+        "locality": "Ludvika",
+        "municipality": "Ludvika kommun",
+        "county": "Dalarnas län",
+        "countryCode": "se"
+      },
+      "matchType": "pedestrian",
+      "rawImportance": 0.05338971618219269,
+      "raw": {
+        "place_id": 161944218,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 14506169,
+        "lat": "60.1501533",
+        "lon": "15.1859941",
+        "category": "highway",
+        "type": "pedestrian",
+        "place_rank": 26,
+        "importance": 0.05338971618219269,
+        "addresstype": "road",
+        "name": "Storgatan",
+        "display_name": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 30, Sverige",
+        "address": {
+          "road": "Storgatan",
+          "town": "Ludvika",
+          "municipality": "Ludvika kommun",
+          "county": "Dalarnas län",
+          "ISO3166-2-lvl4": "SE-W",
+          "postcode": "771 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.1493662",
+          "60.1509128",
+          "15.1849603",
+          "15.1870484"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/14506179",
+      "latitude": 60.1489817,
+      "longitude": 15.1844706,
+      "displayName": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 30, Sverige",
+      "name": "Storgatan",
+      "address": {
+        "road": "Storgatan",
+        "houseNumber": null,
+        "postalCode": "771 30",
+        "locality": "Ludvika",
+        "municipality": "Ludvika kommun",
+        "county": "Dalarnas län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338971618219269,
+      "raw": {
+        "place_id": 162680732,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 14506179,
+        "lat": "60.1489817",
+        "lon": "15.1844706",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338971618219269,
+        "addresstype": "road",
+        "name": "Storgatan",
+        "display_name": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 30, Sverige",
+        "address": {
+          "road": "Storgatan",
+          "town": "Ludvika",
+          "municipality": "Ludvika kommun",
+          "county": "Dalarnas län",
+          "ISO3166-2-lvl4": "SE-W",
+          "postcode": "771 30",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.1485966",
+          "60.1493662",
+          "15.1839812",
+          "15.1849603"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/14506156",
+      "latitude": 60.1515282,
+      "longitude": 15.1878772,
+      "displayName": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 31, Sverige",
+      "name": "Storgatan",
+      "address": {
+        "road": "Storgatan",
+        "houseNumber": null,
+        "postalCode": "771 31",
+        "locality": "Ludvika",
+        "municipality": "Ludvika kommun",
+        "county": "Dalarnas län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338971618219269,
+      "raw": {
+        "place_id": 161864867,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 14506156,
+        "lat": "60.1515282",
+        "lon": "15.1878772",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338971618219269,
+        "addresstype": "road",
+        "name": "Storgatan",
+        "display_name": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 31, Sverige",
+        "address": {
+          "road": "Storgatan",
+          "town": "Ludvika",
+          "municipality": "Ludvika kommun",
+          "county": "Dalarnas län",
+          "ISO3166-2-lvl4": "SE-W",
+          "postcode": "771 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.1509128",
+          "60.1521749",
+          "15.1870484",
+          "15.1886813"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/730019948",
+      "latitude": 60.1473919,
+      "longitude": 15.1823792,
+      "displayName": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 33, Sverige",
+      "name": "Storgatan",
+      "address": {
+        "road": "Storgatan",
+        "houseNumber": null,
+        "postalCode": "771 33",
+        "locality": "Ludvika",
+        "municipality": "Ludvika kommun",
+        "county": "Dalarnas län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05338971618219269,
+      "raw": {
+        "place_id": 161798936,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 730019948,
+        "lat": "60.1473919",
+        "lon": "15.1823792",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05338971618219269,
+        "addresstype": "road",
+        "name": "Storgatan",
+        "display_name": "Storgatan, Ludvika, Ludvika kommun, Dalarnas län, 771 33, Sverige",
+        "address": {
+          "road": "Storgatan",
+          "town": "Ludvika",
+          "municipality": "Ludvika kommun",
+          "county": "Dalarnas län",
+          "ISO3166-2-lvl4": "SE-W",
+          "postcode": "771 33",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.1470861",
+          "60.1476976",
+          "15.1819715",
+          "15.1827869"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Krapperups kyrkoväg 116, 263 76 Nyhamnsläge, Höganäs, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:06.429Z",
+  "normalizedCandidates": []
+}

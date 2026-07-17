@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Ålstensgatan 25, 167 65 Bromma, Stockholm, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:54.897Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/61958195",
+      "latitude": 59.3223427,
+      "longitude": 17.9562746,
+      "displayName": "17-25A, Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 65, Sverige",
+      "name": "",
+      "address": {
+        "road": "Ålstensgatan",
+        "houseNumber": "17-25A",
+        "postalCode": "167 65",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "apartments",
+      "rawImportance": 0.0000840184634164495,
+      "raw": {
+        "place_id": 166433787,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 61958195,
+        "lat": "59.3223427",
+        "lon": "17.9562746",
+        "category": "building",
+        "type": "apartments",
+        "place_rank": 30,
+        "importance": 0.0000840184634164495,
+        "addresstype": "building",
+        "name": "",
+        "display_name": "17-25A, Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 65, Sverige",
+        "address": {
+          "house_number": "17-25A",
+          "road": "Ålstensgatan",
+          "suburb": "Ålsten",
+          "city_district": "Bromma stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "167 65",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3220288",
+          "59.3224885",
+          "17.9560909",
+          "17.9564559"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/24224918",
+      "latitude": 59.3208816,
+      "longitude": 17.955113,
+      "displayName": "Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 65, Sverige",
+      "name": "Ålstensgatan",
+      "address": {
+        "road": "Ålstensgatan",
+        "houseNumber": null,
+        "postalCode": "167 65",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05341735179674979,
+      "raw": {
+        "place_id": 166966592,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 24224918,
+        "lat": "59.3208816",
+        "lon": "17.9551130",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05341735179674979,
+        "addresstype": "road",
+        "name": "Ålstensgatan",
+        "display_name": "Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 65, Sverige",
+        "address": {
+          "road": "Ålstensgatan",
+          "suburb": "Ålsten",
+          "city_district": "Bromma stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "167 65",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3183797",
+          "59.3233928",
+          "17.9537096",
+          "17.9564999"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/32501115",
+      "latitude": 59.3240949,
+      "longitude": 17.9568843,
+      "displayName": "Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 64, Sverige",
+      "name": "Ålstensgatan",
+      "address": {
+        "road": "Ålstensgatan",
+        "houseNumber": null,
+        "postalCode": "167 64",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05341735179674979,
+      "raw": {
+        "place_id": 166888654,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 32501115,
+        "lat": "59.3240949",
+        "lon": "17.9568843",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05341735179674979,
+        "addresstype": "road",
+        "name": "Ålstensgatan",
+        "display_name": "Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 64, Sverige",
+        "address": {
+          "road": "Ålstensgatan",
+          "suburb": "Ålsten",
+          "city_district": "Bromma stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "167 64",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3233928",
+          "59.3248054",
+          "17.9564999",
+          "17.9572532"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/60334130",
+      "latitude": 59.3243506,
+      "longitude": 17.9572705,
+      "displayName": "Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 64, Sverige",
+      "name": "Ålstensgatan",
+      "address": {
+        "road": "Ålstensgatan",
+        "houseNumber": null,
+        "postalCode": "167 64",
+        "locality": "Stockholm",
+        "municipality": "Stockholms kommun",
+        "county": "Stockholms län",
+        "countryCode": "se"
+      },
+      "matchType": "pedestrian",
+      "rawImportance": 0.05341735179674979,
+      "raw": {
+        "place_id": 166815060,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 60334130,
+        "lat": "59.3243506",
+        "lon": "17.9572705",
+        "category": "highway",
+        "type": "pedestrian",
+        "place_rank": 26,
+        "importance": 0.05341735179674979,
+        "addresstype": "road",
+        "name": "Ålstensgatan",
+        "display_name": "Ålstensgatan, Ålsten, Bromma stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 167 64, Sverige",
+        "address": {
+          "road": "Ålstensgatan",
+          "suburb": "Ålsten",
+          "city_district": "Bromma stadsdelsområde",
+          "city": "Stockholm",
+          "municipality": "Stockholms kommun",
+          "county": "Stockholms län",
+          "ISO3166-2-lvl4": "SE-AB",
+          "postcode": "167 64",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "59.3239234",
+          "59.3247812",
+          "17.9570024",
+          "17.9575239"
+        ]
+      }
+    }
+  ]
+}

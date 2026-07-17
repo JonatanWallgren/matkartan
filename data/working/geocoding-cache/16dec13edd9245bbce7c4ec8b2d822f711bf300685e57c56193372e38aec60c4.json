@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Mölle Hamnallé 9, 263 77 Mölle, Höganäs, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:22.740Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/1181632794",
+      "latitude": 56.2824348,
+      "longitude": 12.4996718,
+      "displayName": "Mölle Krukmakeri & Café, 9, Mölle hamnallé, Aldal, Mölle, Höganäs kommun, Skåne län, 260 41, Sverige",
+      "name": "Mölle Krukmakeri & Café",
+      "address": {
+        "road": "Mölle hamnallé",
+        "houseNumber": "9",
+        "postalCode": "260 41",
+        "locality": "Mölle",
+        "municipality": "Höganäs kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "bakery",
+      "rawImportance": 0.00005535896849007427,
+      "raw": {
+        "place_id": 164986651,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1181632794,
+        "lat": "56.2824348",
+        "lon": "12.4996718",
+        "category": "shop",
+        "type": "bakery",
+        "place_rank": 30,
+        "importance": 0.00005535896849007427,
+        "addresstype": "shop",
+        "name": "Mölle Krukmakeri & Café",
+        "display_name": "Mölle Krukmakeri & Café, 9, Mölle hamnallé, Aldal, Mölle, Höganäs kommun, Skåne län, 260 41, Sverige",
+        "address": {
+          "shop": "Mölle Krukmakeri & Café",
+          "house_number": "9",
+          "road": "Mölle hamnallé",
+          "hamlet": "Aldal",
+          "village": "Mölle",
+          "municipality": "Höganäs kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "260 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.2823848",
+          "56.2824848",
+          "12.4996218",
+          "12.4997218"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/10977251225",
+      "latitude": 56.2826084,
+      "longitude": 12.4996962,
+      "displayName": "Mölle Krukmakeri, 9, Mölle hamnallé, Aldal, Mölle, Höganäs kommun, Skåne län, 260 41, Sverige",
+      "name": "Mölle Krukmakeri",
+      "address": {
+        "road": "Mölle hamnallé",
+        "houseNumber": "9",
+        "postalCode": "260 41",
+        "locality": "Mölle",
+        "municipality": "Höganäs kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "restaurant",
+      "rawImportance": 0.00005535896849007427,
+      "raw": {
+        "place_id": 165163362,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 10977251225,
+        "lat": "56.2826084",
+        "lon": "12.4996962",
+        "category": "amenity",
+        "type": "restaurant",
+        "place_rank": 30,
+        "importance": 0.00005535896849007427,
+        "addresstype": "amenity",
+        "name": "Mölle Krukmakeri",
+        "display_name": "Mölle Krukmakeri, 9, Mölle hamnallé, Aldal, Mölle, Höganäs kommun, Skåne län, 260 41, Sverige",
+        "address": {
+          "amenity": "Mölle Krukmakeri",
+          "house_number": "9",
+          "road": "Mölle hamnallé",
+          "hamlet": "Aldal",
+          "village": "Mölle",
+          "municipality": "Höganäs kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "260 41",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.2825584",
+          "56.2826584",
+          "12.4996462",
+          "12.4997462"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Halmstadvägen 1, 311 45 Falkenberg, Falkenberg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:29.909Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/7286084693",
+      "latitude": 56.9022119,
+      "longitude": 12.5016119,
+      "displayName": "Lilla Napoli, 1, Halmstadvägen, Fajans, Tröinge, Falkenberg, Falkenbergs kommun, Hallands län, 311 45, Sverige",
+      "name": "Lilla Napoli",
+      "address": {
+        "road": "Halmstadvägen",
+        "houseNumber": "1",
+        "postalCode": "311 45",
+        "locality": "Falkenberg",
+        "municipality": "Falkenbergs kommun",
+        "county": "Hallands län",
+        "countryCode": "se"
+      },
+      "matchType": "fast_food",
+      "rawImportance": 0.00005632028686956615,
+      "raw": {
+        "place_id": 163086153,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 7286084693,
+        "lat": "56.9022119",
+        "lon": "12.5016119",
+        "category": "amenity",
+        "type": "fast_food",
+        "place_rank": 30,
+        "importance": 0.00005632028686956615,
+        "addresstype": "amenity",
+        "name": "Lilla Napoli",
+        "display_name": "Lilla Napoli, 1, Halmstadvägen, Fajans, Tröinge, Falkenberg, Falkenbergs kommun, Hallands län, 311 45, Sverige",
+        "address": {
+          "amenity": "Lilla Napoli",
+          "house_number": "1",
+          "road": "Halmstadvägen",
+          "neighbourhood": "Fajans",
+          "hamlet": "Tröinge",
+          "town": "Falkenberg",
+          "municipality": "Falkenbergs kommun",
+          "county": "Hallands län",
+          "ISO3166-2-lvl4": "SE-N",
+          "postcode": "311 45",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.9021619",
+          "56.9022619",
+          "12.5015619",
+          "12.5016619"
+        ]
+      }
+    }
+  ]
+}

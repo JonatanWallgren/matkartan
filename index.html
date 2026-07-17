@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matkartan</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/layout.css">
+    <link rel="stylesheet" href="./styles/map.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>Matkartan</h1>
+        <p>Restauranger och matställen från en Reddit-tråd.</p>
+      </div>
+      <form class="search-form" role="search">
+        <label for="place-search">Sök</label>
+        <input id="place-search" name="q" type="search" autocomplete="off" placeholder="Namn, stad eller adress">
+      </form>
+    </header>
+
+    <main class="app-shell">
+      <section class="map-panel" aria-label="Karta">
+        <div id="map"></div>
+      </section>
+
+      <aside class="side-panel" aria-label="Platser">
+        <section class="details-panel" id="details" aria-live="polite"></section>
+        <section>
+          <div class="list-heading">
+            <h2>Platser</h2>
+            <span id="result-count"></span>
+          </div>
+          <ol class="place-list" id="place-list"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Västergatan 10, 352 31 Växjö, Växjö, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:50.183Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/5489744",
+      "latitude": 56.8827395,
+      "longitude": 14.804499,
+      "displayName": "Västergatan, Hovskulle, Hov, Växjö, Växjö kommun, Kronobergs län, 352 31, Sverige",
+      "name": "Västergatan",
+      "address": {
+        "road": "Västergatan",
+        "houseNumber": null,
+        "postalCode": "352 31",
+        "locality": "Växjö",
+        "municipality": "Växjö kommun",
+        "county": "Kronobergs län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339695963988705,
+      "raw": {
+        "place_id": 165293349,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 5489744,
+        "lat": "56.8827395",
+        "lon": "14.8044990",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339695963988705,
+        "addresstype": "road",
+        "name": "Västergatan",
+        "display_name": "Västergatan, Hovskulle, Hov, Växjö, Växjö kommun, Kronobergs län, 352 31, Sverige",
+        "address": {
+          "road": "Västergatan",
+          "neighbourhood": "Hovskulle",
+          "suburb": "Hov",
+          "city": "Växjö",
+          "municipality": "Växjö kommun",
+          "county": "Kronobergs län",
+          "ISO3166-2-lvl4": "SE-G",
+          "postcode": "352 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8816982",
+          "56.8830662",
+          "14.8043198",
+          "14.8052863"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/355193066",
+      "latitude": 56.878756,
+      "longitude": 14.8038475,
+      "displayName": "Västergatan, Centrum, Växjö, Växjö kommun, Kronobergs län, 352 31, Sverige",
+      "name": "Västergatan",
+      "address": {
+        "road": "Västergatan",
+        "houseNumber": null,
+        "postalCode": "352 31",
+        "locality": "Växjö",
+        "municipality": "Växjö kommun",
+        "county": "Kronobergs län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.05339695963988705,
+      "raw": {
+        "place_id": 165768730,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 355193066,
+        "lat": "56.8787560",
+        "lon": "14.8038475",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05339695963988705,
+        "addresstype": "road",
+        "name": "Västergatan",
+        "display_name": "Västergatan, Centrum, Växjö, Växjö kommun, Kronobergs län, 352 31, Sverige",
+        "address": {
+          "road": "Västergatan",
+          "suburb": "Centrum",
+          "city": "Växjö",
+          "municipality": "Växjö kommun",
+          "county": "Kronobergs län",
+          "ISO3166-2-lvl4": "SE-G",
+          "postcode": "352 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8780123",
+          "56.8795009",
+          "14.8037172",
+          "14.8039709"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/59569576",
+      "latitude": 56.8829991,
+      "longitude": 14.8058382,
+      "displayName": "Västergatan, Hovskulle, Hov, Växjö, Växjö kommun, Kronobergs län, 352 31, Sverige",
+      "name": "Västergatan",
+      "address": {
+        "road": "Västergatan",
+        "houseNumber": null,
+        "postalCode": "352 31",
+        "locality": "Växjö",
+        "municipality": "Växjö kommun",
+        "county": "Kronobergs län",
+        "countryCode": "se"
+      },
+      "matchType": "service",
+      "rawImportance": 0.04006362630655374,
+      "raw": {
+        "place_id": 165827396,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 59569576,
+        "lat": "56.8829991",
+        "lon": "14.8058382",
+        "category": "highway",
+        "type": "service",
+        "place_rank": 27,
+        "importance": 0.04006362630655374,
+        "addresstype": "road",
+        "name": "Västergatan",
+        "display_name": "Västergatan, Hovskulle, Hov, Växjö, Växjö kommun, Kronobergs län, 352 31, Sverige",
+        "address": {
+          "road": "Västergatan",
+          "neighbourhood": "Hovskulle",
+          "suburb": "Hov",
+          "city": "Växjö",
+          "municipality": "Växjö kommun",
+          "county": "Kronobergs län",
+          "ISO3166-2-lvl4": "SE-G",
+          "postcode": "352 31",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "56.8829831",
+          "56.8831329",
+          "14.8052863",
+          "14.8063736"
+        ]
+      }
+    }
+  ]
+}

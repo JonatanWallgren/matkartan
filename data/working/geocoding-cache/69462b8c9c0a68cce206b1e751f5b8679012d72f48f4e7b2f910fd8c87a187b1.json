@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Uddevallavägen 8, 442 30 Kungälv, Kungälv, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:46.073Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/214860687",
+      "latitude": 57.8723489,
+      "longitude": 11.9792128,
+      "displayName": "Uddevallavägen, Liljedal, Gärdet, Kungälv, Kungälvs kommun, Västra Götalands län, 442 32, Sverige",
+      "name": "Uddevallavägen",
+      "address": {
+        "road": "Uddevallavägen",
+        "houseNumber": null,
+        "postalCode": "442 32",
+        "locality": "Kungälv",
+        "municipality": "Kungälvs kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339021972991528,
+      "raw": {
+        "place_id": 162861843,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 214860687,
+        "lat": "57.8723489",
+        "lon": "11.9792128",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339021972991528,
+        "addresstype": "road",
+        "name": "Uddevallavägen",
+        "display_name": "Uddevallavägen, Liljedal, Gärdet, Kungälv, Kungälvs kommun, Västra Götalands län, 442 32, Sverige",
+        "address": {
+          "road": "Uddevallavägen",
+          "neighbourhood": "Liljedal",
+          "quarter": "Gärdet",
+          "town": "Kungälv",
+          "municipality": "Kungälvs kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "442 32",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.8719573",
+          "57.8727357",
+          "11.9786569",
+          "11.9797654"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1167185377",
+      "latitude": 57.871411,
+      "longitude": 11.9804767,
+      "displayName": "Uddevallavägen, Liljedal, Gärdet, Kungälv, Kungälvs kommun, Västra Götalands län, 442 18, Sverige",
+      "name": "Uddevallavägen",
+      "address": {
+        "road": "Uddevallavägen",
+        "houseNumber": null,
+        "postalCode": "442 18",
+        "locality": "Kungälv",
+        "municipality": "Kungälvs kommun",
+        "county": "Västra Götalands län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.05339021972991528,
+      "raw": {
+        "place_id": 163311560,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1167185377,
+        "lat": "57.8714110",
+        "lon": "11.9804767",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05339021972991528,
+        "addresstype": "road",
+        "name": "Uddevallavägen",
+        "display_name": "Uddevallavägen, Liljedal, Gärdet, Kungälv, Kungälvs kommun, Västra Götalands län, 442 18, Sverige",
+        "address": {
+          "road": "Uddevallavägen",
+          "neighbourhood": "Liljedal",
+          "quarter": "Gärdet",
+          "town": "Kungälv",
+          "municipality": "Kungälvs kommun",
+          "county": "Västra Götalands län",
+          "ISO3166-2-lvl4": "SE-O",
+          "postcode": "442 18",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "57.8711030",
+          "57.8717060",
+          "11.9800966",
+          "11.9808452"
+        ]
+      }
+    }
+  ]
+}

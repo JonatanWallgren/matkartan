@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Utvalnäsvägen 150, 805 95 Gävle, Gävle, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:58.436Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/850649062",
+      "latitude": 60.7459032,
+      "longitude": 17.3203925,
+      "displayName": "Utvalnäsvägen, Utvalnäs, Bönan, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+      "name": "Utvalnäsvägen",
+      "address": {
+        "road": "Utvalnäsvägen",
+        "houseNumber": null,
+        "postalCode": "805 95",
+        "locality": "Bönan",
+        "municipality": "Gävle kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.053389485770962045,
+      "raw": {
+        "place_id": 166642124,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 850649062,
+        "lat": "60.7459032",
+        "lon": "17.3203925",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.053389485770962045,
+        "addresstype": "road",
+        "name": "Utvalnäsvägen",
+        "display_name": "Utvalnäsvägen, Utvalnäs, Bönan, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+        "address": {
+          "road": "Utvalnäsvägen",
+          "hamlet": "Utvalnäs",
+          "village": "Bönan",
+          "municipality": "Gävle kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "805 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.7422454",
+          "60.7489196",
+          "17.3089107",
+          "17.3323330"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/792165125",
+      "latitude": 60.753986,
+      "longitude": 17.3489173,
+      "displayName": "Utvalnäsvägen, Utvalnäs, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+      "name": "Utvalnäsvägen",
+      "address": {
+        "road": "Utvalnäsvägen",
+        "houseNumber": null,
+        "postalCode": "805 95",
+        "locality": "Utvalnäs",
+        "municipality": "Gävle kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "tertiary",
+      "rawImportance": 0.053389485770962045,
+      "raw": {
+        "place_id": 166674375,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 792165125,
+        "lat": "60.7539860",
+        "lon": "17.3489173",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.053389485770962045,
+        "addresstype": "road",
+        "name": "Utvalnäsvägen",
+        "display_name": "Utvalnäsvägen, Utvalnäs, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+        "address": {
+          "road": "Utvalnäsvägen",
+          "hamlet": "Utvalnäs",
+          "municipality": "Gävle kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "805 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.7524067",
+          "60.7552159",
+          "17.3470789",
+          "17.3500340"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/1112231928",
+      "latitude": 60.757153,
+      "longitude": 17.3393195,
+      "displayName": "Utvalnäsvägen, Tångberget, Utvalnäs, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+      "name": "Utvalnäsvägen",
+      "address": {
+        "road": "Utvalnäsvägen",
+        "houseNumber": null,
+        "postalCode": "805 95",
+        "locality": "Utvalnäs",
+        "municipality": "Gävle kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "unclassified",
+      "rawImportance": 0.053389485770962045,
+      "raw": {
+        "place_id": 164851579,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1112231928,
+        "lat": "60.7571530",
+        "lon": "17.3393195",
+        "category": "highway",
+        "type": "unclassified",
+        "place_rank": 26,
+        "importance": 0.053389485770962045,
+        "addresstype": "road",
+        "name": "Utvalnäsvägen",
+        "display_name": "Utvalnäsvägen, Tångberget, Utvalnäs, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+        "address": {
+          "road": "Utvalnäsvägen",
+          "neighbourhood": "Tångberget",
+          "hamlet": "Utvalnäs",
+          "municipality": "Gävle kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "805 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.7561249",
+          "60.7580431",
+          "17.3390386",
+          "17.3396894"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/792165099",
+      "latitude": 60.7514977,
+      "longitude": 17.3488793,
+      "displayName": "Utvalnäsvägen, Utvalnäs, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+      "name": "Utvalnäsvägen",
+      "address": {
+        "road": "Utvalnäsvägen",
+        "houseNumber": null,
+        "postalCode": "805 95",
+        "locality": "Utvalnäs",
+        "municipality": "Gävle kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.053389485770962045,
+      "raw": {
+        "place_id": 166688072,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 792165099,
+        "lat": "60.7514977",
+        "lon": "17.3488793",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.053389485770962045,
+        "addresstype": "road",
+        "name": "Utvalnäsvägen",
+        "display_name": "Utvalnäsvägen, Utvalnäs, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+        "address": {
+          "road": "Utvalnäsvägen",
+          "hamlet": "Utvalnäs",
+          "municipality": "Gävle kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "805 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.7514941",
+          "60.7517544",
+          "17.3481397",
+          "17.3496697"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "way/851076834",
+      "latitude": 60.7489693,
+      "longitude": 17.3360051,
+      "displayName": "Utvalnäsvägen, Utvalnäs, Bönan, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+      "name": "Utvalnäsvägen",
+      "address": {
+        "road": "Utvalnäsvägen",
+        "houseNumber": null,
+        "postalCode": "805 95",
+        "locality": "Bönan",
+        "municipality": "Gävle kommun",
+        "county": "Gävleborgs län",
+        "countryCode": "se"
+      },
+      "matchType": "residential",
+      "rawImportance": 0.053389485770962045,
+      "raw": {
+        "place_id": 164658149,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 851076834,
+        "lat": "60.7489693",
+        "lon": "17.3360051",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.053389485770962045,
+        "addresstype": "road",
+        "name": "Utvalnäsvägen",
+        "display_name": "Utvalnäsvägen, Utvalnäs, Bönan, Gävle kommun, Gävleborgs län, 805 95, Sverige",
+        "address": {
+          "road": "Utvalnäsvägen",
+          "hamlet": "Utvalnäs",
+          "village": "Bönan",
+          "municipality": "Gävle kommun",
+          "county": "Gävleborgs län",
+          "ISO3166-2-lvl4": "SE-X",
+          "postcode": "805 95",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "60.7486550",
+          "60.7493620",
+          "17.3356550",
+          "17.3360087"
+        ]
+      }
+    }
+  ]
+}

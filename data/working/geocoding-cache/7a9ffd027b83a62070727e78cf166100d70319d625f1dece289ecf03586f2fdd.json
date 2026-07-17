@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Centrumgatan 4, 846 71 Vemdalen, Vemdalen, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:19:20.438Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "way/21387847",
+      "latitude": 62.4469539,
+      "longitude": 13.8626757,
+      "displayName": "Centrumgatan, Vemdalen, Härjedalens kommun, Jämtlands län, 846 71, Sverige",
+      "name": "Centrumgatan",
+      "address": {
+        "road": "Centrumgatan",
+        "houseNumber": null,
+        "postalCode": "846 71",
+        "locality": "Vemdalen",
+        "municipality": "Härjedalens kommun",
+        "county": "Jämtlands län",
+        "countryCode": "se"
+      },
+      "matchType": "secondary",
+      "rawImportance": 0.05339183260852976,
+      "raw": {
+        "place_id": 160731859,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 21387847,
+        "lat": "62.4469539",
+        "lon": "13.8626757",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05339183260852976,
+        "addresstype": "road",
+        "name": "Centrumgatan",
+        "display_name": "Centrumgatan, Vemdalen, Härjedalens kommun, Jämtlands län, 846 71, Sverige",
+        "address": {
+          "road": "Centrumgatan",
+          "village": "Vemdalen",
+          "municipality": "Härjedalens kommun",
+          "county": "Jämtlands län",
+          "ISO3166-2-lvl4": "SE-Z",
+          "postcode": "846 71",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "62.4446245",
+          "62.4493880",
+          "13.8619104",
+          "13.8631327"
+        ]
+      }
+    }
+  ]
+}

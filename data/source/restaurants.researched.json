@@ -1,0 +1,4924 @@
+{
+  "schemaVersion": 1,
+  "name": "Matkartan initial researched dataset",
+  "generatedAt": "2026-07-16",
+  "statusValues": [
+    "VERIFIED",
+    "AMBIGUOUS",
+    "NOT_FOUND",
+    "POSSIBLY_CLOSED"
+  ],
+  "locationStatusValues": [
+    "UNGEOCODED",
+    "CANDIDATE",
+    "NEEDS_REVIEW",
+    "VERIFIED",
+    "REJECTED"
+  ],
+  "places": [
+    {
+      "id": "800-grader",
+      "source": {
+        "extractedName": "800 Grader — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "800 grader pizza",
+        "status": "AMBIGUOUS",
+        "website": "https://800grader.se",
+        "notes": "The business has at least three Stockholm locations; the extracted entry does not specify which one."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Sigtunagatan 17",
+          "status": "UNREVIEWED"
+        },
+        {
+          "formatted": "Kocksgatan 3",
+          "status": "UNREVIEWED"
+        },
+        {
+          "formatted": "Cedergrensvägen 2",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "a-t-s-krog",
+      "source": {
+        "extractedName": "A.T:s krog — Luleå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "A.T:s krog",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Recently established restaurant; address corroborated by current restaurant listings."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Småbåtsgatan 8H, 972 35 Luleå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Luleå",
+      "location": {
+        "latitude": 65.5825,
+        "longitude": 22.1525,
+        "status": "NEEDS_REVIEW",
+        "source": "manual-temporary",
+        "sourceId": null,
+        "matchQuality": "APPROXIMATE",
+        "checkedAt": "2026-07-16",
+        "manuallyVerified": false,
+        "verificationNotes": "Temporary approximate coordinate for the first vertical slice; review before production use."
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "albertina",
+      "source": {
+        "extractedName": "Albertina — Skärså, outside Söderhamn",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Restaurang Albertina",
+        "status": "VERIFIED",
+        "website": "https://albertina.se",
+        "notes": "Official site gives the full address."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Skärså 448, 826 91 Söderhamn",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Söderhamn",
+      "location": {
+        "latitude": 61.2947,
+        "longitude": 17.1713,
+        "status": "NEEDS_REVIEW",
+        "source": "manual-temporary",
+        "sourceId": null,
+        "matchQuality": "APPROXIMATE",
+        "checkedAt": "2026-07-16",
+        "manuallyVerified": false,
+        "verificationNotes": "Temporary approximate coordinate for the first vertical slice; review before production use."
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "alice-katten",
+      "source": {
+        "extractedName": "Alice & Katten — Lund",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Alice & Kattens Tesalong",
+        "status": "VERIFIED",
+        "website": "https://www.facebook.com/",
+        "notes": "Active public presence, but no sufficiently reliable street address was found in the accessible sources."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Lund",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "arrenius-co",
+      "source": {
+        "extractedName": "Arrénius & Co — Uppsala",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": null,
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable food-business match located under this spelling."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Uppsala",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "axenrot-lorichs-cafe-deli",
+      "source": {
+        "extractedName": "Axenrot & Lorichs Café & Deli — Bernshammar/Kolsva",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Axenrot & Lorichs Café & Deli",
+        "status": "VERIFIED",
+        "website": "https://www.facebook.com/",
+        "notes": "Located at Bernshammars Gård."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Bernshammar 21, 731 12 Kolsva",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Kolsva",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "axmar-brygga",
+      "source": {
+        "extractedName": "Axmar Brygga — Axmar",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Axmar Brygga Havskrog",
+        "status": "VERIFIED",
+        "website": "https://axmarbrygga.se",
+        "notes": "Official contact information."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Boskär, 817 94 Axmarbruk",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Axmarbruk",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "babettes-kafferi",
+      "source": {
+        "extractedName": "Babettes Kafferi — Linköping",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Babettes Kafferi & Bageri",
+        "status": "VERIFIED",
+        "website": "https://babettes.se",
+        "notes": "Official site."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Stora Badstugatan 4, 582 23 Linköping",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Linköping",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bageri-april",
+      "source": {
+        "extractedName": "Bageri April — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bageri April",
+        "status": "VERIFIED",
+        "website": "https://bageriapril.se",
+        "notes": "Address corroborated by company and restaurant listings."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Vasagatan 17, 722 15 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bageriet-i-vemdalen",
+      "source": {
+        "extractedName": "Bageriet i Vemdalen — Vemdalen",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bageriet i Vemdalen",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Sources differ between building numbers 4 and 6; both identify the same bakery."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Centrumgatan 4, 846 71 Vemdalen",
+          "status": "UNREVIEWED"
+        },
+        {
+          "formatted": "Centrumgatan 6, 846 71 Vemdalen",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Vemdalen",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "bagarboden",
+      "source": {
+        "extractedName": "Bagarboden — Grisslehamn",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Café Bagarboden i Grisslehamn",
+        "status": "VERIFIED",
+        "website": "https://bagarboden.se",
+        "notes": "Current site describes operation continuing in 2026."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Solgårdsstigen 6, 764 56 Grisslehamn",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Grisslehamn",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "beirut-cafe",
+      "source": {
+        "extractedName": "Beirut Café — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Beirut Café",
+        "status": "VERIFIED",
+        "website": "https://beirutcafe.se",
+        "notes": "Official site."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Nybrogatan 29–31, Östermalms Saluhall, 114 46 Stockholm",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": 59.3355,
+        "longitude": 18.0787,
+        "status": "NEEDS_REVIEW",
+        "source": "manual-temporary",
+        "sourceId": null,
+        "matchQuality": "APPROXIMATE",
+        "checkedAt": "2026-07-16",
+        "manuallyVerified": false,
+        "verificationNotes": "Temporary approximate coordinate for the first vertical slice; review before production use."
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bistro-skultuna-massingsbruk",
+      "source": {
+        "extractedName": "Bistro Skultuna Mässingsbruk — Skultuna",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bistro Bruket / Bistro Skultuna",
+        "status": "VERIFIED",
+        "website": "https://skultuna.com",
+        "notes": "Restaurant at Skultuna Messingsbruk; branding has varied."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Bruksgatan 8, 726 31 Skultuna",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Skultuna",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bjork-co",
+      "source": {
+        "extractedName": "Björk & Co — Färila",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Slakteriaktiebolaget Björk & Co.",
+        "status": "VERIFIED",
+        "website": "https://bjorkco.se",
+        "notes": "This is a food producer and shop rather than a conventional restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Härjedalsvägen 102, 827 60 Färila",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Färila",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bjork-topprestaurang",
+      "source": {
+        "extractedName": "Björk Topprestaurang — Hemavan",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Björk – Topprestaurang & Fjällbar",
+        "status": "VERIFIED",
+        "website": "https://hemavan.nu/bjork",
+        "notes": "Mountain location without a conventional street address."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Toppen av Solkattsliften, 925 93 Hemavan",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Hemavan",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bloom-in-the-park",
+      "source": {
+        "extractedName": "Bloom in the Park — Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bloom in the Park",
+        "status": "VERIFIED",
+        "website": "https://bloominthepark.se",
+        "notes": "Official site and Michelin Guide agree."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Pildammsvägen 17, 214 66 Malmö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bonden-och-burgaren",
+      "source": {
+        "extractedName": "Bonden och Burgaren — Väddö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bonden & Burgaren",
+        "status": "VERIFIED",
+        "website": "https://vaddogardsmejeri.se",
+        "notes": "Part of Väddö Gårdsmejeri."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Grisslehamnsvägen 233, 764 91 Väddö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Väddö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bondens-glasskalas",
+      "source": {
+        "extractedName": "Bondens Glasskalas — Väddö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bondens Glasskalas",
+        "status": "VERIFIED",
+        "website": "https://vaddogardsmejeri.se",
+        "notes": "Ice-cream café/event at Väddö Gårdsmejeri."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Grisslehamnsvägen 233, 764 91 Väddö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Väddö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "bonnatosens-burgare",
+      "source": {
+        "extractedName": "Bonnatösens Burgare — outside Örebro",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bonnatösens Burgare",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "Public references exist, but no reliable current address could be established."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Örebro municipality",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "bored-kitchen",
+      "source": {
+        "extractedName": "Bored Kitchen — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Bored Kitchen",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No sufficiently reliable current match found."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "borgskogs",
+      "source": {
+        "extractedName": "Borgskogs — Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Borgskogs",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable current food-business listing found."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "broder-jakob",
+      "source": {
+        "extractedName": "Broder Jakob — Lund",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Broder Jakobs Stenugnsbageri",
+        "status": "VERIFIED",
+        "website": "https://broderjakob.se",
+        "notes": "Established bakery in central Lund."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Klostergatan 9, 222 22 Lund",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Lund",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "brogrillen",
+      "source": {
+        "extractedName": "Brogrillen — Upplands-Bro",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Brogrillen",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Several similarly named grill businesses and historical listings; exact recommended business could not be isolated confidently."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Bro",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "brodfabriken",
+      "source": {
+        "extractedName": "Brödfabriken — Jonsered",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Brödfabriken Jonsered",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Bakery/café in Jonsereds Fabriker."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "William Gibsons väg 1, 433 76 Jonsered",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Jonsered",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "brukets-godaste",
+      "source": {
+        "extractedName": "Brukets Godaste — Fengersfors",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Brukets Godaste",
+        "status": "VERIFIED",
+        "website": "https://bruketsgodaste.se",
+        "notes": "Located at Fengersfors bruk."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Fröskogsvägen 18, 662 95 Fengersfors",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Fengersfors",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "buhres",
+      "source": {
+        "extractedName": "Buhres — Grisslehamn",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Buhres Fisk i Grisslehamn",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Fish shop/restaurant in the harbour; precise numbered address was not confirmed."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Grisslehamns hamn, 764 56 Grisslehamn",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Grisslehamn",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "butcher-boys-bbq",
+      "source": {
+        "extractedName": "Butcher Boys BBQ — Karstorp säteri, Skövde",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Butcher Boys BBQ",
+        "status": "VERIFIED",
+        "website": "https://butcherboys.se",
+        "notes": "Restaurant at Karstorps säteri."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Karstorps säteri, Kristallvägen 1, 541 42 Skövde",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Skövde",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "cafe-slussvakten",
+      "source": {
+        "extractedName": "Café Slussvakten — Karlstad",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Café Slussvakten",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Seasonal café beside the canal."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Västra Kanalgatan 2, 652 24 Karlstad",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Karlstad",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "campino-pizzeria",
+      "source": {
+        "extractedName": "Campino Pizzeria — Varberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Campino Varberg",
+        "status": "VERIFIED",
+        "website": "https://campinovarberg.se",
+        "notes": "Central Varberg pizzeria."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Västra Vallgatan 19, 432 41 Varberg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Varberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "charles-gardsbbq",
+      "source": {
+        "extractedName": "Charles GårdsBBQ — Fotskäl",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Charles GårdsBBQ",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "Could not verify a stable public visiting address."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Fotskäl",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "costas",
+      "source": {
+        "extractedName": "Costas — Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Costas of Sweden",
+        "status": "VERIFIED",
+        "website": "https://costas.se",
+        "notes": "Greek restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Rådhusesplanaden 17B, 903 28 Umeå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "da-vinci",
+      "source": {
+        "extractedName": "Da Vinci — Boden",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Restaurang Da Vinci",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Current restaurant listing found."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Kungsgatan 43, 961 35 Boden",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Boden",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "djaknebergets-restaurang",
+      "source": {
+        "extractedName": "Djäknebergets Restaurang — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Djäknebergets Restaurang",
+        "status": "VERIFIED",
+        "website": "https://djakneberget.se",
+        "notes": "Restaurant in Djäkneberget park."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Djäknebergsgatan 10, 724 61 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "dumplings-i-kil",
+      "source": {
+        "extractedName": "Dumplings i Kil — Kil",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": null,
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "Description rather than a uniquely identifiable business name."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Kil",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "e4-baren",
+      "source": {
+        "extractedName": "E4-baren — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "E4-baren",
+        "status": "POSSIBLY_CLOSED",
+        "website": null,
+        "notes": "Historical Stockholm roadside/grill references found, but no reliable current operation."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "efendi-kolgrill",
+      "source": {
+        "extractedName": "Efendi Kolgrill — Haninge",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Efendi Kolgrill",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Multiple similarly named restaurants in the Stockholm region."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Haninge",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "falafel-no-1",
+      "source": {
+        "extractedName": "Falafel No 1 — Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Falafel No. 1",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Malmö falafel restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Ystadsgatan 32, 214 24 Malmö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "fiket-i-farnebo",
+      "source": {
+        "extractedName": "Fiket i Färnebo — Färnebo",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Fiket i Färnebo",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "Business presence found indirectly, but no reliable complete address."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Västerfärnebo",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "frank",
+      "source": {
+        "extractedName": "Frank — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Frank Bistro",
+        "status": "VERIFIED",
+        "website": "https://frankbistro.se",
+        "notes": "Commonly branded simply as Frank."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Stora Torget 3, 722 15 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "franks",
+      "source": {
+        "extractedName": "Franks — Mölndal",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Frank’s Gatukök",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "More than one plausible “Franks/Frank’s” food-business match."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Mölndal",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "fredriks-brod-och-bakverk",
+      "source": {
+        "extractedName": "Fredriks Bröd och Bakverk — Färjestaden, Öland",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Fredriks Bröd & Bakverk",
+        "status": "VERIFIED",
+        "website": "https://fredriksbrod.se",
+        "notes": "Bakery in Färjestaden."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Storgatan 24, 386 31 Färjestaden",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Färjestaden",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "funky-chicken-food-truck",
+      "source": {
+        "extractedName": "Funky Chicken Food Truck — Nacka strand",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Funky Chicken Food Truck",
+        "status": "VERIFIED",
+        "website": "https://funkychickenfoodtruck.se",
+        "notes": "Usually operates at Nacka Strand; mobile operation means location can vary."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Augustendalsvägen 49, 131 52 Nacka Strand",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Nacka",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "furuhem",
+      "source": {
+        "extractedName": "Furuhem — Båstad",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Furuhem",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Name matches accommodation and event properties as well as food service."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Båstad",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "garage",
+      "source": {
+        "extractedName": "Garage — Höganäs",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Garage Bar",
+        "status": "VERIFIED",
+        "website": "https://garagebar.se",
+        "notes": "Burger restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Brännerivägen 9, 263 37 Höganäs",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Höganäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "gastronome",
+      "source": {
+        "extractedName": "GASTROnome — Lund",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "GASTROnome",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Restaurant in central Lund."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Klostergatan 14, 222 22 Lund",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Lund",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "gelato-scarfo",
+      "source": {
+        "extractedName": "Gelato Scarfò — Bromma",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Gelato Scarfò",
+        "status": "VERIFIED",
+        "website": "https://gelatoscarfo.se",
+        "notes": "Gelateria in Ålsten."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Ålstensgatan 25, 167 65 Bromma",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "glassbaren",
+      "source": {
+        "extractedName": "Glassbaren — Bräcke",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Glassbaren i Bräcke",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Generic business name; a reliable exact address was not established."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Bräcke",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "globlize-beachhouse-foodtruck",
+      "source": {
+        "extractedName": "Globlize Beachhouse/Foodtruck — Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Globlize Beach House",
+        "status": "POSSIBLY_CLOSED",
+        "website": null,
+        "notes": "Historical/social references found; current operation and address unclear."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Falkenberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "golden-crown",
+      "source": {
+        "extractedName": "Golden Crown — Svedala",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Golden Crown",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Several businesses use the name; no sufficiently strong match."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Svedala",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "gotlands-korvfabrik",
+      "source": {
+        "extractedName": "Gotlands Korvfabrik — Roma, Gotland",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Gotlands Korvfabrik",
+        "status": "VERIFIED",
+        "website": "https://gotlandskorvfabrik.se",
+        "notes": "Food producer and farm shop."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Roma Larsarve 134, 622 54 Romakloster",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Gotland",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "gulfkiosken",
+      "source": {
+        "extractedName": "Gulfkiosken — Härnösand",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Gulfkiosken Härnösand",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Informal name may refer to more than one former Gulf service-station kiosk."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Härnösand",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "gylles-konditori",
+      "source": {
+        "extractedName": "Gylles Konditori — Karlskrona",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Gylles Konditori",
+        "status": "VERIFIED",
+        "website": "https://gylles.se",
+        "notes": "Established bakery and café."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Landbrogatan 9, 371 34 Karlskrona",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Karlskrona",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "hattfabriken-nya-hattfabriken",
+      "source": {
+        "extractedName": "Hattfabriken / Nya Hattfabriken — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Nya Hattfabriken",
+        "status": "VERIFIED",
+        "website": "https://nyahattfabriken.se",
+        "notes": "Current name is Nya Hattfabriken."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Slottsgatan 8, 722 11 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "hemmagastronomi",
+      "source": {
+        "extractedName": "Hemmagastronomi — Luleå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Hemmagastronomi",
+        "status": "VERIFIED",
+        "website": "https://hemmagastronomi.se",
+        "notes": "Restaurant, deli and bakery by the waterfront."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Norra Strandgatan 1, 972 39 Luleå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Luleå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "hing-wa",
+      "source": {
+        "extractedName": "Hing Wa — Gamlestaden, Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Hing Wa Restaurang",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Chinese restaurant in Gamlestaden."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Brahegatan 3, 415 01 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "hjort-olars-kafe",
+      "source": {
+        "extractedName": "Hjort-Olars Kafé — Dala-Floda",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Hjort-Olars Kafé",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Café in Dala-Floda."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Kyrkbyvägen 17, 785 44 Dala-Floda",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Gagnef",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "hos-andrej",
+      "source": {
+        "extractedName": "Hos Andrej — Trelleborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Hos Andrej",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Restaurant in central Trelleborg."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Algatan 28, 231 42 Trelleborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Trelleborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "holy-smoke-bbq",
+      "source": {
+        "extractedName": "Holy Smoke BBQ — Nyhamnsläge/Höganäs",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Holy Smoke BBQ",
+        "status": "VERIFIED",
+        "website": "https://holysmokebbq.se",
+        "notes": "Official destination near Bräcke/Krapperup."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Krapperups kyrkoväg 116, 263 76 Nyhamnsläge",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Höganäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "hoga-grader",
+      "source": {
+        "extractedName": "Höga Grader — Sala",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Höga Grader",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable current restaurant match found."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Sala",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "hoganas-bryggeri",
+      "source": {
+        "extractedName": "Höganäs Bryggeri — Höganäs",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Höganäs Bryggeri",
+        "status": "VERIFIED",
+        "website": "https://hoganasbryggeri.se",
+        "notes": "Brewery and taproom."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Brännerivägen 13, 263 37 Höganäs",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Höganäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "horte-brygga",
+      "source": {
+        "extractedName": "Hörte Brygga — Hörte",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Hörte Brygga",
+        "status": "VERIFIED",
+        "website": "https://hortebrygga.se",
+        "notes": "Seasonal restaurant at Hörte harbour."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Hörte Hamn, 274 54 Skivarp",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Skurup",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "ica",
+      "source": {
+        "extractedName": "ICA — Grisslehamn",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "ICA Nära Grisslehamn",
+        "status": "VERIFIED",
+        "website": "https://www.ica.se/",
+        "notes": "Likely the local ICA Nära, but the Reddit recommendation may concern a particular deli item rather than a separate restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Grisslehamnsvägen 321, 764 56 Grisslehamn",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Grisslehamn",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "imnas-bbq",
+      "source": {
+        "extractedName": "Imnäs BBQ — Imnäs",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Imnäs BBQ",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No sufficiently reliable current address found."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Imnäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "italienaren",
+      "source": {
+        "extractedName": "Italienaren — Gubbängen, Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Italienaren i Gubbängen",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Local Italian restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Gubbängstorget 119, 122 45 Enskede",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "ivans-pilsnerbar",
+      "source": {
+        "extractedName": "Ivans Pilsnerbar — Ringön, Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Ivans Pilsnerbar",
+        "status": "VERIFIED",
+        "website": "https://ivanspilsnerbar.se",
+        "notes": "Bar and restaurant on Ringön."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Järnmalmsgatan 3, 417 07 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kaffestugan-i-granna",
+      "source": {
+        "extractedName": "Kaffestugan i Gränna — Gränna",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kaffestugan i Gränna",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Café on Brahegatan."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Brahegatan 39, 563 32 Gränna",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Jönköping",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kajplatsen",
+      "source": {
+        "extractedName": "Kajplatsen — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kajplats 9",
+        "status": "AMBIGUOUS",
+        "website": "https://kajplats9.se",
+        "notes": "“Kajplatsen” may refer to Kajplats 9 or another waterfront establishment."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Sjötullsgatan 2, 722 10 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "katthammarsviks-rokeri",
+      "source": {
+        "extractedName": "Katthammarsviks Rökeri — Katthammarsvik, Gotland",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Katthammarsvik Rökeri",
+        "status": "VERIFIED",
+        "website": "https://katthammarsvikrokeri.se",
+        "notes": "Smokehouse and restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Jacob Häggs väg 2, 623 68 Katthammarsvik",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Gotland",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kattilakoski",
+      "source": {
+        "extractedName": "Kattilakoski — locality not stated",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kattilakoski Gastgiveri",
+        "status": "VERIFIED",
+        "website": "https://kattilakoski.se",
+        "notes": "Guesthouse and restaurant by the Torne River."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Kattilakoski 1, 957 94 Övertorneå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Övertorneå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kings-of-india",
+      "source": {
+        "extractedName": "Kings of India — Växjö/Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kings of India",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "The extracted entry itself names two cities and does not identify a branch."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Växjö / Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "klockargardens-vaffleri",
+      "source": {
+        "extractedName": "Klockargårdens Våffleri — Grödonge, outside Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Klockargårdens Våffleri",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Seasonal waffle café; extracted “Grödonge” appears to be a misspelling of Grödinge."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Grödinge kyrkby 8, 147 92 Grödinge",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Botkyrka",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kopparlundens-bageri",
+      "source": {
+        "extractedName": "Kopparlundens Bageri — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kopparlundens Bageri",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Bakery in Kopparlunden."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Kopparbergsvägen 10, 722 13 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "krukmakeriet",
+      "source": {
+        "extractedName": "Krukmakeriet — Mölle",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Krukmakeriet i Mölle",
+        "status": "VERIFIED",
+        "website": "https://krukmakerietmolle.se",
+        "notes": "Pottery, café and restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Mölle Hamnallé 9, 263 77 Mölle",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Höganäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kullabygdens-vanilj-choklad",
+      "source": {
+        "extractedName": "Kullabygdens Vanilj & Choklad — Höganäs",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kullabygdens Vanilj & Choklad",
+        "status": "VERIFIED",
+        "website": "https://kullabygdensvanilj.se",
+        "notes": "Ice-cream and chocolate producer/shop."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Brännerivägen 5, 263 37 Höganäs",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Höganäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "kulinarika",
+      "source": {
+        "extractedName": "Kulinarika — Västra Ämtervik",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Kulinarika Mat & Vingård",
+        "status": "VERIFIED",
+        "website": "https://kulinarika.se",
+        "notes": "Verified business, but no street address confidently established from accessible sources."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Västra Ämtervik",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "koksbaren",
+      "source": {
+        "extractedName": "Köksbaren — Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Köksbaren",
+        "status": "VERIFIED",
+        "website": "https://koksbaren.com",
+        "notes": "Restaurant in central Umeå."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Rådhusesplanaden 17C, 903 28 Umeå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "la-neta",
+      "source": {
+        "extractedName": "La Neta — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "La Neta",
+        "status": "AMBIGUOUS",
+        "website": "https://laneta.se",
+        "notes": "Several Stockholm branches; no branch specified."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "lasse-pa-heden",
+      "source": {
+        "extractedName": "Lasse på Heden — Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Lasse på Heden",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Grill/kiosk beside Heden."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Engelbrektsgatan 34B, 411 37 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "le-garage",
+      "source": {
+        "extractedName": "Le Garage — Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Le Garage",
+        "status": "VERIFIED",
+        "website": "https://legarage.se",
+        "notes": "Restaurant in Umedalen."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Umedalsallén 15, 903 64 Umeå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "lilla-napoli",
+      "source": {
+        "extractedName": "Lilla Napoli — Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Lilla Napoli",
+        "status": "VERIFIED",
+        "website": "https://lillanapoli.se",
+        "notes": "Well-established pizzeria."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Halmstadvägen 1, 311 45 Falkenberg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Falkenberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "logen-restaurang",
+      "source": {
+        "extractedName": "Logen Restaurang — Ästad vingård, Varberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Restaurang Logen, Ästad Vingård",
+        "status": "VERIFIED",
+        "website": "https://astadvingard.se",
+        "notes": "Located at Ästad Vingård."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Ästad 10, 432 77 Tvååker",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Varberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "lux-dag-for-dag",
+      "source": {
+        "extractedName": "Lux Dag för Dag — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Lux Dag för Dag",
+        "status": "VERIFIED",
+        "website": "https://luxdagfordag.se",
+        "notes": "Restaurant on Lilla Essingen."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Primusgatan 116, 112 67 Stockholm",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "magpie",
+      "source": {
+        "extractedName": "Magpie — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Magpie",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No sufficiently reliable current match located."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "malmkvarn-bistro",
+      "source": {
+        "extractedName": "Malmkvarn Bistro — Värmdö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Malmkvarn Bistro",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable exact match/address established."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Värmdö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "malmo-saluhall",
+      "source": {
+        "extractedName": "Malmö Saluhall — Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Malmö Saluhall",
+        "status": "VERIFIED",
+        "website": "https://malmosaluhall.se",
+        "notes": "Food hall containing multiple businesses."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Gibraltargatan 6, 211 18 Malmö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "monster-chicken",
+      "source": {
+        "extractedName": "Monster Chicken — Östermalm, Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Monster Chicken",
+        "status": "POSSIBLY_CLOSED",
+        "website": null,
+        "notes": "Earlier delivery/restaurant presence found; a current Östermalm address was not reliably verified."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "monument-031",
+      "source": {
+        "extractedName": "Monument 031 — Ringön, Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Monument 031",
+        "status": "VERIFIED",
+        "website": "https://monument031.com",
+        "notes": "Cultural venue, bar and restaurant on Ringön."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Stålverksgatan 6, 417 07 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "mugwort-bbq",
+      "source": {
+        "extractedName": "Mugwort BBQ — Gamlestaden, Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Mugwort’s BBQ Shack",
+        "status": "VERIFIED",
+        "website": "https://mugwortsbbq.se",
+        "notes": "BBQ restaurant in the slaughterhouse district."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Slakthuset, Lilla Waterloogatan 15, 415 02 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "mui-gong",
+      "source": {
+        "extractedName": "Mui Gong — Lund",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Mui Gong",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Chinese restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Klostergatan 14B, 222 22 Lund",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Lund",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "n-o-a-hs",
+      "source": {
+        "extractedName": "N.O.A.H’s — Södertälje",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "N.O.A.H’s",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable current address found under this exact styling."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Södertälje",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "nami",
+      "source": {
+        "extractedName": "Nami — Varberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Nami",
+        "status": "VERIFIED",
+        "website": "https://namivarberg.se",
+        "notes": "Korean restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Västra Vallgatan 43, 432 41 Varberg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Varberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "namu",
+      "source": {
+        "extractedName": "Namu — Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Namu",
+        "status": "VERIFIED",
+        "website": "https://namu.nu",
+        "notes": "Korean restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Landbygatan 5, 211 34 Malmö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "nom",
+      "source": {
+        "extractedName": "NOM — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "NOM",
+        "status": "VERIFIED",
+        "website": "https://nomvasteras.se",
+        "notes": "Restaurant and bar."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Stora Gatan 42, 722 12 Västerås",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "nords-tradgard",
+      "source": {
+        "extractedName": "Nords Trädgård — Insjön",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Nords Trädgård",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "Could not confidently determine a current visitor address."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Insjön",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "nya-flygande-korven",
+      "source": {
+        "extractedName": "Nya Flygande Korven — Torslanda",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Nya Flygande Korven",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Grill/fast-food restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Flygfältsgatan 24, 423 37 Torslanda",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "nyhetsgrillen",
+      "source": {
+        "extractedName": "Nyhetsgrillen — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Nyhetsgrillen",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "The name has been associated with more than one kiosk/newsstand location."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "oskars-hamburgebar",
+      "source": {
+        "extractedName": "Oskars Hamburgebar — Kungälv",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Oskars Hamburgerbar",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Extracted “Hamburgebar” appears to be a spelling variation."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Uddevallavägen 8, 442 30 Kungälv",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Kungälv",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "paltzerian",
+      "source": {
+        "extractedName": "Paltzerian — Öjebyn/Piteå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Paltzerian",
+        "status": "VERIFIED",
+        "website": "https://paltzerian.se",
+        "notes": "Restaurant specialising in palt."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Affärsgatan 12, 943 31 Öjebyn",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Piteå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "pazzi",
+      "source": {
+        "extractedName": "Pazzi — Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Pazzi",
+        "status": "AMBIGUOUS",
+        "website": "https://pazzi.se",
+        "notes": "Multiple Stockholm pizzerias; no branch specified."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "pizzeria-monte-carlo",
+      "source": {
+        "extractedName": "Pizzeria Monte Carlo — Ludvika",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Pizzeria Monte Carlo",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Current pizzeria listing."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Storgatan 25, 771 30 Ludvika",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Ludvika",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "pizza-pa-tur",
+      "source": {
+        "extractedName": "Pizza på Tur — outside Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Pizza på Tur",
+        "status": "VERIFIED",
+        "website": "https://pizzapatur.se",
+        "notes": "Mobile/pop-up pizza operation; no single permanent street address confirmed."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Falkenberg municipality",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "plaza",
+      "source": {
+        "extractedName": "Plaza — Västerås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Plaza Restaurang",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Generic name with several historical and current possibilities."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Västerås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "pm-vanner",
+      "source": {
+        "extractedName": "PM & Vänner — Växjö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "PM & Vänner",
+        "status": "VERIFIED",
+        "website": "https://pmrestauranger.se",
+        "notes": "Restaurant and hotel."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Västergatan 10, 352 31 Växjö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Växjö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "prostens-pizza",
+      "source": {
+        "extractedName": "Prostens Pizza — Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Prostens Pizza",
+        "status": "VERIFIED",
+        "website": "https://prostenspizza.se",
+        "notes": "Rural/seasonal operation; exact visitor address was not confidently confirmed."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Falkenberg municipality",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "ramen-kafe",
+      "source": {
+        "extractedName": "Ramen Kafé — Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Ramen Kafé",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No stable current match under the exact name."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "reffen",
+      "source": {
+        "extractedName": "Reffen — Copenhagen",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Reffen – Copenhagen Street Food",
+        "status": "VERIFIED",
+        "website": "https://reffen.dk",
+        "notes": "Street-food market in Denmark."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Refshalevej 167A, 1432 Copenhagen K",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Copenhagen",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "rekas",
+      "source": {
+        "extractedName": "Rekas — Lund/Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Rekas Burgers",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "The candidate explicitly gives two cities and no branch."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Lund / Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "rost",
+      "source": {
+        "extractedName": "Rost — Ängelholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "ROST",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Café/restaurant in central Ängelholm."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Storgatan 38, 262 32 Ängelholm",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Ängelholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "rokbacken",
+      "source": {
+        "extractedName": "Rökbacken — Falun",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Rökbacken BBQ",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "Public mentions found, but no reliable current address."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Falun",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "rokstugan",
+      "source": {
+        "extractedName": "Rökstugan — Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Rökstugan BBQ",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable permanent business address established."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "salthallarna",
+      "source": {
+        "extractedName": "Salthallarna — Höganäs",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Salthallarna",
+        "status": "VERIFIED",
+        "website": "https://salthallarna.se",
+        "notes": "Food, retail and visitor complex containing several businesses."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Brännerivägen 9, 263 37 Höganäs",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Höganäs",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "saltmagasinet",
+      "source": {
+        "extractedName": "Saltmagasinet — Örnsköldsvik",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Saltmagasinet Mat & Dryck",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "The name has been used by different hospitality businesses; current exact match unclear."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Örnsköldsvik",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "sibbjans",
+      "source": {
+        "extractedName": "Sibbjäns — Gotland",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Sibbjäns",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable match under this spelling. It may be a dialectal or misspelled name."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Gotland",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "skeppshandeln",
+      "source": {
+        "extractedName": "Skeppshandeln — Köping",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Skeppshandeln",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Restaurant/café by Köpings harbour."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Skeppshandlargatan 1, 731 30 Köping",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Köping",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "skrea-backe",
+      "source": {
+        "extractedName": "Skrea Backe — Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Skrea Backe",
+        "status": "VERIFIED",
+        "website": "https://skreabacke.se",
+        "notes": "Farm restaurant and bakery."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Skrea Backe 101, 311 92 Falkenberg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Falkenberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "skrea-bagels",
+      "source": {
+        "extractedName": "Skrea Bagels — Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Skrea Bagels",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Verified small food business; no dependable permanent street address established."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Falkenberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "skrea-matbruk",
+      "source": {
+        "extractedName": "Skrea Matbruk — Falkenberg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Skrea Matbruk",
+        "status": "VERIFIED",
+        "website": "https://skreamatbruk.se",
+        "notes": "Farm shop/food business."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Skrea 203, 311 92 Falkenberg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Falkenberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "skargardskrogen",
+      "source": {
+        "extractedName": "Skärgårdskrogen — Valnäs, outside Gävle",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Skärgårdskrogen Utvalnäs",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "“Valnäs” likely refers to Utvalnäs."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Utvalnäsvägen 150, 805 95 Gävle",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Gävle",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "sliperiet",
+      "source": {
+        "extractedName": "Sliperiet — Borgvik",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Sliperiet",
+        "status": "VERIFIED",
+        "website": "https://sliperietborgvik.se",
+        "notes": "Gallery, hotel and restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Sliperivägen 7, 664 95 Borgvik",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Grums",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "solhaga-stenugnsbageri",
+      "source": {
+        "extractedName": "Solhaga Stenugnsbageri — Slöinge",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Solhaga Stenugnsbageri",
+        "status": "VERIFIED",
+        "website": "https://solhagastenugnsbageri.se",
+        "notes": "Bakery and café."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Ågatan 2, 311 68 Slöinge",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Falkenberg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "stigbergets-brygga",
+      "source": {
+        "extractedName": "Stigbergets Brygga — Ringön, Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Stigbergets Brygga",
+        "status": "VERIFIED",
+        "website": "https://stigbergetsbryggeri.se",
+        "notes": "Brewery venue on Ringön; shares the area with Ivans."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Järnmalmsgatan 3, 417 07 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "sylvis-dottrar",
+      "source": {
+        "extractedName": "Sylvis Döttrar — Fårö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Sylvis Döttrar",
+        "status": "VERIFIED",
+        "website": "https://sylvisdöttrar.se",
+        "notes": "Bakery and café."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Fårö Västra 3800, 624 66 Fårö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Gotland",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "tabulo",
+      "source": {
+        "extractedName": "Tabulo — Karlstad",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Tabulo",
+        "status": "VERIFIED",
+        "website": "https://tabulo.se",
+        "notes": "Restaurant in central Karlstad."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Järnvägsgatan 8, 652 25 Karlstad",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Karlstad",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "tavelski",
+      "source": {
+        "extractedName": "Tavelski — Lund",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Tavelsjö? / Tavelski",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable Lund restaurant found under “Tavelski”; likely misspelled or incomplete."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Lund",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "tbilisis-horna",
+      "source": {
+        "extractedName": "Tbilisis Hörna — Gullmarsplan, Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Tbilisis Hörna",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Georgian restaurant."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Gullmarsplan 4, 121 40 Johanneshov",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "terminalbaren",
+      "source": {
+        "extractedName": "Terminalbaren — Västerslätt, Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Terminalbaren",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Lunch restaurant in the Västerslätt industrial area; street number should be rechecked before geocoding."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Industrivägen 12, 901 30 Umeå",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "terrassen-i-mariebergsskogen",
+      "source": {
+        "extractedName": "Terrassen i Mariebergsskogen — Karlstad",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Terrassen, Mariebergsskogen",
+        "status": "VERIFIED",
+        "website": "https://mariebergsskogen.se",
+        "notes": "Restaurant/café inside Mariebergsskogen."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Rosenborgsgatan 20, 652 30 Karlstad",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Karlstad",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "tokyo-ramen",
+      "source": {
+        "extractedName": "Tokyo Ramen — Hötorget, Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Tokyo Ramen",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Ramen counter in Hötorgshallen."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Hötorgshallen, Sergelgatan 29, 111 57 Stockholm",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "trollharen-fisk-restaurang",
+      "source": {
+        "extractedName": "Trollharen Fisk & Restaurang — between Ljusne and Axmar",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Trollharens Fisk & Restaurang",
+        "status": "VERIFIED",
+        "website": "https://trollharensfisk.se",
+        "notes": "Fish restaurant and smokehouse."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Trollharen 114, 826 74 Ljusne",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Söderhamn",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "tugg",
+      "source": {
+        "extractedName": "Tugg — Lund/Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Tugg Burgers",
+        "status": "AMBIGUOUS",
+        "website": "https://tuggburgers.se",
+        "notes": "Candidate names two separate branches."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Lund / Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "vandalorum",
+      "source": {
+        "extractedName": "Vandalorum — Värnamo",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Syltan at Vandalorum",
+        "status": "VERIFIED",
+        "website": "https://vandalorum.se",
+        "notes": "The food business is the museum restaurant Syltan."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Skulpturvägen 2, 331 44 Värnamo",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Värnamo",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "ved-house",
+      "source": {
+        "extractedName": "VED House — Alingsås",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "VED House",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable current restaurant listing found under this exact name."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Alingsås",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "vedens-lustgard",
+      "source": {
+        "extractedName": "Vedens Lustgård — outside Skara",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Vedens Lustgård",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Rural café/restaurant; a precise numbered address was not established."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Veden, 532 92 Axvall",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Skara",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "vega-bryggeriet",
+      "source": {
+        "extractedName": "Vega Bryggeriet — Ringön, Göteborg",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Vega Bryggeri",
+        "status": "VERIFIED",
+        "website": "https://vegabryggeri.se",
+        "notes": "Brewery and taproom."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Manufakturgatan 2, 417 07 Göteborg",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Göteborg",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "varmskogs-cafe",
+      "source": {
+        "extractedName": "Värmskogs Café — Värmskog",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Värmskogs Café",
+        "status": "VERIFIED",
+        "website": "https://varmskogscafe.se",
+        "notes": "Known for large shrimp sandwiches."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Broviksvägen 3, 664 92 Värmskog",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Grums",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "varnhems-falafel",
+      "source": {
+        "extractedName": "Värnhems Falafel — Malmö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Värnhems Falafel",
+        "status": "VERIFIED",
+        "website": null,
+        "notes": "Falafel restaurant near Värnhemstorget."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Lundavägen 1, 212 18 Malmö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Malmö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "vaddo-gardsmejeri",
+      "source": {
+        "extractedName": "Väddö Gårdsmejeri — Väddö",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Väddö Gårdsmejeri",
+        "status": "VERIFIED",
+        "website": "https://vaddogardsmejeri.se",
+        "notes": "Farm dairy, shop, café and restaurant operations."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Grisslehamnsvägen 233, 764 91 Väddö",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Väddö",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "wild-river",
+      "source": {
+        "extractedName": "Wild River — Vindeln",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Wild River",
+        "status": "VERIFIED",
+        "website": "https://wildriver.se",
+        "notes": "Restaurant and nature destination by the Vindel River."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Mårdsele 21, 922 91 Vindeln",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Vindeln",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "zig-zag",
+      "source": {
+        "extractedName": "Zig Zag — Köping",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Restaurang Zig Zag",
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "A match appears to exist, but no reliable current street address was verified."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Köping",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "zum-franziskaner",
+      "source": {
+        "extractedName": "Zum Franziskaner — Gamla Stan, Stockholm",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Zum Franziskaner",
+        "status": "VERIFIED",
+        "website": "https://zumfranziskaner.se",
+        "notes": "Historic restaurant and beer hall."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Skeppsbron 44, 111 30 Stockholm",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Stockholm",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": true,
+        "featured": false
+      }
+    },
+    {
+      "id": "ohrberg-laveryd",
+      "source": {
+        "extractedName": "Öhrberg & Laveryd — Östergötland",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": "Öhrberg & Laveryd",
+        "status": "NOT_FOUND",
+        "website": null,
+        "notes": "No reliable current food-business match found under the supplied spelling."
+      },
+      "addressCandidates": [],
+      "cityOrMunicipality": "Östergötland",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    },
+    {
+      "id": "ostra-kyrkogatan",
+      "source": {
+        "extractedName": "Östra Kyrkogatan — Umeå",
+        "thread": null,
+        "commentUrl": null
+      },
+      "business": {
+        "officialName": null,
+        "status": "AMBIGUOUS",
+        "website": null,
+        "notes": "Incomplete source record; official name, verification status and exact address remain unresolved."
+      },
+      "addressCandidates": [
+        {
+          "formatted": "Östra Kyrkogatan",
+          "status": "UNREVIEWED"
+        }
+      ],
+      "cityOrMunicipality": "Umeå",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "status": "UNGEOCODED",
+        "source": null,
+        "sourceId": null,
+        "matchQuality": null,
+        "checkedAt": null,
+        "manuallyVerified": false,
+        "verificationNotes": null
+      },
+      "publication": {
+        "published": false,
+        "featured": false
+      }
+    }
+  ]
+}

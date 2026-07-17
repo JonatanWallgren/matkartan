@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "provider": "nominatim",
+  "query": "Algatan 28, 231 42 Trelleborg, Trelleborg, Sweden",
+  "options": {
+    "limit": 5,
+    "countryCodes": "se"
+  },
+  "fetchedAt": "2026-07-16T17:20:05.045Z",
+  "normalizedCandidates": [
+    {
+      "provider": "nominatim",
+      "providerId": "node/4394470959",
+      "latitude": 55.3741544,
+      "longitude": 13.1567945,
+      "displayName": "Systrar & Bönor, 28, Algatan, Trelleborg, Trelleborgs kommun, Skåne län, 231 42, Sverige",
+      "name": "Systrar & Bönor",
+      "address": {
+        "road": "Algatan",
+        "houseNumber": "28",
+        "postalCode": "231 42",
+        "locality": "Trelleborg",
+        "municipality": "Trelleborgs kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "cafe",
+      "rawImportance": 0.000058923476005142554,
+      "raw": {
+        "place_id": 148442964,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4394470959,
+        "lat": "55.3741544",
+        "lon": "13.1567945",
+        "category": "amenity",
+        "type": "cafe",
+        "place_rank": 30,
+        "importance": 0.000058923476005142554,
+        "addresstype": "amenity",
+        "name": "Systrar & Bönor",
+        "display_name": "Systrar & Bönor, 28, Algatan, Trelleborg, Trelleborgs kommun, Skåne län, 231 42, Sverige",
+        "address": {
+          "amenity": "Systrar & Bönor",
+          "house_number": "28",
+          "road": "Algatan",
+          "town": "Trelleborg",
+          "municipality": "Trelleborgs kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "231 42",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.3741044",
+          "55.3742044",
+          "13.1567445",
+          "13.1568445"
+        ]
+      }
+    },
+    {
+      "provider": "nominatim",
+      "providerId": "node/4394470958",
+      "latitude": 55.3741422,
+      "longitude": 13.1569018,
+      "displayName": "Systrar & Bönor, 28, Algatan, Trelleborg, Trelleborgs kommun, Skåne län, 231 42, Sverige",
+      "name": "Systrar & Bönor",
+      "address": {
+        "road": "Algatan",
+        "houseNumber": "28",
+        "postalCode": "231 42",
+        "locality": "Trelleborg",
+        "municipality": "Trelleborgs kommun",
+        "county": "Skåne län",
+        "countryCode": "se"
+      },
+      "matchType": "guest_house",
+      "rawImportance": 0.000058923476005142554,
+      "raw": {
+        "place_id": 156363196,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4394470958,
+        "lat": "55.3741422",
+        "lon": "13.1569018",
+        "category": "tourism",
+        "type": "guest_house",
+        "place_rank": 30,
+        "importance": 0.000058923476005142554,
+        "addresstype": "tourism",
+        "name": "Systrar & Bönor",
+        "display_name": "Systrar & Bönor, 28, Algatan, Trelleborg, Trelleborgs kommun, Skåne län, 231 42, Sverige",
+        "address": {
+          "tourism": "Systrar & Bönor",
+          "house_number": "28",
+          "road": "Algatan",
+          "town": "Trelleborg",
+          "municipality": "Trelleborgs kommun",
+          "county": "Skåne län",
+          "ISO3166-2-lvl4": "SE-M",
+          "postcode": "231 42",
+          "country": "Sverige",
+          "country_code": "se"
+        },
+        "boundingbox": [
+          "55.3740922",
+          "55.3741922",
+          "13.1568518",
+          "13.1569518"
+        ]
+      }
+    }
+  ]
+}
